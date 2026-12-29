@@ -54,3 +54,23 @@ firmware provenance. [Compatibility evidence](compatibility.json)
 - FB Alpha 2012 started Puzzle Bobble. The Neo Geo edition loaded its WASM and rejected the Metal Slug probe because the BIOS sound program with CRC32 `94416d67` was missing. [Puzzle Bobble](../work/browser/previews/fbalpha2012--puzzlebobble1.png)
 - MAME 2010 loaded its WASM and initialized the Gridlee and Puzzle Bobble drivers. Chromium saw low-detail frontend frames instead of gameplay, so both results remain unverified. Its other 53 candidates lack verified Neo Geo firmware.
 - The ZIP importer was exercised with Gridlee in Chromium. It verified the default Playable filter, drag-and-drop, file picker, deduplication, malformed archives, a corrupted member, captured preview, and persistence after reload. [Import captures](../work/proofs/import/contact.png)
+
+## Mounted source check
+
+The mounted NeoRAGEx 5.0 directory supplied **183 ZIPs**, including
+`neogeo.zip` and `uni-bios 1.3.zip`. All 183 staged copies have the same
+SHA-256 as the corresponding local files. Of these, 110 passed whole-ZIP
+validation, 71 were unreadable by the standard ZIP reader, and two had a
+damaged member. The affected entries are `250-c3.rom` in Metal Slug X and
+`261d-v2.rom` in Sengoku 3. Both BIOS ZIPs are among the unreadable files.
+The [ignored inventory](../work/mounted-library/neoragex-audit.json)
+contains per-file results.
+
+Metal Slug 1 and 2 have verified routes through MAME 2000 and MAME 2003-Plus.
+Metal Slug X, 3, 4 and 5 still have chip gaps for the available cores.
+The NeoRAGEx directory contains no Metal Slug 6, Avenging Spirit, Marvel or
+19XX dump. It contributed no new bytes to the local game and BIOS inventory.
+
+The ExtraMAME 22.3 RAR has encrypted headers. Both 7-Zip and UnRAR require
+the archive password to enumerate its members. Its contents are pending a
+known password or a decrypted copy.

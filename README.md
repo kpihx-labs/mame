@@ -26,6 +26,20 @@ inventory is also documented in the [read-only project asset mirror](https://dri
 python3 scripts/fetch_runtime.py && python3 scripts/prepare_packs.py --previews
 ```
 
+For a mounted backup, stage its archives outside the mount and compare
+their SHA-256 digests with the local inventory before importing any ZIPs.
+
+```sh
+python3 scripts/audit_local_library.py /var/tmp/mame-extract-datas/neoragex
+```
+
+The comparison writes an ignored JSON report under `work/mounted-library/`
+with ZIP integrity and identical local archives. A staged dump with a new
+filename and byte signature can go into `assets/roms/`. A replacement
+chip or BIOS for an existing title can go into `work/supplementary/`.
+See the [mounted-source audit](research/BOOT_REPORT.md#mounted-source-check)
+for the latest inventory result.
+
 Build the additional legacy WASM cores locally with
 `bash scripts/build_legacy_cores.sh`. The inputs are pinned in
 `config/legacy-build.json`. The build installs its SDK under `work/legacy-build/`
