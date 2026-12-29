@@ -139,7 +139,7 @@ def catalog_drivers():
     by_name = defaultdict(set)
     prepare = read(CONFIG / "prepare.json")
     for profile in prepare["profiles"]:
-        drivers, _ = driver_catalog(confined(profile["dat"], "vendor"), profile)
+        drivers, _ = driver_catalog(confined(profile.get("dat") or profile["driverSource"], "vendor"), profile)
         for driver in drivers:
             catalog[driver.id].append(driver)
             for name in base_names(driver.title):
@@ -193,7 +193,7 @@ def main():
     manifest = read(path)
     compatibility = read(ROOT / "research" / "compatibility.json")
     audit = read(ROOT / "research" / "boot-audit.json") if (ROOT / "research" / "boot-audit.json").is_file() else {"archives": []}
-    ready = {item["id"] for item in manifest["dependencies"] if item["status"] == "ready"}
+    ready = {None, *(item["id"] for item in manifest["dependencies"] if item["status"] == "ready")}
     passed = {item["id"]: item["packSha256"] for row in audit["archives"] for item in row["attempts"] if item["status"] == "booted"}
     packs_by_source = defaultdict(list)
     for pack in manifest["packs"]:
@@ -207,6 +207,9 @@ def main():
             if candidates and candidates[0]["localChips"] >= 3:
                 partial.setdefault(row["source"], candidates[0]["driver"])
     sources = sorted({row["source"] for row in compatibility["sources"]} | packs_by_source.keys())
+    wanted = settings.get("wanted", {})
+    installed = set(sources)
+    sources = sorted(installed | wanted.keys())
     drivers, by_name = catalog_drivers()
     if any(driver not in drivers for driver in settings["aliases"].values()):
         parser.error("A source alias references a driver outside the configured DATs")
@@ -235,11 +238,13 @@ def main():
         if PurePosixPath(source).name != source or "\\" in source or not source.lower().endswith(".zip"):
             raise ValueError(f"Invalid cartridge source name: {source}")
         packs = packs_by_source.get(source, [])
-        identity = selected_driver(source, packs, partial, settings["aliases"], drivers, by_name)
+        identity = selected_driver(source, packs, partial, settings["aliases"], drivers, by_name) or wanted.get(source, "")
         preview_driver = settings["aliases"].get(source, identity)
         candidate = next(iter(drivers.get(identity, [])), None)
         result = {"source": source, "title": packs[0]["title"] if packs else candidate.title if candidate else Path(source).stem,
                   "driver": identity, "year": packs[0]["year"] if packs else candidate.year if candidate else ""}
+        if source not in installed:
+            result["inputNeeded"] = True
         art = art_candidates(preview_driver, drivers, exact, bases)
         if args.dry_run:
             if not art:

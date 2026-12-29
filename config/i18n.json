@@ -78,7 +78,25 @@
       "preview.box": "Arcade artwork",
       "preview.capture": "Local gameplay capture",
       "preview.unavailable": "Preview unavailable",
-      "preview.catalogOnly": "No compatible cartridge pack is prepared for this game."
+      "preview.catalogOnly": "No compatible cartridge pack is prepared for this game.",
+      "settings.automatic": "Automatic · {core}",
+      "settings.volume": "Volume",
+      "settings.padIndex": "Gamepad index",
+      "player.fallback": "Retrying with {core}.",
+      "save.export": "Export state",
+      "save.import": "Import state",
+      "save.sramExport": "Export SRAM",
+      "save.sramImport": "Import SRAM",
+      "save.invalid": "This save file is incomplete or invalid.",
+      "save.incompatible": "This save belongs to another core, cartridge or BIOS, or uses a different format.",
+      "save.noSram": "The current core has no SRAM data to export or restore.",
+      "save.imported": "Save imported and restored.",
+      "action.fifth": "E",
+      "action.sixth": "F",
+      "action.seventh": "G",
+      "action.eighth": "H",
+      "preview.inputNeeded": "Add a verified local dump as {source} and rebuild the packs.",
+      "save.loadTimeout": "The core did not finish loading the state."
     }
   }
 }

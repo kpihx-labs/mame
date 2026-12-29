@@ -24,7 +24,7 @@ function asset(name, body) {
 
 window.arcadeRuntime = {
   async boot(session, callbacks) {
-    const {core, profile, pack, bios, biosName, settings, dataPath, audit, filter, color, rom} = session;
+    const {profile, pack, bios, biosName, settings, dataPath, audit, filter, color, rom, volume, sram} = session;
     document.documentElement.dataset.filter = filter;
     window.EJS_DEBUG_XX = audit;
     await loadRuntime(dataPath);
@@ -39,7 +39,7 @@ window.arcadeRuntime = {
       gameName: pack.title,
       startOnLoad: false,
       noAutoFocus: true,
-      volume: audit ? 0 : core.volume,
+      volume: audit ? 0 : volume,
       color,
       disableDatabases: true,
       disableLocalStorage: true,
@@ -70,9 +70,16 @@ window.arcadeRuntime = {
     }
 
     emulator = new Runtime("#game", options);
+    if (profile.core !== "mame2003_plus") emulator.on("saveDatabaseLoaded", fs => {
+      // The launcher stores SRAM by verified pack and core. Use a private save
+      // directory so another core using the same shortname cannot seed it.
+      fs.unmount("/data/saves");
+      fs.mount(fs.filesystems.MEMFS, {}, "/data/saves");
+    });
     const settled = new Promise(resolve => emulator.on("start", resolve));
     emulator.startButtonClicked(emulator.elements.parent.querySelector(".ejs_start_button"));
     await settled;
+    if (sram) this.loadSram(sram);
     callbacks.ready();
   },
 
@@ -93,6 +100,38 @@ window.arcadeRuntime = {
 
   frameCount() { return emulator?.started ? emulator.gameManager.getFrameNum() : 0; },
   getState() { return emulator.gameManager.getState(); },
-  loadState(state) { emulator.gameManager.loadState(state); },
+  async loadState(state) {
+    if (state.byteLength !== this.getState().byteLength) throw new Error("save.incompatible");
+    // RetroArch services the queued load in its main loop. A paused WASM
+    // loop cannot consume it until the application briefly runs the core.
+    const paused = emulator.paused;
+    const first = this.frameCount();
+    const deadline = performance.now() + 3000;
+    emulator.gameManager.loadState(state);
+    if (paused) emulator.play();
+    try {
+      while (this.frameCount() < first + 8) {
+        if (performance.now() > deadline) throw new Error("save.loadTimeout");
+        await new Promise(resolve => setTimeout(resolve, 10));
+        if (paused && this.frameCount() > first + 1
+            && this.getState().every((byte, index) => byte === state[index])) return;
+      }
+    } finally {
+      if (paused) emulator.pause();
+    }
+  },
+  getSram() {
+    const manager = emulator.gameManager;
+    if (!manager.getSaveFilePath()?.startsWith("/data/saves/")) return null;
+    return manager.getSaveFile();
+  },
+  loadSram(data) {
+    const manager = emulator.gameManager;
+    const path = manager.getSaveFilePath();
+    if (!path?.startsWith("/data/saves/")) throw new Error("save.noSram");
+    manager.writeFile(path, new Uint8Array(data));
+    manager.loadSaveFiles();
+  },
+  setVolume(volume) { if (emulator?.started) emulator.setVolume(volume); },
   setFilter(filter) { document.documentElement.dataset.filter = filter; }
 };

@@ -3,9 +3,11 @@
 - The static browser runtime runs a pinned EmulatorJS core from the same
   origin. The application uses JSON manifests for content identity, display,
   input and runtime settings.
-- Validation runs before a launch. The selected cartridge and firmware ZIPs
-  are checked against the manifest and loaded into the isolated WASM
-  filesystem. Saves remain in origin-local IndexedDB.
+- Validation runs before a launch. Cartridge and required firmware ZIPs are
+  checked against the manifest and loaded into the isolated WASM filesystem.
+  The launcher ranks compatible core candidates and allows a per-game
+  override. Save states and exposed SRAM use origin-local IndexedDB and a
+  checksummed file format scoped to the selected core, cartridge and BIOS.
 - The preparer reads `assets/` and optional local inputs in
   `work/supplementary/`. It writes derived packs under `work/packs/` and
   publishes JSON only after the scan. Cartridge archives remain immutable.

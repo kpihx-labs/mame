@@ -1898,6 +1898,84 @@
       "recognizedMembers": 0
     },
     {
+      "source": "gridlee.zip",
+      "bytes": 25516,
+      "sha256": "df977ceba0ae1c8d0ecf489ae8423390ff5c7c76ce95f5ee6ba9bc892b18056e",
+      "members": 13,
+      "validEntries": 13,
+      "localEntries": 0,
+      "errors": [],
+      "observedEntries": [
+        {
+          "name": "grdbprom.bin",
+          "size": 2048,
+          "crc32": "04350348"
+        },
+        {
+          "name": "grdgprom.bin",
+          "size": 2048,
+          "crc32": "921b0328"
+        },
+        {
+          "name": "grdrprom.bin",
+          "size": 2048,
+          "crc32": "f28f87ed"
+        },
+        {
+          "name": "gridfnla.bin",
+          "size": 4096,
+          "crc32": "1c43539e"
+        },
+        {
+          "name": "gridfnlb.bin",
+          "size": 4096,
+          "crc32": "c48b91b8"
+        },
+        {
+          "name": "gridfnlc.bin",
+          "size": 4096,
+          "crc32": "6ad436dd"
+        },
+        {
+          "name": "gridfnld.bin",
+          "size": 4096,
+          "crc32": "f7188ddb"
+        },
+        {
+          "name": "gridfnle.bin",
+          "size": 4096,
+          "crc32": "d5330bee"
+        },
+        {
+          "name": "gridfnlf.bin",
+          "size": 4096,
+          "crc32": "695d16a3"
+        },
+        {
+          "name": "gridpix0.bin",
+          "size": 4096,
+          "crc32": "e6ea15ae"
+        },
+        {
+          "name": "gridpix1.bin",
+          "size": 4096,
+          "crc32": "d722f459"
+        },
+        {
+          "name": "gridpix2.bin",
+          "size": 4096,
+          "crc32": "1e99143c"
+        },
+        {
+          "name": "gridpix3.bin",
+          "size": 4096,
+          "crc32": "274342a0"
+        }
+      ],
+      "container": "central-directory",
+      "recognizedMembers": 13
+    },
+    {
       "source": "gururin.zip",
       "bytes": 920291,
       "sha256": "cafc857ecfccc8d8f4c1ae69573555b7ac9cccccf6c1435f34551f2c48665527",
@@ -7029,7 +7107,7 @@
         }
       ],
       "container": "central-directory",
-      "recognizedMembers": 14
+      "recognizedMembers": 19
     },
     {
       "source": "puzzlebobble2.zip",
@@ -9509,7 +9587,7 @@
         }
       ],
       "container": "central-directory",
-      "recognizedMembers": 7
+      "recognizedMembers": 9
     },
     {
       "source": "superdodgeball.zip",
@@ -10938,45 +11016,60 @@
   "supplementarySources": [],
   "profiles": {
     "fbneo": {
-      "datSha256": "56e2d3733dd2e12e29ceae69cca73d3780f67593cd30a79508f4b42867284792",
-      "driverCount": 702,
-      "firmware": {
-        "required": [
-          "000-lo.lo",
-          "sfix.sfix",
-          "sm1.sm1",
-          "sp-s3.sp1"
-        ],
-        "available": [
-          {
-            "name": "000-lo.lo",
-            "size": 131072,
-            "crc32": "5a86cff2",
-            "sha1": "5992277debadeb64d1c1c64b0a92d9293eaf7e4a",
-            "source": "neoturfmasters.zip",
-            "entry": "NG-LO.ROM",
-            "transform": "identity"
-          },
-          {
-            "name": "sp-s2.sp1",
-            "size": 131072,
-            "crc32": "9036d879",
-            "sha1": "4f5ed7105b7128794654ce82b51723e16e389543",
-            "source": "neoturfmasters.zip",
-            "entry": "NEO-GEO.ROM",
-            "transform": "identity"
+      "datSha256": "bddd272e1bfcb208e0b10c098f88b1b5e46a7b990c2da33f1001dfb476c0be19",
+      "driverCount": 8638,
+      "firmwares": {
+        "neogeo": {
+          "required": [
+            "000-lo.lo",
+            "sfix.sfix",
+            "sm1.sm1",
+            "sp-s3.sp1"
+          ],
+          "available": [
+            {
+              "name": "000-lo.lo",
+              "size": 131072,
+              "crc32": "5a86cff2",
+              "sha1": "5992277debadeb64d1c1c64b0a92d9293eaf7e4a",
+              "source": "neoturfmasters.zip",
+              "entry": "NG-LO.ROM",
+              "transform": "identity"
+            },
+            {
+              "name": "sp-s2.sp1",
+              "size": 131072,
+              "crc32": "9036d879",
+              "sha1": "4f5ed7105b7128794654ce82b51723e16e389543",
+              "source": "neoturfmasters.zip",
+              "entry": "NEO-GEO.ROM",
+              "transform": "identity"
+            }
+          ],
+          "missing": [
+            "sfix.sfix",
+            "sm1.sm1",
+            "sp-s3.sp1"
+          ],
+          "usableBootOption": true,
+          "pack": {
+            "path": "work/packs/fbneo/de7a00a1e7f2bb073aaaf2bb/neogeo.zip",
+            "sha256": "05383bf0ea421f836c7a5ff65accc36d2965a39d52e645a62593e318af8d179c",
+            "bytes": 35576
           }
-        ],
-        "missing": [
-          "sfix.sfix",
-          "sm1.sm1",
-          "sp-s3.sp1"
-        ],
-        "usableBootOption": true,
-        "pack": {
-          "path": "work/packs/fbneo/de7a00a1e7f2bb073aaaf2bb/neogeo.zip",
-          "sha256": "05383bf0ea421f836c7a5ff65accc36d2965a39d52e645a62593e318af8d179c",
-          "bytes": 35576
+        },
+        "pgm": {
+          "required": [
+            "pgm_t01s.rom",
+            "pgm_m01s.rom"
+          ],
+          "available": [],
+          "missing": [
+            "pgm_m01s.rom",
+            "pgm_t01s.rom"
+          ],
+          "usableBootOption": true,
+          "pack": {}
         }
       },
       "archives": [
@@ -11904,7 +11997,78 @@
         },
         {
           "source": "cthd2003.zip",
-          "status": "unrecognized"
+          "status": "missing-chips",
+          "candidates": [
+            {
+              "driver": "cthd2003",
+              "title": "Crouching Tiger Hidden Dragon 2003 (hack of The King of Fighters 2001)",
+              "localChips": 4,
+              "chipCount": 16,
+              "missing": [
+                {
+                  "name": "5003-p1.bin",
+                  "size": 1048576,
+                  "crc32": "bb7602c1"
+                },
+                {
+                  "name": "5003-p2.bin",
+                  "size": 4194304,
+                  "crc32": "adc1c22b"
+                },
+                {
+                  "name": "5003-s1.bin",
+                  "size": 131072,
+                  "crc32": "5ba29aab"
+                },
+                {
+                  "name": "5003-c1.bin",
+                  "size": 8388608,
+                  "crc32": "68f54b67"
+                },
+                {
+                  "name": "5003-c2.bin",
+                  "size": 8388608,
+                  "crc32": "2f8849d5"
+                },
+                {
+                  "name": "5003-c3.bin",
+                  "size": 8388608,
+                  "crc32": "ac4aff71"
+                },
+                {
+                  "name": "5003-c4.bin",
+                  "size": 8388608,
+                  "crc32": "afef5d66"
+                },
+                {
+                  "name": "5003-c5.bin",
+                  "size": 8388608,
+                  "crc32": "c7c1ae50"
+                },
+                {
+                  "name": "5003-c6.bin",
+                  "size": 8388608,
+                  "crc32": "613197f9"
+                },
+                {
+                  "name": "5003-c7.bin",
+                  "size": 8388608,
+                  "crc32": "64ddfe0f"
+                },
+                {
+                  "name": "5003-c8.bin",
+                  "size": 8388608,
+                  "crc32": "917a1439"
+                },
+                {
+                  "name": "5003-m1.bin",
+                  "size": 131072,
+                  "crc32": "1a8c274b"
+                }
+              ]
+            }
+          ],
+          "driver": "cthd2003"
         },
         {
           "source": "cthd2003s2.zip",
@@ -12635,7 +12799,83 @@
         },
         {
           "source": "garou.zip",
-          "status": "unrecognized"
+          "status": "missing-chips",
+          "candidates": [
+            {
+              "driver": "garou",
+              "title": "Garou - Mark of the Wolves (NGM-2530)",
+              "localChips": 5,
+              "chipCount": 18,
+              "missing": [
+                {
+                  "name": "kf.neo-sma",
+                  "size": 262144,
+                  "crc32": "98bc93dc"
+                },
+                {
+                  "name": "253-ep1.p1",
+                  "size": 2097152,
+                  "crc32": "ea3171a4"
+                },
+                {
+                  "name": "253-ep2.p2",
+                  "size": 2097152,
+                  "crc32": "382f704b"
+                },
+                {
+                  "name": "253-ep3.p3",
+                  "size": 2097152,
+                  "crc32": "e395bfdd"
+                },
+                {
+                  "name": "253-ep4.p4",
+                  "size": 2097152,
+                  "crc32": "da92c08e"
+                },
+                {
+                  "name": "253-c1.c1",
+                  "size": 8388608,
+                  "crc32": "0603e046"
+                },
+                {
+                  "name": "253-c2.c2",
+                  "size": 8388608,
+                  "crc32": "0917d2a4"
+                },
+                {
+                  "name": "253-c3.c3",
+                  "size": 8388608,
+                  "crc32": "6737c92d"
+                },
+                {
+                  "name": "253-c4.c4",
+                  "size": 8388608,
+                  "crc32": "5ba92ec6"
+                },
+                {
+                  "name": "253-c5.c5",
+                  "size": 8388608,
+                  "crc32": "3eab5557"
+                },
+                {
+                  "name": "253-c6.c6",
+                  "size": 8388608,
+                  "crc32": "308d098b"
+                },
+                {
+                  "name": "253-c7.c7",
+                  "size": 8388608,
+                  "crc32": "c0e995ae"
+                },
+                {
+                  "name": "253-c8.c8",
+                  "size": 8388608,
+                  "crc32": "21a11303"
+                }
+              ]
+            }
+          ],
+          "driver": "garou"
         },
         {
           "source": "ghostlop.zip",
@@ -12648,6 +12888,144 @@
         {
           "source": "goalgoalgoal.zip",
           "status": "unreadable-archive"
+        },
+        {
+          "source": "gridlee.zip",
+          "status": "matched",
+          "candidates": [
+            {
+              "driver": "gridlee",
+              "title": "Gridlee",
+              "localChips": 13,
+              "chipCount": 13,
+              "missing": []
+            }
+          ],
+          "driver": "gridlee",
+          "chips": [
+            {
+              "name": "gridfnla.bin",
+              "size": 4096,
+              "crc32": "1c43539e",
+              "sha1": "8b4a6f5c2c22bb021937157606d2129e2b01f718",
+              "source": "gridlee.zip",
+              "entry": "gridfnla.bin",
+              "transform": "identity"
+            },
+            {
+              "name": "gridfnlb.bin",
+              "size": 4096,
+              "crc32": "c48b91b8",
+              "sha1": "651210470ddf7c14f16f6c3046a9b8e903824ab8",
+              "source": "gridlee.zip",
+              "entry": "gridfnlb.bin",
+              "transform": "identity"
+            },
+            {
+              "name": "gridfnlc.bin",
+              "size": 4096,
+              "crc32": "6ad436dd",
+              "sha1": "f393b63077f249d34a8e85649aea58b27a0425b1",
+              "source": "gridlee.zip",
+              "entry": "gridfnlc.bin",
+              "transform": "identity"
+            },
+            {
+              "name": "gridfnld.bin",
+              "size": 4096,
+              "crc32": "f7188ddb",
+              "sha1": "eeb3f7dd8c61689cdd9992280ee1b3b5dc79a54c",
+              "source": "gridlee.zip",
+              "entry": "gridfnld.bin",
+              "transform": "identity"
+            },
+            {
+              "name": "gridfnle.bin",
+              "size": 4096,
+              "crc32": "d5330bee",
+              "sha1": "802bb5705d4cd22d556c1bcbcf730d688ca8e8ab",
+              "source": "gridlee.zip",
+              "entry": "gridfnle.bin",
+              "transform": "identity"
+            },
+            {
+              "name": "gridfnlf.bin",
+              "size": 4096,
+              "crc32": "695d16a3",
+              "sha1": "53d22cbedbedad8c89a964b6a38b7075c43cf03b",
+              "source": "gridlee.zip",
+              "entry": "gridfnlf.bin",
+              "transform": "identity"
+            },
+            {
+              "name": "gridpix0.bin",
+              "size": 4096,
+              "crc32": "e6ea15ae",
+              "sha1": "2c482e25ea44aafd63ca5533b5a2e2dd8bf89365",
+              "source": "gridlee.zip",
+              "entry": "gridpix0.bin",
+              "transform": "identity"
+            },
+            {
+              "name": "gridpix1.bin",
+              "size": 4096,
+              "crc32": "d722f459",
+              "sha1": "8cad028eefbba387bdd57fb8bb3a855ae314fb32",
+              "source": "gridlee.zip",
+              "entry": "gridpix1.bin",
+              "transform": "identity"
+            },
+            {
+              "name": "gridpix2.bin",
+              "size": 4096,
+              "crc32": "1e99143c",
+              "sha1": "89c2f772cd15f2c37c8167a03dc4c7d1c923e4c3",
+              "source": "gridlee.zip",
+              "entry": "gridpix2.bin",
+              "transform": "identity"
+            },
+            {
+              "name": "gridpix3.bin",
+              "size": 4096,
+              "crc32": "274342a0",
+              "sha1": "818cfd4132183d922ff4585c73f2cd6e4546c75b",
+              "source": "gridlee.zip",
+              "entry": "gridpix3.bin",
+              "transform": "identity"
+            },
+            {
+              "name": "grdrprom.bin",
+              "size": 2048,
+              "crc32": "f28f87ed",
+              "sha1": "736f38c3ec5455de1266aad348ba708d7201b21a",
+              "source": "gridlee.zip",
+              "entry": "grdrprom.bin",
+              "transform": "identity"
+            },
+            {
+              "name": "grdgprom.bin",
+              "size": 2048,
+              "crc32": "921b0328",
+              "sha1": "59d1a3d3a90bd680a75adca5dd1b4682236c673b",
+              "source": "gridlee.zip",
+              "entry": "grdgprom.bin",
+              "transform": "identity"
+            },
+            {
+              "name": "grdbprom.bin",
+              "size": 2048,
+              "crc32": "04350348",
+              "sha1": "098fec3073143e0b8746e728d7d321f2a353286f",
+              "source": "gridlee.zip",
+              "entry": "grdbprom.bin",
+              "transform": "identity"
+            }
+          ],
+          "pack": {
+            "path": "work/packs/fbneo/73ea39727243588c3bab3e50/gridlee.zip",
+            "sha256": "958b7efce391acd5c9af1544c7d82c5e37620b827403ad6b2799a0649d425b30",
+            "bytes": 26267
+          }
         },
         {
           "source": "gururin.zip",
@@ -12849,24 +13227,6 @@
           "status": "missing-chips",
           "candidates": [
             {
-              "driver": "kof10thd",
-              "title": "The King of Fighters 10th Anniversary (The King of Fighters 2002 bootleg / Fully Decrypted)",
-              "localChips": 17,
-              "chipCount": 21,
-              "missing": [
-                {
-                  "name": "kf10-p1d.bin",
-                  "size": 8388608,
-                  "crc32": "30c82f4c"
-                },
-                {
-                  "name": "kf10-c2b.bin",
-                  "size": 4194304,
-                  "crc32": "6cc4c6e1"
-                }
-              ]
-            },
-            {
               "driver": "kof10th",
               "title": "The King of Fighters 10th Anniversary (bootleg of The King of Fighters 2002)",
               "localChips": 16,
@@ -12876,6 +13236,24 @@
                   "name": "kf10-p1.bin",
                   "size": 8388608,
                   "crc32": "b1fd0c43"
+                },
+                {
+                  "name": "kf10-c2b.bin",
+                  "size": 4194304,
+                  "crc32": "6cc4c6e1"
+                }
+              ]
+            },
+            {
+              "driver": "kof10thd",
+              "title": "The King of Fighters 10th Anniversary (The King of Fighters 2002 bootleg / Fully Decrypted)",
+              "localChips": 17,
+              "chipCount": 21,
+              "missing": [
+                {
+                  "name": "kf10-p1d.bin",
+                  "size": 8388608,
+                  "crc32": "30c82f4c"
                 },
                 {
                   "name": "kf10-c2b.bin",
@@ -12951,7 +13329,7 @@
               ]
             }
           ],
-          "driver": "kof10thd"
+          "driver": "kof10th"
         },
         {
           "source": "kof10thextraplus.zip",
@@ -13176,6 +13554,79 @@
           "status": "missing-chips",
           "candidates": [
             {
+              "driver": "kof2000",
+              "title": "The King of Fighters 2000 (NGM-2570 ~ NGH-2570)",
+              "localChips": 3,
+              "chipCount": 16,
+              "missing": [
+                {
+                  "name": "neo-sma",
+                  "size": 262144,
+                  "crc32": "71c6e6bb"
+                },
+                {
+                  "name": "257-p1.p1",
+                  "size": 4194304,
+                  "crc32": "60947b4c"
+                },
+                {
+                  "name": "257-p2.p2",
+                  "size": 4194304,
+                  "crc32": "1b7ec415"
+                },
+                {
+                  "name": "257-c1.c1",
+                  "size": 8388608,
+                  "crc32": "cef1cdfa"
+                },
+                {
+                  "name": "257-c2.c2",
+                  "size": 8388608,
+                  "crc32": "f7bf0003"
+                },
+                {
+                  "name": "257-c3.c3",
+                  "size": 8388608,
+                  "crc32": "101e6560"
+                },
+                {
+                  "name": "257-c4.c4",
+                  "size": 8388608,
+                  "crc32": "bd2fc1b1"
+                },
+                {
+                  "name": "257-c5.c5",
+                  "size": 8388608,
+                  "crc32": "89775412"
+                },
+                {
+                  "name": "257-c6.c6",
+                  "size": 8388608,
+                  "crc32": "fa7200d5"
+                },
+                {
+                  "name": "257-c7.c7",
+                  "size": 8388608,
+                  "crc32": "7da11fe4"
+                },
+                {
+                  "name": "257-c8.c8",
+                  "size": 8388608,
+                  "crc32": "b1afa60b"
+                },
+                {
+                  "name": "257-m1.m1",
+                  "size": 262144,
+                  "crc32": "4b749113"
+                },
+                {
+                  "name": "257-v3.v3",
+                  "size": 4194304,
+                  "crc32": "4605036a"
+                }
+              ]
+            },
+            {
               "driver": "kof2000t",
               "title": "The King of Fighters 2000 (Optimized, Hack)",
               "localChips": 11,
@@ -13268,52 +13719,77 @@
                   "crc32": "4605036a"
                 }
               ]
-            },
-            {
-              "driver": "kof2ksp",
-              "title": "The King of Fighters 2000 (Special, Hack)",
-              "localChips": 9,
-              "chipCount": 15,
-              "missing": [
-                {
-                  "name": "257-p1sp.p1",
-                  "size": 1048576,
-                  "crc32": "a9742061"
-                },
-                {
-                  "name": "257-p2sp.sp2",
-                  "size": 4194304,
-                  "crc32": "48a1a381"
-                },
-                {
-                  "name": "257-c7sp.c7",
-                  "size": 8388608,
-                  "crc32": "110f72a3"
-                },
-                {
-                  "name": "257-c8sp.c8",
-                  "size": 8388608,
-                  "crc32": "4347f6af"
-                },
-                {
-                  "name": "257-m1d.m1",
-                  "size": 262144,
-                  "crc32": "d404db70"
-                },
-                {
-                  "name": "257-v3.v3",
-                  "size": 4194304,
-                  "crc32": "4605036a"
-                }
-              ]
             }
           ],
-          "driver": "kof2000t"
+          "driver": "kof2000"
         },
         {
           "source": "kof2001.zip",
           "status": "missing-chips",
           "candidates": [
+            {
+              "driver": "kof2001",
+              "title": "The King of Fighters 2001 (NGM-262?)",
+              "localChips": 4,
+              "chipCount": 15,
+              "missing": [
+                {
+                  "name": "262-p1-08-e0.p1",
+                  "size": 1048576,
+                  "crc32": "9381750d"
+                },
+                {
+                  "name": "262-p2-08-e0.sp2",
+                  "size": 4194304,
+                  "crc32": "8e0d8329"
+                },
+                {
+                  "name": "262-c1-08-e0.c1",
+                  "size": 8388608,
+                  "crc32": "99cc785a"
+                },
+                {
+                  "name": "262-c2-08-e0.c2",
+                  "size": 8388608,
+                  "crc32": "50368cbf"
+                },
+                {
+                  "name": "262-c3-08-e0.c3",
+                  "size": 8388608,
+                  "crc32": "fb14ff87"
+                },
+                {
+                  "name": "262-c4-08-e0.c4",
+                  "size": 8388608,
+                  "crc32": "4397faf8"
+                },
+                {
+                  "name": "262-c5-08-e0.c5",
+                  "size": 8388608,
+                  "crc32": "91f24be4"
+                },
+                {
+                  "name": "262-c6-08-e0.c6",
+                  "size": 8388608,
+                  "crc32": "a31e4403"
+                },
+                {
+                  "name": "262-c7-08-e0.c7",
+                  "size": 8388608,
+                  "crc32": "54d9d1ec"
+                },
+                {
+                  "name": "262-c8-08-e0.c8",
+                  "size": 8388608,
+                  "crc32": "59289a6b"
+                },
+                {
+                  "name": "265-262-m1.m1",
+                  "size": 262144,
+                  "crc32": "a7f8119f"
+                }
+              ]
+            },
             {
               "driver": "kof2k1fd",
               "title": "The King of Fighters 2001 (Fully Decrypted)",
@@ -13419,7 +13895,7 @@
               ]
             }
           ],
-          "driver": "kof2k1fd"
+          "driver": "kof2001"
         },
         {
           "source": "kof2001plus.zip",
@@ -14167,6 +14643,84 @@
           "status": "missing-chips",
           "candidates": [
             {
+              "driver": "kof2003",
+              "title": "The King of Fighters 2003 (NGM-2710, Export)",
+              "localChips": 0,
+              "chipCount": 14,
+              "missing": [
+                {
+                  "name": "271-p1c.p1",
+                  "size": 4194304,
+                  "crc32": "530ecc14"
+                },
+                {
+                  "name": "271-p2c.p2",
+                  "size": 4194304,
+                  "crc32": "fd568da9"
+                },
+                {
+                  "name": "271-p3c.p3",
+                  "size": 1048576,
+                  "crc32": "aec5b4a9"
+                },
+                {
+                  "name": "271-c1c.c1",
+                  "size": 8388608,
+                  "crc32": "b1dc25d0"
+                },
+                {
+                  "name": "271-c2c.c2",
+                  "size": 8388608,
+                  "crc32": "d5362437"
+                },
+                {
+                  "name": "271-c3c.c3",
+                  "size": 8388608,
+                  "crc32": "0a1fbeab"
+                },
+                {
+                  "name": "271-c4c.c4",
+                  "size": 8388608,
+                  "crc32": "87b19a0c"
+                },
+                {
+                  "name": "271-c5c.c5",
+                  "size": 8388608,
+                  "crc32": "704ea371"
+                },
+                {
+                  "name": "271-c6c.c6",
+                  "size": 8388608,
+                  "crc32": "20a1164c"
+                },
+                {
+                  "name": "271-c7c.c7",
+                  "size": 8388608,
+                  "crc32": "189aba7f"
+                },
+                {
+                  "name": "271-c8c.c8",
+                  "size": 8388608,
+                  "crc32": "20ec4fdc"
+                },
+                {
+                  "name": "271-m1c.m1",
+                  "size": 524288,
+                  "crc32": "f5515629"
+                },
+                {
+                  "name": "271-v1c.v1",
+                  "size": 8388608,
+                  "crc32": "ffa3f8c7"
+                },
+                {
+                  "name": "271-v2c.v2",
+                  "size": 8388608,
+                  "crc32": "5382c7d1"
+                }
+              ]
+            },
+            {
               "driver": "kof2k3fd",
               "title": "The King of Fighters 2003 (Fully Decrypted)",
               "localChips": 8,
@@ -14200,7 +14754,7 @@
               ]
             }
           ],
-          "driver": "kof2k3fd"
+          "driver": "kof2003"
         },
         {
           "source": "kof2004hero.zip",
@@ -15742,6 +16296,69 @@
               "missing": []
             },
             {
+              "driver": "kof99",
+              "title": "The King of Fighters '99 - Millennium Battle (NGM-2510)",
+              "localChips": 5,
+              "chipCount": 16,
+              "missing": [
+                {
+                  "name": "ka.neo-sma",
+                  "size": 262144,
+                  "crc32": "7766d09e"
+                },
+                {
+                  "name": "251-p1.p1",
+                  "size": 4194304,
+                  "crc32": "006e4532"
+                },
+                {
+                  "name": "251-p2.p2",
+                  "size": 4194304,
+                  "crc32": "90175f15"
+                },
+                {
+                  "name": "251-c1.c1",
+                  "size": 8388608,
+                  "crc32": "0f9e93fe"
+                },
+                {
+                  "name": "251-c2.c2",
+                  "size": 8388608,
+                  "crc32": "e71e2ea3"
+                },
+                {
+                  "name": "251-c3.c3",
+                  "size": 8388608,
+                  "crc32": "238755d2"
+                },
+                {
+                  "name": "251-c4.c4",
+                  "size": 8388608,
+                  "crc32": "438c8b22"
+                },
+                {
+                  "name": "251-c5.c5",
+                  "size": 8388608,
+                  "crc32": "0b0abd0a"
+                },
+                {
+                  "name": "251-c6.c6",
+                  "size": 8388608,
+                  "crc32": "65bbf281"
+                },
+                {
+                  "name": "251-c7.c7",
+                  "size": 8388608,
+                  "crc32": "ff65f62e"
+                },
+                {
+                  "name": "251-c8.c8",
+                  "size": 8388608,
+                  "crc32": "8d921c68"
+                }
+              ]
+            },
+            {
               "driver": "kof99cb",
               "title": "The King of Fighters '99 - Millennium Battle (Combo, Hack)",
               "localChips": 14,
@@ -15774,29 +16391,6 @@
                   "name": "152-p2sk.sp2",
                   "size": 4194304,
                   "crc32": "d322fb59"
-                }
-              ]
-            },
-            {
-              "driver": "kof99jh",
-              "title": "The King of Fighters '99 - Millennium Battle (Evolution, Hack)",
-              "localChips": 13,
-              "chipCount": 16,
-              "missing": [
-                {
-                  "name": "152-p1jh.p1",
-                  "size": 1048576,
-                  "crc32": "48fe95b5"
-                },
-                {
-                  "name": "152-p2jh.sp2",
-                  "size": 4194304,
-                  "crc32": "2fcd21a1"
-                },
-                {
-                  "name": "251-s1jh.s1",
-                  "size": 131072,
-                  "crc32": "599f5fac"
                 }
               ]
             }
@@ -17532,10 +18126,10 @@
           "status": "missing-chips",
           "candidates": [
             {
-              "driver": "pulstara",
-              "title": "Pulstar (alternate board)",
-              "localChips": 15,
-              "chipCount": 16,
+              "driver": "pulstar",
+              "title": "Pulstar",
+              "localChips": 13,
+              "chipCount": 14,
               "missing": [
                 {
                   "name": "089-v1.v1",
@@ -17545,10 +18139,10 @@
               ]
             },
             {
-              "driver": "pulstar",
-              "title": "Pulstar",
-              "localChips": 13,
-              "chipCount": 14,
+              "driver": "pulstara",
+              "title": "Pulstar (alternate board)",
+              "localChips": 15,
+              "chipCount": 16,
               "missing": [
                 {
                   "name": "089-v1.v1",
@@ -17591,12 +18185,19 @@
               ]
             }
           ],
-          "driver": "pulstara"
+          "driver": "pulstar"
         },
         {
           "source": "puzzlebobble1.zip",
-          "status": "missing-chips",
+          "status": "matched",
           "candidates": [
+            {
+              "driver": "pbobble",
+              "title": "Puzzle Bobble (Japan, B-System)",
+              "localChips": 6,
+              "chipCount": 6,
+              "missing": []
+            },
             {
               "driver": "pbobblen",
               "title": "Puzzle Bobble / Bust-A-Move (Neo-Geo, NGM-083)",
@@ -17634,7 +18235,68 @@
               ]
             }
           ],
-          "driver": "pbobblen"
+          "driver": "pbobble",
+          "chips": [
+            {
+              "name": "pb-ic18.ic18",
+              "size": 262144,
+              "crc32": "5de14f49",
+              "sha1": "91d537748f26e19a5c32de4b8dad341750de39ef",
+              "source": "puzzlebobble1.zip",
+              "entry": "PB-IC18.BIN",
+              "transform": "identity"
+            },
+            {
+              "name": "pb-ic2.ic2",
+              "size": 262144,
+              "crc32": "2abe07d1",
+              "sha1": "2bb78b606a7341d74cced0447f8bd5ccc635cc4c",
+              "source": "puzzlebobble1.zip",
+              "entry": "PB-IC2.BIN",
+              "transform": "identity"
+            },
+            {
+              "name": "pb-ic27.ic27",
+              "size": 131072,
+              "crc32": "26efa4c4",
+              "sha1": "795af8f6d23c2cbe2c811ec9ab1f14a4eee3f99e",
+              "source": "puzzlebobble1.zip",
+              "entry": "PB-IC27.BIN",
+              "transform": "identity"
+            },
+            {
+              "name": "pb-ic14.ic14",
+              "size": 524288,
+              "crc32": "55f90ea4",
+              "sha1": "793c79e5b72171124368ad09dd31235252c541f5",
+              "source": "puzzlebobble1.zip",
+              "entry": "PB-IC14.BIN",
+              "transform": "identity"
+            },
+            {
+              "name": "pb-ic9.ic9",
+              "size": 524288,
+              "crc32": "3253aac9",
+              "sha1": "916d85aa96e2914630833292a0655b0389b4a39b",
+              "source": "puzzlebobble1.zip",
+              "entry": "PB-IC9.BIN",
+              "transform": "identity"
+            },
+            {
+              "name": "pb-ic15.ic15",
+              "size": 1048576,
+              "crc32": "0840cbc4",
+              "sha1": "1adbd7aef44fa80832f63dfb8efdf69fd7256a57",
+              "source": "puzzlebobble1.zip",
+              "entry": "puzzb_v3.rom",
+              "transform": "identity"
+            }
+          ],
+          "pack": {
+            "path": "work/packs/fbneo/7f4da043471c88db0af33e63/pbobble.zip",
+            "sha256": "ae17f06748ed4556254c1de436eb57326ffcba153b2ff1db09ba71539ca3a33b",
+            "bytes": 1077424
+          }
         },
         {
           "source": "puzzlebobble2.zip",
@@ -19313,6 +19975,49 @@
           "status": "missing-chips",
           "candidates": [
             {
+              "driver": "sengoku3",
+              "title": "Sengoku 3 / Sengoku Densho 2001 (set 1)",
+              "localChips": 3,
+              "chipCount": 10,
+              "missing": [
+                {
+                  "name": "261-ph1.p1",
+                  "size": 2097152,
+                  "crc32": "e0d4bc0a"
+                },
+                {
+                  "name": "261-c1.c1",
+                  "size": 8388608,
+                  "crc32": "ded84d9c"
+                },
+                {
+                  "name": "261-c2.c2",
+                  "size": 8388608,
+                  "crc32": "b8eb4348"
+                },
+                {
+                  "name": "261-c3.c3",
+                  "size": 8388608,
+                  "crc32": "84e2034a"
+                },
+                {
+                  "name": "261-c4.c4",
+                  "size": 8388608,
+                  "crc32": "0b45ae53"
+                },
+                {
+                  "name": "261-m1.m1",
+                  "size": 524288,
+                  "crc32": "7d501c39"
+                },
+                {
+                  "name": "261-v2.v2",
+                  "size": 4194304,
+                  "crc32": "392a9c47"
+                }
+              ]
+            },
+            {
               "driver": "sengk3fd",
               "title": "Sengoku 3 / Sengoku Densho 2001 (Fully Decrypted)",
               "localChips": 9,
@@ -19380,32 +20085,9 @@
                   "crc32": "392a9c47"
                 }
               ]
-            },
-            {
-              "driver": "sengoku3s",
-              "title": "Sengoku 3 / Sengoku Densho 2001 (Evolution 1.0, FCHT hack)",
-              "localChips": 9,
-              "chipCount": 12,
-              "missing": [
-                {
-                  "name": "261-p1s.p1",
-                  "size": 1048576,
-                  "crc32": "20b15bb5"
-                },
-                {
-                  "name": "261-m1.m1",
-                  "size": 524288,
-                  "crc32": "7d501c39"
-                },
-                {
-                  "name": "261-v2.v2",
-                  "size": 4194304,
-                  "crc32": "392a9c47"
-                }
-              ]
             }
           ],
-          "driver": "sengk3fd"
+          "driver": "sengoku3"
         },
         {
           "source": "shocktroopers1.zip",
@@ -21845,49 +22527,21 @@
           "status": "unreadable-archive"
         }
       ],
-      "counts": {
-        "ambiguous-driver": 1,
-        "matched": 49,
-        "missing-chips": 44,
-        "unreadable-archive": 69,
-        "unrecognized": 18
-      }
-    },
-    "mame2003plus": {
-      "datSha256": "e1107634c5847b825d6769e19e38cee7581f2faedd213c2457580aa6a7d7303c",
-      "driverCount": 209,
       "firmware": {
         "required": [
-          "mamelo.lo",
-          "mame.sm1",
-          "sfix.sfx"
+          "000-lo.lo",
+          "sfix.sfix",
+          "sm1.sm1",
+          "sp-s3.sp1"
         ],
         "available": [
           {
-            "name": "mame.sm1",
+            "name": "000-lo.lo",
             "size": 131072,
-            "crc32": "97cf998b",
-            "sha1": "977387a7c76ef9b21d0b01fa69830e949a9a9626",
-            "source": "neoturfmasters.zip",
-            "entry": "NG-SM1.ROM",
-            "transform": "identity"
-          },
-          {
-            "name": "mamelo.lo",
-            "size": 65536,
-            "crc32": "e09e253c",
-            "sha1": "2b1c719531dac9bb503f22644e6e4236b91e7cfc",
+            "crc32": "5a86cff2",
+            "sha1": "5992277debadeb64d1c1c64b0a92d9293eaf7e4a",
             "source": "neoturfmasters.zip",
             "entry": "NG-LO.ROM",
-            "transform": "first-half"
-          },
-          {
-            "name": "sfix.sfx",
-            "size": 131072,
-            "crc32": "354029fc",
-            "sha1": "4ae4bf23b4c2acff875775d4cbff5583893ce2a1",
-            "source": "neoturfmasters.zip",
-            "entry": "NG-SFIX.ROM",
             "transform": "identity"
           },
           {
@@ -21900,12 +22554,96 @@
             "transform": "identity"
           }
         ],
-        "missing": [],
+        "missing": [
+          "sfix.sfix",
+          "sm1.sm1",
+          "sp-s3.sp1"
+        ],
         "usableBootOption": true,
         "pack": {
-          "path": "work/packs/mame2003plus/776715b5a12a06da7f1a56a7/neogeo.zip",
-          "sha256": "5f205011d7ba3d31f791c8ae86470ada8bb38d91357ae7b933cb5ebdcd097418",
-          "bytes": 67613
+          "path": "work/packs/fbneo/de7a00a1e7f2bb073aaaf2bb/neogeo.zip",
+          "sha256": "05383bf0ea421f836c7a5ff65accc36d2965a39d52e645a62593e318af8d179c",
+          "bytes": 35576
+        }
+      },
+      "counts": {
+        "ambiguous-driver": 1,
+        "matched": 51,
+        "missing-chips": 45,
+        "unreadable-archive": 69,
+        "unrecognized": 16
+      }
+    },
+    "mame2003plus": {
+      "datSha256": "e1107634c5847b825d6769e19e38cee7581f2faedd213c2457580aa6a7d7303c",
+      "driverCount": 4917,
+      "firmwares": {
+        "neogeo": {
+          "required": [
+            "mamelo.lo",
+            "mame.sm1",
+            "sfix.sfx"
+          ],
+          "available": [
+            {
+              "name": "mame.sm1",
+              "size": 131072,
+              "crc32": "97cf998b",
+              "sha1": "977387a7c76ef9b21d0b01fa69830e949a9a9626",
+              "source": "neoturfmasters.zip",
+              "entry": "NG-SM1.ROM",
+              "transform": "identity"
+            },
+            {
+              "name": "mamelo.lo",
+              "size": 65536,
+              "crc32": "e09e253c",
+              "sha1": "2b1c719531dac9bb503f22644e6e4236b91e7cfc",
+              "source": "neoturfmasters.zip",
+              "entry": "NG-LO.ROM",
+              "transform": "first-half"
+            },
+            {
+              "name": "sfix.sfx",
+              "size": 131072,
+              "crc32": "354029fc",
+              "sha1": "4ae4bf23b4c2acff875775d4cbff5583893ce2a1",
+              "source": "neoturfmasters.zip",
+              "entry": "NG-SFIX.ROM",
+              "transform": "identity"
+            },
+            {
+              "name": "sp-s2.sp1",
+              "size": 131072,
+              "crc32": "9036d879",
+              "sha1": "4f5ed7105b7128794654ce82b51723e16e389543",
+              "source": "neoturfmasters.zip",
+              "entry": "NEO-GEO.ROM",
+              "transform": "identity"
+            }
+          ],
+          "missing": [],
+          "usableBootOption": true,
+          "pack": {
+            "path": "work/packs/mame2003plus/776715b5a12a06da7f1a56a7/neogeo.zip",
+            "sha256": "5f205011d7ba3d31f791c8ae86470ada8bb38d91357ae7b933cb5ebdcd097418",
+            "bytes": 67613
+          }
+        },
+        "pgm": {
+          "required": [
+            "pgm_t01s.rom",
+            "pgm_m01s.rom",
+            "pgm_p01s.rom"
+          ],
+          "available": [],
+          "missing": [
+            "pgm_m01s.rom",
+            "pgm_p01s.rom",
+            "pgm_t01s.rom"
+          ],
+          "usableBootOption": true,
+          "pack": {}
         }
       },
       "archives": [
@@ -22781,7 +23519,90 @@
         },
         {
           "source": "cthd2003.zip",
-          "status": "unrecognized"
+          "status": "missing-chips",
+          "candidates": [
+            {
+              "driver": "cthd2003",
+              "title": "Crouching Tiger Hidden Dragon 2003 (The King of Fighters 2001 bootleg)",
+              "localChips": 4,
+              "chipCount": 16,
+              "missing": [
+                {
+                  "name": "5003-p1.bin",
+                  "size": 1048576,
+                  "crc32": "bb7602c1",
+                  "sha1": "abf329a40f34c88f7325b255e3bc090db1edaca4"
+                },
+                {
+                  "name": "5003-p2.bin",
+                  "size": 4194304,
+                  "crc32": "adc1c22b",
+                  "sha1": "271e0629989257a0d21d280c05df53df259414b1"
+                },
+                {
+                  "name": "5003-s1.bin",
+                  "size": 131072,
+                  "crc32": "5ba29aab",
+                  "sha1": "e7ea67268a10243693bff722e6fd2276ca540acf"
+                },
+                {
+                  "name": "5003-m1.bin",
+                  "size": 131072,
+                  "crc32": "1a8c274b",
+                  "sha1": "5f6f9c533f4a296a18c741ce59a69cf6f5c836b9"
+                },
+                {
+                  "name": "5003-c1.bin",
+                  "size": 8388608,
+                  "crc32": "68f54b67",
+                  "sha1": "e2869709b11ea2846799fe431211c83e928e103e"
+                },
+                {
+                  "name": "5003-c2.bin",
+                  "size": 8388608,
+                  "crc32": "2f8849d5",
+                  "sha1": "7ef74981aa056f5acab4ddabffd3e98b4cb970be"
+                },
+                {
+                  "name": "5003-c3.bin",
+                  "size": 8388608,
+                  "crc32": "ac4aff71",
+                  "sha1": "c983f642e68deaa40fee3e208f2dd55f3bacbdc1"
+                },
+                {
+                  "name": "5003-c4.bin",
+                  "size": 8388608,
+                  "crc32": "afef5d66",
+                  "sha1": "39fe785563fbea54bba88de60dcc62e2458bd74a"
+                },
+                {
+                  "name": "5003-c5.bin",
+                  "size": 8388608,
+                  "crc32": "c7c1ae50",
+                  "sha1": "f54f5be7513a5ce2f01ab107a2b26f6a9ee1f2a9"
+                },
+                {
+                  "name": "5003-c6.bin",
+                  "size": 8388608,
+                  "crc32": "613197f9",
+                  "sha1": "6d1fefa1be81b79e251e55a1352544c0298e4674"
+                },
+                {
+                  "name": "5003-c7.bin",
+                  "size": 8388608,
+                  "crc32": "64ddfe0f",
+                  "sha1": "361f3f4618009bf6419961266eb9ab5002bef53c"
+                },
+                {
+                  "name": "5003-c8.bin",
+                  "size": 8388608,
+                  "crc32": "917a1439",
+                  "sha1": "6f28d1d7c6edee1283f25e632c69204dbebe40af"
+                }
+              ]
+            }
+          ],
+          "driver": "cthd2003"
         },
         {
           "source": "cthd2003s2.zip",
@@ -23396,7 +24217,96 @@
         },
         {
           "source": "garou.zip",
-          "status": "unrecognized"
+          "status": "missing-chips",
+          "candidates": [
+            {
+              "driver": "garou",
+              "title": "Garou - Mark of the Wolves (set 1)",
+              "localChips": 5,
+              "chipCount": 18,
+              "missing": [
+                {
+                  "name": "253-sma.bin",
+                  "size": 262144,
+                  "crc32": "98bc93dc",
+                  "sha1": "01fe3d18b50f770e131e8d8eeff4c630ba8c9551"
+                },
+                {
+                  "name": "253-ep1.p1",
+                  "size": 2097152,
+                  "crc32": "ea3171a4",
+                  "sha1": "bbda40f652baa0dc5fc6a006c001a1bdb0df43f6"
+                },
+                {
+                  "name": "253-ep2.p2",
+                  "size": 2097152,
+                  "crc32": "382f704b",
+                  "sha1": "0ace9c84a8b8a0524fd9a503e7d872de1bf1bd52"
+                },
+                {
+                  "name": "253-ep3.p3",
+                  "size": 2097152,
+                  "crc32": "e395bfdd",
+                  "sha1": "6b50f5ac15bf66b7e4e9bff57594fd3d7530c831"
+                },
+                {
+                  "name": "253-ep4.p4",
+                  "size": 2097152,
+                  "crc32": "da92c08e",
+                  "sha1": "5556f983ebcebc33160e90a6a6cf589d54c8cedc"
+                },
+                {
+                  "name": "253-c1.bin",
+                  "size": 8388608,
+                  "crc32": "0603e046",
+                  "sha1": "5ef4557ce90ba65d36129de97be1fdc049c4a3d0"
+                },
+                {
+                  "name": "253-c2.bin",
+                  "size": 8388608,
+                  "crc32": "0917d2a4",
+                  "sha1": "d4ed3a13ae22f880fb399671c1752f1a0283f316"
+                },
+                {
+                  "name": "253-c3.bin",
+                  "size": 8388608,
+                  "crc32": "6737c92d",
+                  "sha1": "678f0c9cc1267bd131546981b9989bfb7289d8ba"
+                },
+                {
+                  "name": "253-c4.bin",
+                  "size": 8388608,
+                  "crc32": "5ba92ec6",
+                  "sha1": "aae36b050a3a0321026a96eba06dd184c0e2acca"
+                },
+                {
+                  "name": "253-c5.bin",
+                  "size": 8388608,
+                  "crc32": "3eab5557",
+                  "sha1": "47c433015aa81a0b0a1d3ee51382c4948b80c023"
+                },
+                {
+                  "name": "253-c6.bin",
+                  "size": 8388608,
+                  "crc32": "308d098b",
+                  "sha1": "b052f1fa9fbc69606004c250e2505360eaa24949"
+                },
+                {
+                  "name": "253-c7.bin",
+                  "size": 8388608,
+                  "crc32": "c0e995ae",
+                  "sha1": "8675ca787d28246174c313167f82557f021366fc"
+                },
+                {
+                  "name": "253-c8.bin",
+                  "size": 8388608,
+                  "crc32": "21a11303",
+                  "sha1": "fd61221ad257c185ef5c1f9694bd6b840b591af3"
+                }
+              ]
+            }
+          ],
+          "driver": "garou"
         },
         {
           "source": "ghostlop.zip",
@@ -23409,6 +24319,144 @@
         {
           "source": "goalgoalgoal.zip",
           "status": "unreadable-archive"
+        },
+        {
+          "source": "gridlee.zip",
+          "status": "matched",
+          "candidates": [
+            {
+              "driver": "gridlee",
+              "title": "Gridlee",
+              "localChips": 13,
+              "chipCount": 13,
+              "missing": []
+            }
+          ],
+          "driver": "gridlee",
+          "chips": [
+            {
+              "name": "gridfnla.bin",
+              "size": 4096,
+              "crc32": "1c43539e",
+              "sha1": "8b4a6f5c2c22bb021937157606d2129e2b01f718",
+              "source": "gridlee.zip",
+              "entry": "gridfnla.bin",
+              "transform": "identity"
+            },
+            {
+              "name": "gridfnlb.bin",
+              "size": 4096,
+              "crc32": "c48b91b8",
+              "sha1": "651210470ddf7c14f16f6c3046a9b8e903824ab8",
+              "source": "gridlee.zip",
+              "entry": "gridfnlb.bin",
+              "transform": "identity"
+            },
+            {
+              "name": "gridfnlc.bin",
+              "size": 4096,
+              "crc32": "6ad436dd",
+              "sha1": "f393b63077f249d34a8e85649aea58b27a0425b1",
+              "source": "gridlee.zip",
+              "entry": "gridfnlc.bin",
+              "transform": "identity"
+            },
+            {
+              "name": "gridfnld.bin",
+              "size": 4096,
+              "crc32": "f7188ddb",
+              "sha1": "eeb3f7dd8c61689cdd9992280ee1b3b5dc79a54c",
+              "source": "gridlee.zip",
+              "entry": "gridfnld.bin",
+              "transform": "identity"
+            },
+            {
+              "name": "gridfnle.bin",
+              "size": 4096,
+              "crc32": "d5330bee",
+              "sha1": "802bb5705d4cd22d556c1bcbcf730d688ca8e8ab",
+              "source": "gridlee.zip",
+              "entry": "gridfnle.bin",
+              "transform": "identity"
+            },
+            {
+              "name": "gridfnlf.bin",
+              "size": 4096,
+              "crc32": "695d16a3",
+              "sha1": "53d22cbedbedad8c89a964b6a38b7075c43cf03b",
+              "source": "gridlee.zip",
+              "entry": "gridfnlf.bin",
+              "transform": "identity"
+            },
+            {
+              "name": "gridpix0.bin",
+              "size": 4096,
+              "crc32": "e6ea15ae",
+              "sha1": "2c482e25ea44aafd63ca5533b5a2e2dd8bf89365",
+              "source": "gridlee.zip",
+              "entry": "gridpix0.bin",
+              "transform": "identity"
+            },
+            {
+              "name": "gridpix1.bin",
+              "size": 4096,
+              "crc32": "d722f459",
+              "sha1": "8cad028eefbba387bdd57fb8bb3a855ae314fb32",
+              "source": "gridlee.zip",
+              "entry": "gridpix1.bin",
+              "transform": "identity"
+            },
+            {
+              "name": "gridpix2.bin",
+              "size": 4096,
+              "crc32": "1e99143c",
+              "sha1": "89c2f772cd15f2c37c8167a03dc4c7d1c923e4c3",
+              "source": "gridlee.zip",
+              "entry": "gridpix2.bin",
+              "transform": "identity"
+            },
+            {
+              "name": "gridpix3.bin",
+              "size": 4096,
+              "crc32": "274342a0",
+              "sha1": "818cfd4132183d922ff4585c73f2cd6e4546c75b",
+              "source": "gridlee.zip",
+              "entry": "gridpix3.bin",
+              "transform": "identity"
+            },
+            {
+              "name": "grdrprom.bin",
+              "size": 2048,
+              "crc32": "f28f87ed",
+              "sha1": "736f38c3ec5455de1266aad348ba708d7201b21a",
+              "source": "gridlee.zip",
+              "entry": "grdrprom.bin",
+              "transform": "identity"
+            },
+            {
+              "name": "grdgprom.bin",
+              "size": 2048,
+              "crc32": "921b0328",
+              "sha1": "59d1a3d3a90bd680a75adca5dd1b4682236c673b",
+              "source": "gridlee.zip",
+              "entry": "grdgprom.bin",
+              "transform": "identity"
+            },
+            {
+              "name": "grdbprom.bin",
+              "size": 2048,
+              "crc32": "04350348",
+              "sha1": "098fec3073143e0b8746e728d7d321f2a353286f",
+              "source": "gridlee.zip",
+              "entry": "grdbprom.bin",
+              "transform": "identity"
+            }
+          ],
+          "pack": {
+            "path": "work/packs/fbneo/73ea39727243588c3bab3e50/gridlee.zip",
+            "sha256": "958b7efce391acd5c9af1544c7d82c5e37620b827403ad6b2799a0649d425b30",
+            "bytes": 26267
+          }
         },
         {
           "source": "gururin.zip",
@@ -24013,11 +25061,177 @@
         },
         {
           "source": "kof2000.zip",
-          "status": "unrecognized"
+          "status": "missing-chips",
+          "candidates": [
+            {
+              "driver": "kof2000",
+              "title": "The King of Fighters 2000",
+              "localChips": 3,
+              "chipCount": 16,
+              "missing": [
+                {
+                  "name": "257-sma.bin",
+                  "size": 262144,
+                  "crc32": "71c6e6bb",
+                  "sha1": "1bd29ded4c6b29780db8e8b772c452189699ca89"
+                },
+                {
+                  "name": "257-p1.bin",
+                  "size": 4194304,
+                  "crc32": "60947b4c",
+                  "sha1": "5faa0a7ac7734d6c8e276589bd12dd574264647d"
+                },
+                {
+                  "name": "257-p2.bin",
+                  "size": 4194304,
+                  "crc32": "1b7ec415",
+                  "sha1": "f19fa44e9ee5b5a6eb4a051349d6bc4acc3bbbdb"
+                },
+                {
+                  "name": "257-m1.bin",
+                  "size": 262144,
+                  "crc32": "4b749113",
+                  "sha1": "2af2361146edd0ce3966614d90165a5c1afb8de4"
+                },
+                {
+                  "name": "257-v3.bin",
+                  "size": 4194304,
+                  "crc32": "4605036a",
+                  "sha1": "51b228a0600d38a6ec37aec4822879ec3b0ee106"
+                },
+                {
+                  "name": "257-c1.bin",
+                  "size": 8388608,
+                  "crc32": "cef1cdfa",
+                  "sha1": "6135080f3a6b4712b76cc217edcc58e72b55c2b9"
+                },
+                {
+                  "name": "257-c2.bin",
+                  "size": 8388608,
+                  "crc32": "f7bf0003",
+                  "sha1": "9f7b19a2100cf7d12867e742f440dd5277b4f895"
+                },
+                {
+                  "name": "257-c3.bin",
+                  "size": 8388608,
+                  "crc32": "101e6560",
+                  "sha1": "8073ae1139e215d1167f8d32c14079a46ce3ee1c"
+                },
+                {
+                  "name": "257-c4.bin",
+                  "size": 8388608,
+                  "crc32": "bd2fc1b1",
+                  "sha1": "da0006761923ad49b404a08d7a151193ee307a69"
+                },
+                {
+                  "name": "257-c5.bin",
+                  "size": 8388608,
+                  "crc32": "89775412",
+                  "sha1": "b221b30224bc4239f1b3c2d2fd1cd4fa84e3523c"
+                },
+                {
+                  "name": "257-c6.bin",
+                  "size": 8388608,
+                  "crc32": "fa7200d5",
+                  "sha1": "6f2b0d38af34e280d56a58955400e5c679906871"
+                },
+                {
+                  "name": "257-c7.bin",
+                  "size": 8388608,
+                  "crc32": "7da11fe4",
+                  "sha1": "065336cf166807acb6c8569d59d3bf37a19b0a42"
+                },
+                {
+                  "name": "257-c8.bin",
+                  "size": 8388608,
+                  "crc32": "b1afa60b",
+                  "sha1": "b916184f5cfe4121752270f4f65abf35d8eb0519"
+                }
+              ]
+            }
+          ],
+          "driver": "kof2000"
         },
         {
           "source": "kof2001.zip",
-          "status": "unrecognized"
+          "status": "missing-chips",
+          "candidates": [
+            {
+              "driver": "kof2001",
+              "title": "The King of Fighters 2001",
+              "localChips": 4,
+              "chipCount": 15,
+              "missing": [
+                {
+                  "name": "262-p1.bin",
+                  "size": 1048576,
+                  "crc32": "9381750d",
+                  "sha1": "dcfecd69e563ff52fe07d23c5372d0f748b07819"
+                },
+                {
+                  "name": "262-p2.bin",
+                  "size": 4194304,
+                  "crc32": "8e0d8329",
+                  "sha1": "10dcc1baf0aaf1fc84c4d856bca6bcff85aed2bc"
+                },
+                {
+                  "name": "265-262-m1.bin",
+                  "size": 262144,
+                  "crc32": "a7f8119f",
+                  "sha1": "71805b39b8b09c32425cf39f9de59b2f755976c2"
+                },
+                {
+                  "name": "262-c1.bin",
+                  "size": 8388608,
+                  "crc32": "99cc785a",
+                  "sha1": "374f0674871d0196fa274aa6c5956d7b3848d5da"
+                },
+                {
+                  "name": "262-c2.bin",
+                  "size": 8388608,
+                  "crc32": "50368cbf",
+                  "sha1": "5d9e206e98e0b0c7735b72ea46b45058fdec2352"
+                },
+                {
+                  "name": "262-c3.bin",
+                  "size": 8388608,
+                  "crc32": "fb14ff87",
+                  "sha1": "445a8db2fc69eff54a252700f2d3a89244c58e75"
+                },
+                {
+                  "name": "262-c4.bin",
+                  "size": 8388608,
+                  "crc32": "4397faf8",
+                  "sha1": "6752b394f6647502a649a3e62bd3442f936b733e"
+                },
+                {
+                  "name": "262-c5.bin",
+                  "size": 8388608,
+                  "crc32": "91f24be4",
+                  "sha1": "88190c41f7d4a0f4b1982149fc9acfc640af498d"
+                },
+                {
+                  "name": "262-c6.bin",
+                  "size": 8388608,
+                  "crc32": "a31e4403",
+                  "sha1": "5cd1a14703aa58810e2377dfb7353c61e9dc9c1f"
+                },
+                {
+                  "name": "262-c7.bin",
+                  "size": 8388608,
+                  "crc32": "54d9d1ec",
+                  "sha1": "80c3a8ec39130dd5d3da561f287709da6b8abcf4"
+                },
+                {
+                  "name": "262-c8.bin",
+                  "size": 8388608,
+                  "crc32": "59289a6b",
+                  "sha1": "ddfce7c85b2a144975db5bb14b4b51aaf881880e"
+                }
+              ]
+            }
+          ],
+          "driver": "kof2001"
         },
         {
           "source": "kof2001plus.zip",
@@ -24475,7 +25689,102 @@
         },
         {
           "source": "kof2003.zip",
-          "status": "unrecognized"
+          "status": "missing-chips",
+          "candidates": [
+            {
+              "driver": "kof2003",
+              "title": "The King of Fighters 2003 (World / US, MVS)",
+              "localChips": 0,
+              "chipCount": 14,
+              "missing": [
+                {
+                  "name": "271-p1c.bin",
+                  "size": 4194304,
+                  "crc32": "530ecc14",
+                  "sha1": "812cf7e9902af3f5e9e330b7c05c2171b139ad2b"
+                },
+                {
+                  "name": "271-p2c.bin",
+                  "size": 4194304,
+                  "crc32": "fd568da9",
+                  "sha1": "46364906a1e81dc251117e91a1a7b43af1373ada"
+                },
+                {
+                  "name": "271-p3c.bin",
+                  "size": 1048576,
+                  "crc32": "aec5b4a9",
+                  "sha1": "74087f785590eda5898ce146029818f86ced42b6"
+                },
+                {
+                  "name": "271-m1c.bin",
+                  "size": 524288,
+                  "crc32": "f5515629",
+                  "sha1": "7516bf1b0207a3c8d41dc30c478f8d8b1f71304b"
+                },
+                {
+                  "name": "271-v1c.bin",
+                  "size": 8388608,
+                  "crc32": "ffa3f8c7",
+                  "sha1": "7cf4a933973ca23b7f87c81151d8659e6ec4bd20"
+                },
+                {
+                  "name": "271-v2c.bin",
+                  "size": 8388608,
+                  "crc32": "5382c7d1",
+                  "sha1": "1bf999705eda80ba1e7b0d6bdd010d9bfb18bd76"
+                },
+                {
+                  "name": "271-c1c.bin",
+                  "size": 8388608,
+                  "crc32": "b1dc25d0",
+                  "sha1": "50adc3c60d5b4b3abd10a49db2267306c6dbd772"
+                },
+                {
+                  "name": "271-c2c.bin",
+                  "size": 8388608,
+                  "crc32": "d5362437",
+                  "sha1": "66db36522dc09106388c707252df9fe1c88b4856"
+                },
+                {
+                  "name": "271-c3c.bin",
+                  "size": 8388608,
+                  "crc32": "0a1fbeab",
+                  "sha1": "9fe30d36ba98d00fda010832ff2f27783dd577c1"
+                },
+                {
+                  "name": "271-c4c.bin",
+                  "size": 8388608,
+                  "crc32": "87b19a0c",
+                  "sha1": "b72a8e7d9124ce859b5149bb4381ba481c161ea5"
+                },
+                {
+                  "name": "271-c5c.bin",
+                  "size": 8388608,
+                  "crc32": "704ea371",
+                  "sha1": "e75b80422f0d72eac826f8ffadf79efeccaab124"
+                },
+                {
+                  "name": "271-c6c.bin",
+                  "size": 8388608,
+                  "crc32": "20a1164c",
+                  "sha1": "c9843b37612a16fc95f6851793b1cfb5d49d811d"
+                },
+                {
+                  "name": "271-c7c.bin",
+                  "size": 8388608,
+                  "crc32": "189aba7f",
+                  "sha1": "7152195a57ad36b28290810fe87ed8c206262ba9"
+                },
+                {
+                  "name": "271-c8c.bin",
+                  "size": 8388608,
+                  "crc32": "20ec4fdc",
+                  "sha1": "deb5f7ec5a090e419b9d1a6a74877bee081198e2"
+                }
+              ]
+            }
+          ],
+          "driver": "kof2003"
         },
         {
           "source": "kof2004hero.zip",
@@ -25817,7 +27126,84 @@
         },
         {
           "source": "kof99.zip",
-          "status": "unrecognized"
+          "status": "missing-chips",
+          "candidates": [
+            {
+              "driver": "kof99",
+              "title": "The King of Fighters '99 - Millennium Battle (set 1)",
+              "localChips": 5,
+              "chipCount": 16,
+              "missing": [
+                {
+                  "name": "251-sma.kc",
+                  "size": 262144,
+                  "crc32": "6c9d0647",
+                  "sha1": "2a0ce62ca6c18007e8fbe1b60475c7874ab79389"
+                },
+                {
+                  "name": "251-p1.bin",
+                  "size": 4194304,
+                  "crc32": "006e4532",
+                  "sha1": "47791ab4044ad55988b1d3412d95b65b91a163c8"
+                },
+                {
+                  "name": "251-pg2.bin",
+                  "size": 4194304,
+                  "crc32": "d9057f51",
+                  "sha1": "8d365b4dd40351495df99d6c765df1434b0b0548"
+                },
+                {
+                  "name": "251-c1.bin",
+                  "size": 8388608,
+                  "crc32": "0f9e93fe",
+                  "sha1": "c7d77f0833c6f526f632e4f2dce59e302f6b9a15"
+                },
+                {
+                  "name": "251-c2.bin",
+                  "size": 8388608,
+                  "crc32": "e71e2ea3",
+                  "sha1": "39c7a326fddbcca3b29c68cdc96aad4d62295c0f"
+                },
+                {
+                  "name": "251-c3.bin",
+                  "size": 8388608,
+                  "crc32": "238755d2",
+                  "sha1": "01125b5c7a28e350f091280b041954fd1ac7c98f"
+                },
+                {
+                  "name": "251-c4.bin",
+                  "size": 8388608,
+                  "crc32": "438c8b22",
+                  "sha1": "ffbc643f5b27dd00f2f95d4ef4c5f29ee814722b"
+                },
+                {
+                  "name": "251-c5.bin",
+                  "size": 8388608,
+                  "crc32": "0b0abd0a",
+                  "sha1": "d5ad324fe523bdc6f09209d236cc4932524a48f1"
+                },
+                {
+                  "name": "251-c6.bin",
+                  "size": 8388608,
+                  "crc32": "65bbf281",
+                  "sha1": "79ae174667a23dabcfe865b6cd6133c86098452e"
+                },
+                {
+                  "name": "251-c7.bin",
+                  "size": 8388608,
+                  "crc32": "ff65f62e",
+                  "sha1": "7cd335fede05b56e15db90ce407c1183a78da4e9"
+                },
+                {
+                  "name": "251-c8.bin",
+                  "size": 8388608,
+                  "crc32": "8d921c68",
+                  "sha1": "42acf1d27d52a8e3b6262eb7df50693c0b135565"
+                }
+              ]
+            }
+          ],
+          "driver": "kof99"
         },
         {
           "source": "kofspecial2004.zip",
@@ -27676,6 +29062,13 @@
               "missing": []
             },
             {
+              "driver": "pbobble",
+              "title": "Puzzle Bobble (Japan, B-System)",
+              "localChips": 6,
+              "chipCount": 6,
+              "missing": []
+            },
+            {
               "driver": "pbobblna",
               "title": "Puzzle Bobble / Bust-A-Move (Neo-Geo) (set 2)",
               "localChips": 6,
@@ -29370,7 +30763,54 @@
         },
         {
           "source": "sengoku3.zip",
-          "status": "unrecognized"
+          "status": "missing-chips",
+          "candidates": [
+            {
+              "driver": "sengoku3",
+              "title": "Sengoku 3",
+              "localChips": 4,
+              "chipCount": 10,
+              "missing": [
+                {
+                  "name": "261-p1.bin",
+                  "size": 2097152,
+                  "crc32": "e0d4bc0a",
+                  "sha1": "8df366097f224771ca6d1aa5c1691cd46776cd12"
+                },
+                {
+                  "name": "261-v2.bin",
+                  "size": 4194304,
+                  "crc32": "392a9c47",
+                  "sha1": "7ab90a54089236ca6c3ef1af8e566a8025d38159"
+                },
+                {
+                  "name": "261-c1.bin",
+                  "size": 8388608,
+                  "crc32": "ded84d9c",
+                  "sha1": "d960523b813d4fae06d716298d4e431a5c77a0c5"
+                },
+                {
+                  "name": "261-c2.bin",
+                  "size": 8388608,
+                  "crc32": "b8eb4348",
+                  "sha1": "619d24312549932959481fa58f43f11c048e1ca5"
+                },
+                {
+                  "name": "261-c3.bin",
+                  "size": 8388608,
+                  "crc32": "84e2034a",
+                  "sha1": "38ec4ae4b86933a25c9a03799b8cade4b1346401"
+                },
+                {
+                  "name": "261-c4.bin",
+                  "size": 8388608,
+                  "crc32": "0b45ae53",
+                  "sha1": "a19fb21408ab633aee8bbf38bf43b5e26766b355"
+                }
+              ]
+            }
+          ],
+          "driver": "sengoku3"
         },
         {
           "source": "shocktroopers1.zip",
@@ -32048,11 +33488,1541 @@
           "status": "unreadable-archive"
         }
       ],
+      "firmware": {
+        "required": [
+          "mamelo.lo",
+          "mame.sm1",
+          "sfix.sfx"
+        ],
+        "available": [
+          {
+            "name": "mame.sm1",
+            "size": 131072,
+            "crc32": "97cf998b",
+            "sha1": "977387a7c76ef9b21d0b01fa69830e949a9a9626",
+            "source": "neoturfmasters.zip",
+            "entry": "NG-SM1.ROM",
+            "transform": "identity"
+          },
+          {
+            "name": "mamelo.lo",
+            "size": 65536,
+            "crc32": "e09e253c",
+            "sha1": "2b1c719531dac9bb503f22644e6e4236b91e7cfc",
+            "source": "neoturfmasters.zip",
+            "entry": "NG-LO.ROM",
+            "transform": "first-half"
+          },
+          {
+            "name": "sfix.sfx",
+            "size": 131072,
+            "crc32": "354029fc",
+            "sha1": "4ae4bf23b4c2acff875775d4cbff5583893ce2a1",
+            "source": "neoturfmasters.zip",
+            "entry": "NG-SFIX.ROM",
+            "transform": "identity"
+          },
+          {
+            "name": "sp-s2.sp1",
+            "size": 131072,
+            "crc32": "9036d879",
+            "sha1": "4f5ed7105b7128794654ce82b51723e16e389543",
+            "source": "neoturfmasters.zip",
+            "entry": "NEO-GEO.ROM",
+            "transform": "identity"
+          }
+        ],
+        "missing": [],
+        "usableBootOption": true,
+        "pack": {
+          "path": "work/packs/mame2003plus/776715b5a12a06da7f1a56a7/neogeo.zip",
+          "sha256": "5f205011d7ba3d31f791c8ae86470ada8bb38d91357ae7b933cb5ebdcd097418",
+          "bytes": 67613
+        }
+      },
       "counts": {
-        "matched": 65,
-        "missing-chips": 18,
+        "matched": 66,
+        "missing-chips": 25,
         "unreadable-archive": 69,
-        "unrecognized": 29
+        "unrecognized": 22
+      }
+    },
+    "cps1": {
+      "datSha256": "5e5f8a2412076bcb9c82d81c6f51a398d0bce862eb8822c0c559c6e16ee25fe1",
+      "driverCount": 227,
+      "firmwares": {},
+      "archives": [
+        {
+          "source": "2020superbaseball.zip",
+          "status": "unreadable-archive"
+        },
+        {
+          "source": "3countbout.zip",
+          "status": "unreadable-archive"
+        },
+        {
+          "source": "aggressorsofdarkkombat.zip",
+          "status": "unrecognized"
+        },
+        {
+          "source": "alphamission2.zip",
+          "status": "unreadable-archive"
+        },
+        {
+          "source": "androdunos.zip",
+          "status": "unreadable-archive"
+        },
+        {
+          "source": "artoffighting1.zip",
+          "status": "unreadable-archive"
+        },
+        {
+          "source": "artoffighting2.zip",
+          "status": "unrecognized"
+        },
+        {
+          "source": "artoffighting3.zip",
+          "status": "unrecognized"
+        },
+        {
+          "source": "bakatonosmahjong.zip",
+          "status": "unreadable-archive"
+        },
+        {
+          "source": "bangbead.zip",
+          "status": "unreadable-archive"
+        },
+        {
+          "source": "baseballstars2.zip",
+          "status": "unreadable-archive"
+        },
+        {
+          "source": "baseballstarsprofessional.zip",
+          "status": "unreadable-archive"
+        },
+        {
+          "source": "battleflipshot.zip",
+          "status": "unreadable-archive"
+        },
+        {
+          "source": "blazingstar.zip",
+          "status": "unrecognized"
+        },
+        {
+          "source": "bluesjourney.zip",
+          "status": "unreadable-archive"
+        },
+        {
+          "source": "breakers.zip",
+          "status": "unrecognized"
+        },
+        {
+          "source": "breakersrevenge.zip",
+          "status": "unrecognized"
+        },
+        {
+          "source": "burningfight.zip",
+          "status": "unreadable-archive"
+        },
+        {
+          "source": "captaintomaday.zip",
+          "status": "unreadable-archive"
+        },
+        {
+          "source": "columns.zip",
+          "status": "unreadable-archive"
+        },
+        {
+          "source": "crossedswords.zip",
+          "status": "unreadable-archive"
+        },
+        {
+          "source": "cthd2003.zip",
+          "status": "unrecognized"
+        },
+        {
+          "source": "cthd2003s2.zip",
+          "status": "unrecognized"
+        },
+        {
+          "source": "cthd2003superplus.zip",
+          "status": "unrecognized"
+        },
+        {
+          "source": "cyberlip.zip",
+          "status": "unreadable-archive"
+        },
+        {
+          "source": "doubledragon.zip",
+          "status": "unrecognized"
+        },
+        {
+          "source": "eightman.zip",
+          "status": "unreadable-archive"
+        },
+        {
+          "source": "fatalfury1.zip",
+          "status": "unreadable-archive"
+        },
+        {
+          "source": "fatalfury2.zip",
+          "status": "unreadable-archive"
+        },
+        {
+          "source": "fatalfury3.zip",
+          "status": "unrecognized"
+        },
+        {
+          "source": "fatalfuryspecial.zip",
+          "status": "unrecognized"
+        },
+        {
+          "source": "fightfever.zip",
+          "status": "unreadable-archive"
+        },
+        {
+          "source": "footballfrenzy.zip",
+          "status": "unreadable-archive"
+        },
+        {
+          "source": "galaxyfight.zip",
+          "status": "unrecognized"
+        },
+        {
+          "source": "ganryu.zip",
+          "status": "unreadable-archive"
+        },
+        {
+          "source": "garou.zip",
+          "status": "unrecognized"
+        },
+        {
+          "source": "ghostlop.zip",
+          "status": "unreadable-archive"
+        },
+        {
+          "source": "ghostpilots.zip",
+          "status": "unreadable-archive"
+        },
+        {
+          "source": "goalgoalgoal.zip",
+          "status": "unreadable-archive"
+        },
+        {
+          "source": "gridlee.zip",
+          "status": "unrecognized"
+        },
+        {
+          "source": "gururin.zip",
+          "status": "unreadable-archive"
+        },
+        {
+          "source": "jonasindiana.zip",
+          "status": "unreadable-archive"
+        },
+        {
+          "source": "jyanshindensetsu.zip",
+          "status": "unreadable-archive"
+        },
+        {
+          "source": "kabukiklash.zip",
+          "status": "unrecognized"
+        },
+        {
+          "source": "karnovsrevenge.zip",
+          "status": "unreadable-archive"
+        },
+        {
+          "source": "kingofgladiator.zip",
+          "status": "unrecognized"
+        },
+        {
+          "source": "kingofthemonsters1.zip",
+          "status": "unreadable-archive"
+        },
+        {
+          "source": "kingofthemonsters2.zip",
+          "status": "unreadable-archive"
+        },
+        {
+          "source": "kizunaencounter.zip",
+          "status": "unrecognized"
+        },
+        {
+          "source": "kof10th.zip",
+          "status": "unrecognized"
+        },
+        {
+          "source": "kof10thextraplus.zip",
+          "status": "unrecognized"
+        },
+        {
+          "source": "kof10thunique.zip",
+          "status": "unrecognized"
+        },
+        {
+          "source": "kof2000.zip",
+          "status": "unrecognized"
+        },
+        {
+          "source": "kof2001.zip",
+          "status": "unrecognized"
+        },
+        {
+          "source": "kof2001plus.zip",
+          "status": "unrecognized"
+        },
+        {
+          "source": "kof2001pluss2.zip",
+          "status": "unrecognized"
+        },
+        {
+          "source": "kof2002.zip",
+          "status": "unrecognized"
+        },
+        {
+          "source": "kof2002magicplus.zip",
+          "status": "unrecognized"
+        },
+        {
+          "source": "kof2002magicplus2.zip",
+          "status": "unrecognized"
+        },
+        {
+          "source": "kof2002plus.zip",
+          "status": "unrecognized"
+        },
+        {
+          "source": "kof2002pluss2.zip",
+          "status": "unrecognized"
+        },
+        {
+          "source": "kof2002pluss3.zip",
+          "status": "unrecognized"
+        },
+        {
+          "source": "kof2003.zip",
+          "status": "unrecognized"
+        },
+        {
+          "source": "kof2004hero.zip",
+          "status": "unrecognized"
+        },
+        {
+          "source": "kof2004ultraplus.zip",
+          "status": "unrecognized"
+        },
+        {
+          "source": "kof94.zip",
+          "status": "unrecognized"
+        },
+        {
+          "source": "kof95.zip",
+          "status": "unrecognized"
+        },
+        {
+          "source": "kof96.zip",
+          "status": "unrecognized"
+        },
+        {
+          "source": "kof96bootleg.zip",
+          "status": "unrecognized"
+        },
+        {
+          "source": "kof97.zip",
+          "status": "unrecognized"
+        },
+        {
+          "source": "kof97plus.zip",
+          "status": "unrecognized"
+        },
+        {
+          "source": "kof97pluss2.zip",
+          "status": "unrecognized"
+        },
+        {
+          "source": "kof98.zip",
+          "status": "unrecognized"
+        },
+        {
+          "source": "kof99.zip",
+          "status": "unrecognized"
+        },
+        {
+          "source": "kofspecial2004.zip",
+          "status": "unrecognized"
+        },
+        {
+          "source": "kofspecial2004plus.zip",
+          "status": "unrecognized"
+        },
+        {
+          "source": "lansquenet2004.zip",
+          "status": "unrecognized"
+        },
+        {
+          "source": "lastresort.zip",
+          "status": "unreadable-archive"
+        },
+        {
+          "source": "leaguebowling.zip",
+          "status": "unreadable-archive"
+        },
+        {
+          "source": "legendofsuccessjoe.zip",
+          "status": "unreadable-archive"
+        },
+        {
+          "source": "magicaldrop2.zip",
+          "status": "unreadable-archive"
+        },
+        {
+          "source": "magicaldrop3.zip",
+          "status": "unrecognized"
+        },
+        {
+          "source": "magicianlord.zip",
+          "status": "unreadable-archive"
+        },
+        {
+          "source": "mahjongkyoretsuden.zip",
+          "status": "unreadable-archive"
+        },
+        {
+          "source": "marukosdeluxequiz.zip",
+          "status": "unrecognized"
+        },
+        {
+          "source": "metalslug1.zip",
+          "status": "unrecognized"
+        },
+        {
+          "source": "metalslug2.zip",
+          "status": "unrecognized"
+        },
+        {
+          "source": "metalslug3.zip",
+          "status": "unrecognized"
+        },
+        {
+          "source": "metalslug4.zip",
+          "status": "unrecognized"
+        },
+        {
+          "source": "metalslug4plus.zip",
+          "status": "unrecognized"
+        },
+        {
+          "source": "metalslug5.zip",
+          "status": "unrecognized"
+        },
+        {
+          "source": "metalslug5plus.zip",
+          "status": "unrecognized"
+        },
+        {
+          "source": "metalslugx.zip",
+          "status": "unrecognized"
+        },
+        {
+          "source": "minnasanookagesa.zip",
+          "status": "unreadable-archive"
+        },
+        {
+          "source": "moneyidolexchanger.zip",
+          "status": "unrecognized"
+        },
+        {
+          "source": "mutationnation.zip",
+          "status": "unreadable-archive"
+        },
+        {
+          "source": "nam1975.zip",
+          "status": "unreadable-archive"
+        },
+        {
+          "source": "neobomberman.zip",
+          "status": "unrecognized"
+        },
+        {
+          "source": "neodriftout.zip",
+          "status": "unrecognized"
+        },
+        {
+          "source": "neogeocup98.zip",
+          "status": "unrecognized"
+        },
+        {
+          "source": "neomr.do.zip",
+          "status": "unreadable-archive"
+        },
+        {
+          "source": "neonopanepon.zip",
+          "status": "unreadable-archive"
+        },
+        {
+          "source": "neopong.zip",
+          "status": "unreadable-archive"
+        },
+        {
+          "source": "neoturfmasters.zip",
+          "status": "unrecognized"
+        },
+        {
+          "source": "nightmareinthedark.zip",
+          "status": "unrecognized"
+        },
+        {
+          "source": "ninjacombat.zip",
+          "status": "unreadable-archive"
+        },
+        {
+          "source": "ninjacommando.zip",
+          "status": "unreadable-archive"
+        },
+        {
+          "source": "ninjamasters.zip",
+          "status": "unrecognized"
+        },
+        {
+          "source": "overtop.zip",
+          "status": "unrecognized"
+        },
+        {
+          "source": "panicbomber.zip",
+          "status": "unreadable-archive"
+        },
+        {
+          "source": "pleasuregoal.zip",
+          "status": "unrecognized"
+        },
+        {
+          "source": "pochi&nyaa.zip",
+          "status": "unrecognized"
+        },
+        {
+          "source": "pokernight.zip",
+          "status": "unreadable-archive"
+        },
+        {
+          "source": "popnbounce.zip",
+          "status": "unreadable-archive"
+        },
+        {
+          "source": "powerinstinctmatrimelee.zip",
+          "status": "unrecognized"
+        },
+        {
+          "source": "powerspikes2.zip",
+          "status": "unreadable-archive"
+        },
+        {
+          "source": "prehistoricisle2.zip",
+          "status": "unrecognized"
+        },
+        {
+          "source": "pulstar.zip",
+          "status": "unrecognized"
+        },
+        {
+          "source": "puzzlebobble1.zip",
+          "status": "unrecognized"
+        },
+        {
+          "source": "puzzlebobble2.zip",
+          "status": "unrecognized"
+        },
+        {
+          "source": "puzzled.zip",
+          "status": "unreadable-archive"
+        },
+        {
+          "source": "puzzledepon.zip",
+          "status": "unreadable-archive"
+        },
+        {
+          "source": "puzzledeponr.zip",
+          "status": "unreadable-archive"
+        },
+        {
+          "source": "quizdaisousasen1.zip",
+          "status": "unreadable-archive"
+        },
+        {
+          "source": "quizdaisousasen2.zip",
+          "status": "unreadable-archive"
+        },
+        {
+          "source": "quizkingoffighters.zip",
+          "status": "unrecognized"
+        },
+        {
+          "source": "rageofthedragons.zip",
+          "status": "unrecognized"
+        },
+        {
+          "source": "ragnagard.zip",
+          "status": "unrecognized"
+        },
+        {
+          "source": "realboutfatalfury1.zip",
+          "status": "unrecognized"
+        },
+        {
+          "source": "realboutfatalfury2.zip",
+          "status": "unrecognized"
+        },
+        {
+          "source": "realboutfatalfuryspecial.zip",
+          "status": "unrecognized"
+        },
+        {
+          "source": "ridinghero.zip",
+          "status": "unreadable-archive"
+        },
+        {
+          "source": "roboarmy.zip",
+          "status": "unreadable-archive"
+        },
+        {
+          "source": "samuraishodown1.zip",
+          "status": "unrecognized"
+        },
+        {
+          "source": "samuraishodown2.zip",
+          "status": "unrecognized"
+        },
+        {
+          "source": "samuraishodown3.zip",
+          "status": "unrecognized"
+        },
+        {
+          "source": "samuraishodown4.zip",
+          "status": "unrecognized"
+        },
+        {
+          "source": "samuraishodown5.zip",
+          "status": "unrecognized"
+        },
+        {
+          "source": "samuraishodown5special.zip",
+          "status": "unrecognized"
+        },
+        {
+          "source": "savagereign.zip",
+          "status": "unrecognized"
+        },
+        {
+          "source": "sengoku1.zip",
+          "status": "unreadable-archive"
+        },
+        {
+          "source": "sengoku2.zip",
+          "status": "unrecognized"
+        },
+        {
+          "source": "sengoku3.zip",
+          "status": "unrecognized"
+        },
+        {
+          "source": "shocktroopers1.zip",
+          "status": "unrecognized"
+        },
+        {
+          "source": "shocktroopers2.zip",
+          "status": "unrecognized"
+        },
+        {
+          "source": "snkvscapcom.zip",
+          "status": "unrecognized"
+        },
+        {
+          "source": "snkvscapcomplus.zip",
+          "status": "unrecognized"
+        },
+        {
+          "source": "snkvscapcompluss2.zip",
+          "status": "unrecognized"
+        },
+        {
+          "source": "snkvscapcomsuperplus.zip",
+          "status": "unrecognized"
+        },
+        {
+          "source": "soccerbrawl.zip",
+          "status": "unreadable-archive"
+        },
+        {
+          "source": "sonicwings2.zip",
+          "status": "unrecognized"
+        },
+        {
+          "source": "sonicwings3.zip",
+          "status": "unrecognized"
+        },
+        {
+          "source": "spinmaster.zip",
+          "status": "unreadable-archive"
+        },
+        {
+          "source": "stakeswinner1.zip",
+          "status": "unreadable-archive"
+        },
+        {
+          "source": "stakeswinner2.zip",
+          "status": "unrecognized"
+        },
+        {
+          "source": "streethoop.zip",
+          "status": "unrecognized"
+        },
+        {
+          "source": "strikers1945plus.zip",
+          "status": "unrecognized"
+        },
+        {
+          "source": "superdodgeball.zip",
+          "status": "unrecognized"
+        },
+        {
+          "source": "supersidekicks1.zip",
+          "status": "unreadable-archive"
+        },
+        {
+          "source": "supersidekicks2.zip",
+          "status": "unrecognized"
+        },
+        {
+          "source": "supersidekicks3.zip",
+          "status": "unrecognized"
+        },
+        {
+          "source": "syouginotatsujin.zip",
+          "status": "unreadable-archive"
+        },
+        {
+          "source": "tecmoworldsoccer96.zip",
+          "status": "unrecognized"
+        },
+        {
+          "source": "thelastblade1.zip",
+          "status": "unrecognized"
+        },
+        {
+          "source": "thelastblade2.zip",
+          "status": "unrecognized"
+        },
+        {
+          "source": "thesuperspy.zip",
+          "status": "unreadable-archive"
+        },
+        {
+          "source": "theultimate2.zip",
+          "status": "unrecognized"
+        },
+        {
+          "source": "thrashrally.zip",
+          "status": "unreadable-archive"
+        },
+        {
+          "source": "tophunter.zip",
+          "status": "unrecognized"
+        },
+        {
+          "source": "topplayersgolf.zip",
+          "status": "unreadable-archive"
+        },
+        {
+          "source": "twinklestarsprites.zip",
+          "status": "unrecognized"
+        },
+        {
+          "source": "viewpoint.zip",
+          "status": "unreadable-archive"
+        },
+        {
+          "source": "voltagefightergowcaizer.zip",
+          "status": "unrecognized"
+        },
+        {
+          "source": "wakuwaku7.zip",
+          "status": "unrecognized"
+        },
+        {
+          "source": "windjammers.zip",
+          "status": "unreadable-archive"
+        },
+        {
+          "source": "worldheroes1.zip",
+          "status": "unrecognized"
+        },
+        {
+          "source": "worldheroes2.zip",
+          "status": "unrecognized"
+        },
+        {
+          "source": "worldheroes2jet.zip",
+          "status": "unrecognized"
+        },
+        {
+          "source": "worldheroesperfect.zip",
+          "status": "unrecognized"
+        },
+        {
+          "source": "zedblade.zip",
+          "status": "unrecognized"
+        },
+        {
+          "source": "zintrick.zip",
+          "status": "unreadable-archive"
+        },
+        {
+          "source": "zupapa.zip",
+          "status": "unreadable-archive"
+        }
+      ],
+      "counts": {
+        "unreadable-archive": 69,
+        "unrecognized": 113
+      }
+    },
+    "cps2": {
+      "datSha256": "46be8bc24cadfc9fff15da2583decf707313b1165d7790d6f538fb013a8bc075",
+      "driverCount": 284,
+      "firmwares": {},
+      "archives": [
+        {
+          "source": "2020superbaseball.zip",
+          "status": "unreadable-archive"
+        },
+        {
+          "source": "3countbout.zip",
+          "status": "unreadable-archive"
+        },
+        {
+          "source": "aggressorsofdarkkombat.zip",
+          "status": "unrecognized"
+        },
+        {
+          "source": "alphamission2.zip",
+          "status": "unreadable-archive"
+        },
+        {
+          "source": "androdunos.zip",
+          "status": "unreadable-archive"
+        },
+        {
+          "source": "artoffighting1.zip",
+          "status": "unreadable-archive"
+        },
+        {
+          "source": "artoffighting2.zip",
+          "status": "unrecognized"
+        },
+        {
+          "source": "artoffighting3.zip",
+          "status": "unrecognized"
+        },
+        {
+          "source": "bakatonosmahjong.zip",
+          "status": "unreadable-archive"
+        },
+        {
+          "source": "bangbead.zip",
+          "status": "unreadable-archive"
+        },
+        {
+          "source": "baseballstars2.zip",
+          "status": "unreadable-archive"
+        },
+        {
+          "source": "baseballstarsprofessional.zip",
+          "status": "unreadable-archive"
+        },
+        {
+          "source": "battleflipshot.zip",
+          "status": "unreadable-archive"
+        },
+        {
+          "source": "blazingstar.zip",
+          "status": "unrecognized"
+        },
+        {
+          "source": "bluesjourney.zip",
+          "status": "unreadable-archive"
+        },
+        {
+          "source": "breakers.zip",
+          "status": "unrecognized"
+        },
+        {
+          "source": "breakersrevenge.zip",
+          "status": "unrecognized"
+        },
+        {
+          "source": "burningfight.zip",
+          "status": "unreadable-archive"
+        },
+        {
+          "source": "captaintomaday.zip",
+          "status": "unreadable-archive"
+        },
+        {
+          "source": "columns.zip",
+          "status": "unreadable-archive"
+        },
+        {
+          "source": "crossedswords.zip",
+          "status": "unreadable-archive"
+        },
+        {
+          "source": "cthd2003.zip",
+          "status": "unrecognized"
+        },
+        {
+          "source": "cthd2003s2.zip",
+          "status": "unrecognized"
+        },
+        {
+          "source": "cthd2003superplus.zip",
+          "status": "unrecognized"
+        },
+        {
+          "source": "cyberlip.zip",
+          "status": "unreadable-archive"
+        },
+        {
+          "source": "doubledragon.zip",
+          "status": "unrecognized"
+        },
+        {
+          "source": "eightman.zip",
+          "status": "unreadable-archive"
+        },
+        {
+          "source": "fatalfury1.zip",
+          "status": "unreadable-archive"
+        },
+        {
+          "source": "fatalfury2.zip",
+          "status": "unreadable-archive"
+        },
+        {
+          "source": "fatalfury3.zip",
+          "status": "unrecognized"
+        },
+        {
+          "source": "fatalfuryspecial.zip",
+          "status": "unrecognized"
+        },
+        {
+          "source": "fightfever.zip",
+          "status": "unreadable-archive"
+        },
+        {
+          "source": "footballfrenzy.zip",
+          "status": "unreadable-archive"
+        },
+        {
+          "source": "galaxyfight.zip",
+          "status": "unrecognized"
+        },
+        {
+          "source": "ganryu.zip",
+          "status": "unreadable-archive"
+        },
+        {
+          "source": "garou.zip",
+          "status": "unrecognized"
+        },
+        {
+          "source": "ghostlop.zip",
+          "status": "unreadable-archive"
+        },
+        {
+          "source": "ghostpilots.zip",
+          "status": "unreadable-archive"
+        },
+        {
+          "source": "goalgoalgoal.zip",
+          "status": "unreadable-archive"
+        },
+        {
+          "source": "gridlee.zip",
+          "status": "unrecognized"
+        },
+        {
+          "source": "gururin.zip",
+          "status": "unreadable-archive"
+        },
+        {
+          "source": "jonasindiana.zip",
+          "status": "unreadable-archive"
+        },
+        {
+          "source": "jyanshindensetsu.zip",
+          "status": "unreadable-archive"
+        },
+        {
+          "source": "kabukiklash.zip",
+          "status": "unrecognized"
+        },
+        {
+          "source": "karnovsrevenge.zip",
+          "status": "unreadable-archive"
+        },
+        {
+          "source": "kingofgladiator.zip",
+          "status": "unrecognized"
+        },
+        {
+          "source": "kingofthemonsters1.zip",
+          "status": "unreadable-archive"
+        },
+        {
+          "source": "kingofthemonsters2.zip",
+          "status": "unreadable-archive"
+        },
+        {
+          "source": "kizunaencounter.zip",
+          "status": "unrecognized"
+        },
+        {
+          "source": "kof10th.zip",
+          "status": "unrecognized"
+        },
+        {
+          "source": "kof10thextraplus.zip",
+          "status": "unrecognized"
+        },
+        {
+          "source": "kof10thunique.zip",
+          "status": "unrecognized"
+        },
+        {
+          "source": "kof2000.zip",
+          "status": "unrecognized"
+        },
+        {
+          "source": "kof2001.zip",
+          "status": "unrecognized"
+        },
+        {
+          "source": "kof2001plus.zip",
+          "status": "unrecognized"
+        },
+        {
+          "source": "kof2001pluss2.zip",
+          "status": "unrecognized"
+        },
+        {
+          "source": "kof2002.zip",
+          "status": "unrecognized"
+        },
+        {
+          "source": "kof2002magicplus.zip",
+          "status": "unrecognized"
+        },
+        {
+          "source": "kof2002magicplus2.zip",
+          "status": "unrecognized"
+        },
+        {
+          "source": "kof2002plus.zip",
+          "status": "unrecognized"
+        },
+        {
+          "source": "kof2002pluss2.zip",
+          "status": "unrecognized"
+        },
+        {
+          "source": "kof2002pluss3.zip",
+          "status": "unrecognized"
+        },
+        {
+          "source": "kof2003.zip",
+          "status": "unrecognized"
+        },
+        {
+          "source": "kof2004hero.zip",
+          "status": "unrecognized"
+        },
+        {
+          "source": "kof2004ultraplus.zip",
+          "status": "unrecognized"
+        },
+        {
+          "source": "kof94.zip",
+          "status": "unrecognized"
+        },
+        {
+          "source": "kof95.zip",
+          "status": "unrecognized"
+        },
+        {
+          "source": "kof96.zip",
+          "status": "unrecognized"
+        },
+        {
+          "source": "kof96bootleg.zip",
+          "status": "unrecognized"
+        },
+        {
+          "source": "kof97.zip",
+          "status": "unrecognized"
+        },
+        {
+          "source": "kof97plus.zip",
+          "status": "unrecognized"
+        },
+        {
+          "source": "kof97pluss2.zip",
+          "status": "unrecognized"
+        },
+        {
+          "source": "kof98.zip",
+          "status": "unrecognized"
+        },
+        {
+          "source": "kof99.zip",
+          "status": "unrecognized"
+        },
+        {
+          "source": "kofspecial2004.zip",
+          "status": "unrecognized"
+        },
+        {
+          "source": "kofspecial2004plus.zip",
+          "status": "unrecognized"
+        },
+        {
+          "source": "lansquenet2004.zip",
+          "status": "unrecognized"
+        },
+        {
+          "source": "lastresort.zip",
+          "status": "unreadable-archive"
+        },
+        {
+          "source": "leaguebowling.zip",
+          "status": "unreadable-archive"
+        },
+        {
+          "source": "legendofsuccessjoe.zip",
+          "status": "unreadable-archive"
+        },
+        {
+          "source": "magicaldrop2.zip",
+          "status": "unreadable-archive"
+        },
+        {
+          "source": "magicaldrop3.zip",
+          "status": "unrecognized"
+        },
+        {
+          "source": "magicianlord.zip",
+          "status": "unreadable-archive"
+        },
+        {
+          "source": "mahjongkyoretsuden.zip",
+          "status": "unreadable-archive"
+        },
+        {
+          "source": "marukosdeluxequiz.zip",
+          "status": "unrecognized"
+        },
+        {
+          "source": "metalslug1.zip",
+          "status": "unrecognized"
+        },
+        {
+          "source": "metalslug2.zip",
+          "status": "unrecognized"
+        },
+        {
+          "source": "metalslug3.zip",
+          "status": "unrecognized"
+        },
+        {
+          "source": "metalslug4.zip",
+          "status": "unrecognized"
+        },
+        {
+          "source": "metalslug4plus.zip",
+          "status": "unrecognized"
+        },
+        {
+          "source": "metalslug5.zip",
+          "status": "unrecognized"
+        },
+        {
+          "source": "metalslug5plus.zip",
+          "status": "unrecognized"
+        },
+        {
+          "source": "metalslugx.zip",
+          "status": "unrecognized"
+        },
+        {
+          "source": "minnasanookagesa.zip",
+          "status": "unreadable-archive"
+        },
+        {
+          "source": "moneyidolexchanger.zip",
+          "status": "unrecognized"
+        },
+        {
+          "source": "mutationnation.zip",
+          "status": "unreadable-archive"
+        },
+        {
+          "source": "nam1975.zip",
+          "status": "unreadable-archive"
+        },
+        {
+          "source": "neobomberman.zip",
+          "status": "unrecognized"
+        },
+        {
+          "source": "neodriftout.zip",
+          "status": "unrecognized"
+        },
+        {
+          "source": "neogeocup98.zip",
+          "status": "unrecognized"
+        },
+        {
+          "source": "neomr.do.zip",
+          "status": "unreadable-archive"
+        },
+        {
+          "source": "neonopanepon.zip",
+          "status": "unreadable-archive"
+        },
+        {
+          "source": "neopong.zip",
+          "status": "unreadable-archive"
+        },
+        {
+          "source": "neoturfmasters.zip",
+          "status": "unrecognized"
+        },
+        {
+          "source": "nightmareinthedark.zip",
+          "status": "unrecognized"
+        },
+        {
+          "source": "ninjacombat.zip",
+          "status": "unreadable-archive"
+        },
+        {
+          "source": "ninjacommando.zip",
+          "status": "unreadable-archive"
+        },
+        {
+          "source": "ninjamasters.zip",
+          "status": "unrecognized"
+        },
+        {
+          "source": "overtop.zip",
+          "status": "unrecognized"
+        },
+        {
+          "source": "panicbomber.zip",
+          "status": "unreadable-archive"
+        },
+        {
+          "source": "pleasuregoal.zip",
+          "status": "unrecognized"
+        },
+        {
+          "source": "pochi&nyaa.zip",
+          "status": "unrecognized"
+        },
+        {
+          "source": "pokernight.zip",
+          "status": "unreadable-archive"
+        },
+        {
+          "source": "popnbounce.zip",
+          "status": "unreadable-archive"
+        },
+        {
+          "source": "powerinstinctmatrimelee.zip",
+          "status": "unrecognized"
+        },
+        {
+          "source": "powerspikes2.zip",
+          "status": "unreadable-archive"
+        },
+        {
+          "source": "prehistoricisle2.zip",
+          "status": "unrecognized"
+        },
+        {
+          "source": "pulstar.zip",
+          "status": "unrecognized"
+        },
+        {
+          "source": "puzzlebobble1.zip",
+          "status": "unrecognized"
+        },
+        {
+          "source": "puzzlebobble2.zip",
+          "status": "unrecognized"
+        },
+        {
+          "source": "puzzled.zip",
+          "status": "unreadable-archive"
+        },
+        {
+          "source": "puzzledepon.zip",
+          "status": "unreadable-archive"
+        },
+        {
+          "source": "puzzledeponr.zip",
+          "status": "unreadable-archive"
+        },
+        {
+          "source": "quizdaisousasen1.zip",
+          "status": "unreadable-archive"
+        },
+        {
+          "source": "quizdaisousasen2.zip",
+          "status": "unreadable-archive"
+        },
+        {
+          "source": "quizkingoffighters.zip",
+          "status": "unrecognized"
+        },
+        {
+          "source": "rageofthedragons.zip",
+          "status": "unrecognized"
+        },
+        {
+          "source": "ragnagard.zip",
+          "status": "unrecognized"
+        },
+        {
+          "source": "realboutfatalfury1.zip",
+          "status": "unrecognized"
+        },
+        {
+          "source": "realboutfatalfury2.zip",
+          "status": "unrecognized"
+        },
+        {
+          "source": "realboutfatalfuryspecial.zip",
+          "status": "unrecognized"
+        },
+        {
+          "source": "ridinghero.zip",
+          "status": "unreadable-archive"
+        },
+        {
+          "source": "roboarmy.zip",
+          "status": "unreadable-archive"
+        },
+        {
+          "source": "samuraishodown1.zip",
+          "status": "unrecognized"
+        },
+        {
+          "source": "samuraishodown2.zip",
+          "status": "unrecognized"
+        },
+        {
+          "source": "samuraishodown3.zip",
+          "status": "unrecognized"
+        },
+        {
+          "source": "samuraishodown4.zip",
+          "status": "unrecognized"
+        },
+        {
+          "source": "samuraishodown5.zip",
+          "status": "unrecognized"
+        },
+        {
+          "source": "samuraishodown5special.zip",
+          "status": "unrecognized"
+        },
+        {
+          "source": "savagereign.zip",
+          "status": "unrecognized"
+        },
+        {
+          "source": "sengoku1.zip",
+          "status": "unreadable-archive"
+        },
+        {
+          "source": "sengoku2.zip",
+          "status": "unrecognized"
+        },
+        {
+          "source": "sengoku3.zip",
+          "status": "unrecognized"
+        },
+        {
+          "source": "shocktroopers1.zip",
+          "status": "unrecognized"
+        },
+        {
+          "source": "shocktroopers2.zip",
+          "status": "unrecognized"
+        },
+        {
+          "source": "snkvscapcom.zip",
+          "status": "unrecognized"
+        },
+        {
+          "source": "snkvscapcomplus.zip",
+          "status": "unrecognized"
+        },
+        {
+          "source": "snkvscapcompluss2.zip",
+          "status": "unrecognized"
+        },
+        {
+          "source": "snkvscapcomsuperplus.zip",
+          "status": "unrecognized"
+        },
+        {
+          "source": "soccerbrawl.zip",
+          "status": "unreadable-archive"
+        },
+        {
+          "source": "sonicwings2.zip",
+          "status": "unrecognized"
+        },
+        {
+          "source": "sonicwings3.zip",
+          "status": "unrecognized"
+        },
+        {
+          "source": "spinmaster.zip",
+          "status": "unreadable-archive"
+        },
+        {
+          "source": "stakeswinner1.zip",
+          "status": "unreadable-archive"
+        },
+        {
+          "source": "stakeswinner2.zip",
+          "status": "unrecognized"
+        },
+        {
+          "source": "streethoop.zip",
+          "status": "unrecognized"
+        },
+        {
+          "source": "strikers1945plus.zip",
+          "status": "unrecognized"
+        },
+        {
+          "source": "superdodgeball.zip",
+          "status": "unrecognized"
+        },
+        {
+          "source": "supersidekicks1.zip",
+          "status": "unreadable-archive"
+        },
+        {
+          "source": "supersidekicks2.zip",
+          "status": "unrecognized"
+        },
+        {
+          "source": "supersidekicks3.zip",
+          "status": "unrecognized"
+        },
+        {
+          "source": "syouginotatsujin.zip",
+          "status": "unreadable-archive"
+        },
+        {
+          "source": "tecmoworldsoccer96.zip",
+          "status": "unrecognized"
+        },
+        {
+          "source": "thelastblade1.zip",
+          "status": "unrecognized"
+        },
+        {
+          "source": "thelastblade2.zip",
+          "status": "unrecognized"
+        },
+        {
+          "source": "thesuperspy.zip",
+          "status": "unreadable-archive"
+        },
+        {
+          "source": "theultimate2.zip",
+          "status": "unrecognized"
+        },
+        {
+          "source": "thrashrally.zip",
+          "status": "unreadable-archive"
+        },
+        {
+          "source": "tophunter.zip",
+          "status": "unrecognized"
+        },
+        {
+          "source": "topplayersgolf.zip",
+          "status": "unreadable-archive"
+        },
+        {
+          "source": "twinklestarsprites.zip",
+          "status": "unrecognized"
+        },
+        {
+          "source": "viewpoint.zip",
+          "status": "unreadable-archive"
+        },
+        {
+          "source": "voltagefightergowcaizer.zip",
+          "status": "unrecognized"
+        },
+        {
+          "source": "wakuwaku7.zip",
+          "status": "unrecognized"
+        },
+        {
+          "source": "windjammers.zip",
+          "status": "unreadable-archive"
+        },
+        {
+          "source": "worldheroes1.zip",
+          "status": "unrecognized"
+        },
+        {
+          "source": "worldheroes2.zip",
+          "status": "unrecognized"
+        },
+        {
+          "source": "worldheroes2jet.zip",
+          "status": "unrecognized"
+        },
+        {
+          "source": "worldheroesperfect.zip",
+          "status": "unrecognized"
+        },
+        {
+          "source": "zedblade.zip",
+          "status": "unrecognized"
+        },
+        {
+          "source": "zintrick.zip",
+          "status": "unreadable-archive"
+        },
+        {
+          "source": "zupapa.zip",
+          "status": "unreadable-archive"
+        }
+      ],
+      "counts": {
+        "unreadable-archive": 69,
+        "unrecognized": 113
       }
     }
   },

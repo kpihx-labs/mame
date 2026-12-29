@@ -85,6 +85,54 @@
       "sha256": "278b23535e0c0047aba3e773dc6733320afcc029d045664ee56b6e0d272ec743",
       "bytes": 3275857,
       "auditOnly": true
+    },
+    {
+      "path": "vendor/fbneo-arcade.dat",
+      "url": "https://raw.githubusercontent.com/libretro/FBNeo/2eec94f03e083dfc961f01ad8be9dad0ce148f1e/dats/FinalBurn%20Neo%20%28ClrMame%20Pro%20XML%2C%20Arcade%20only%29.dat",
+      "sha256": "bddd272e1bfcb208e0b10c098f88b1b5e46a7b990c2da33f1001dfb476c0be19",
+      "bytes": 15432527
+    },
+    {
+      "path": "vendor/fbalpha2012-cps1.cpp",
+      "url": "https://raw.githubusercontent.com/EmulatorJS/fbalpha2012_cps1/d6f5267a3abe8b079ed31d2ab3521911e6498372/src/burn/drv/capcom/d_cps1.cpp",
+      "sha256": "5e5f8a2412076bcb9c82d81c6f51a398d0bce862eb8822c0c559c6e16ee25fe1",
+      "bytes": 771743
+    },
+    {
+      "path": "vendor/fbalpha2012-cps2.c",
+      "url": "https://raw.githubusercontent.com/EmulatorJS/fbalpha2012_cps2/3fb5b89d2ab719e45e814e1ad0b5ff721bffdff2/src/burn/drv/capcom/d_cps2.c",
+      "sha256": "46be8bc24cadfc9fff15da2583decf707313b1165d7790d6f538fb013a8bc075",
+      "bytes": 564698
+    },
+    {
+      "path": "vendor/emulatorjs/data/cores/fbalpha2012_cps1-legacy-wasm.data",
+      "url": "https://cdn.emulatorjs.org/4.2.3/data/cores/fbalpha2012_cps1-legacy-wasm.data",
+      "sha256": "151e8b2681b3afe4eb9fe3a9a7d07d05edd3daa4a33270e2110ede7db63c3c99",
+      "bytes": 1029996
+    },
+    {
+      "path": "vendor/emulatorjs/data/cores/reports/fbalpha2012_cps1.json",
+      "url": "https://cdn.emulatorjs.org/4.2.3/data/cores/reports/fbalpha2012_cps1.json",
+      "sha256": "8b7ed7aef4912969ac80ae73962c8a7fd3503c4bfcce33117087a6ebabf25162",
+      "bytes": 130
+    },
+    {
+      "path": "vendor/emulatorjs/data/cores/fbalpha2012_cps2-legacy-wasm.data",
+      "url": "https://cdn.emulatorjs.org/4.2.3/data/cores/fbalpha2012_cps2-legacy-wasm.data",
+      "sha256": "f8961589991031517e49363ae5f1655963c4ec4e2e3074f861d36380c041f9ad",
+      "bytes": 992568
+    },
+    {
+      "path": "vendor/emulatorjs/data/cores/reports/fbalpha2012_cps2.json",
+      "url": "https://cdn.emulatorjs.org/4.2.3/data/cores/reports/fbalpha2012_cps2.json",
+      "sha256": "46aef58004a9a34bc05440d4833f79dddc5c1a63db38dc3beed41209318a1d48",
+      "bytes": 130
+    },
+    {
+      "path": "vendor/fbneo-cps1.cpp",
+      "url": "https://raw.githubusercontent.com/libretro/FBNeo/2eec94f03e083dfc961f01ad8be9dad0ce148f1e/src/burn/drv/capcom/d_cps1.cpp",
+      "bytes": 1334103,
+      "sha256": "1e3f44fb60d4f0a4da03c9b22539a351423c987ca5b863fb24dd00ef47fb8469"
     }
   ],
   "auditPackage": {

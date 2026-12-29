@@ -1,5 +1,5 @@
 import {readConfig, settingsBundle, translator, validate, withSettings} from "./config.js";
-import {exchangeState} from "./states.js";
+import {exchangeState, readSaveFile, saveFile} from "./states.js";
 
 const $ = id => document.getElementById(id);
 const ui = Object.fromEntries([...document.querySelectorAll("[id]")].map(node => [node.id, node]));
@@ -15,6 +15,8 @@ const settingsKey = "arcade-settings-v1";
 let base, config, t, language, selected, session, frame, launchController, noticeTimer;
 let groups = new Map(), catalog = new Map(), dependencies = new Map(), listButtons = [];
 let paused = false, autoPaused = false, captureKey = null, cacheAbsent = false;
+let volume, pendingSave = Promise.resolve(), saveImport;
+let corePreferences = {};
 const active = new Map();
 
 function text(id, value) { $(id).textContent = value; }
@@ -92,10 +94,11 @@ function showPreview(entry, message = "", setup = false) {
 
 function activePack() {
   const packs = groups.get(selected);
-  return packs?.find(pack => pack.profile === ui.core.value) ?? packs?.[0];
+  return packs?.find(pack => pack.profile === ui.core.value) ?? packs?.find(playable) ?? packs?.[0];
 }
 
-function dependency(pack) { return dependencies.get(pack.dependency); }
+const independent = {status: "ready", options: [], missing: []};
+function dependency(pack) { return pack.dependency === null ? independent : dependencies.get(pack.dependency); }
 function playable(pack) { return dependency(pack)?.status === "ready"; }
 const cleanKey = code => code.replace(/^Key|^Digit|^Arrow/, "");
 
@@ -146,7 +149,16 @@ function renderLibrary() {
   });
   ui.games.replaceChildren(...listButtons.map(button => {
     const row = make("li");
-    row.append(button);
+    const play = make("button", t("player.launch"));
+    play.type = "button";
+    play.className = "tile-play";
+    play.setAttribute("aria-label", `${t("player.launch")} · ${button.title}`);
+    play.onclick = () => {
+      select(button.dataset.source);
+      ui.play.scrollIntoView({block: "nearest"});
+      void start();
+    };
+    row.append(button, play);
     return row;
   }));
   if (focused) listButtons.find(button => button.dataset.source === focused)?.focus();
@@ -157,28 +169,30 @@ function renderLibrary() {
 function select(source, profile) {
   if (session && source !== selected) void stop();
   selected = source;
-  const packs = groups.get(source);
-  if (packs) {
-    const preferred = profile ?? packs.find(playable)?.profile ?? packs[0].profile;
-    populate(ui.core, packs.map(pack => [pack.profile, config.core.profiles[pack.profile].label]), preferred);
-  }
-  if (!packs) ui.core.replaceChildren();
+  if (!probe && source) storage.write("arcade-game", source);
+  const packs = groups.get(source) ?? [];
+  const best = packs.find(playable) ?? packs[0];
+  const choices = best ? [["auto", t("settings.automatic", {core: config.core.profiles[best.profile].label})],
+    ...packs.map(pack => [pack.profile, config.core.profiles[pack.profile].label])] : [];
+  populate(ui.core, choices, profile ?? corePreferences[source]);
+  populate(ui["settings-core"], choices, ui.core.value);
+  ui["settings-core-control"].hidden = !best;
   renderSelection();
   for (const button of listButtons) button.setAttribute("aria-pressed", button.dataset.source === selected);
 }
 
 function renderSelection() {
-  const pack = activePack();
+  const pack = session?.pack ?? activePack();
   const firmware = pack && dependency(pack);
   const entry = catalog.get(selected);
   text("selected", entry?.title ?? t("player.idle"));
   text("metadata", [pack?.year || entry?.year, pack?.driver || entry?.driver,
+    pack?.family && pack.family !== "arcade" ? pack.family.toUpperCase() : "",
     pack ? config.core.profiles[pack.profile].label : ""].filter(Boolean).join(" · "));
   ui["core-control"].hidden = !pack;
   ui["bios-control"].hidden = !firmware?.options.length;
   if (firmware) populate(ui.bios, firmware.options.map(choice => [choice.id, choice.label]), ui.bios.value);
-  ui.play.hidden = Boolean(session || !pack || cacheAbsent);
-  ui.play.disabled = !probe && firmware?.status !== "ready";
+  ui.play.disabled = Boolean(session && !session.ready);
   ui.play.textContent = t(probe ? "player.probe" : "player.launch");
   ui.stop.hidden = !session;
   ui.core.disabled = Boolean(session);
@@ -186,6 +200,7 @@ function renderSelection() {
   ui.pause.hidden = !session?.ready;
   ui.fullscreen.hidden = config.display.fullscreen === false || !session?.ready;
   ui["state-controls"].hidden = !(session?.ready && config.rules.allowSaveStates && runtime()?.supportsSave());
+  ui["sram-controls"].hidden = !session?.ready;
   if (session) return;
   if (!entry) {
     idle(t("bootstrap.missing"), t("bootstrap.hint"), true);
@@ -194,7 +209,7 @@ function renderSelection() {
     showPreview(entry, t("bootstrap.missing"), true);
     status("empty");
   } else if (!pack) {
-    showPreview(entry, t("preview.catalogOnly"));
+    showPreview(entry, t(entry.inputNeeded ? "preview.inputNeeded" : "preview.catalogOnly", {source: entry.source}), true);
     status("catalog-only");
   } else if (firmware?.status !== "ready") {
     const missing = firmware.missing.join(", ");
@@ -247,22 +262,34 @@ async function requireRuntime(url, signal) {
   if (!response.ok) throw new Error(t("bootstrap.vendor"));
 }
 
-function loadedFrame() {
-  frame = make("iframe");
-  frame.src = endpoint("src/frame.html");
-  frame.title = t("player.viewport");
-  frame.allow = "autoplay; gamepad; fullscreen; screen-wake-lock";
+function loadedFrame(signal) {
+  const element = make("iframe");
+  frame = element;
+  element.src = endpoint("src/frame.html");
+  element.title = t("player.viewport");
+  element.allow = "autoplay; gamepad; fullscreen; screen-wake-lock";
   const loaded = new Promise((resolve, reject) => {
-    frame.onload = () => frame?.contentWindow?.arcadeRuntime ? resolve(frame) : reject(new Error(t("bootstrap.vendor")));
-    frame.onerror = () => reject(new Error(t("bootstrap.vendor")));
+    element.onload = () => element.contentWindow?.arcadeRuntime ? resolve(element) : reject(new Error(t("bootstrap.vendor")));
+    element.onerror = () => reject(new Error(t("bootstrap.vendor")));
+    signal.addEventListener("abort", () => reject(signal.reason), {once: true});
   });
-  ui.screen.replaceChildren(frame);
+  ui.screen.replaceChildren(element);
   return loaded;
 }
 
-async function start() {
-  const pack = activePack();
-  if (session || !pack || (!probe && !playable(pack))) return;
+async function start(attempt) {
+  if (session) {
+    if (session.ready) { setPaused(false); frame?.focus(); }
+    return;
+  }
+  const pack = attempt ?? activePack();
+  if (!pack || cacheAbsent || (!probe && !playable(pack))) {
+    announce(ui["selection-preview"].hidden ? ui["idle-message"].textContent : ui["preview-detail"].textContent);
+    return;
+  }
+  const ordered = groups.get(pack.source);
+  const next = !probe && ui.core.value === "auto"
+    ? ordered.slice(ordered.indexOf(pack) + 1).find(playable) : undefined;
   const profile = config.core.profiles[pack.profile];
   const firmware = dependency(pack);
   const choice = firmware.options.find(item => item.id === ui.bios.value);
@@ -292,16 +319,25 @@ async function start() {
       return;
     }
     void stop(false);
+    if (next) {
+      announce(t("player.fallback", {core: config.core.profiles[next.profile].label}));
+      void start(next);
+      return;
+    }
     idle(pack.title, t(error));
     status("error", error);
   }
   try {
-    const [rom, bios] = await Promise.all([
+    const [rom, bios, sram] = await Promise.all([
       checkedAsset(pack, signal),
       firmware.path ? checkedAsset(firmware, signal) : undefined,
+      probe ? undefined : pendingSave.then(() => exchangeState(sramKey(ticket))).catch(error => {
+        announce(error.message);
+        return undefined;
+      }),
       requireRuntime(new URL(profile.coreFile, dataPath), signal),
       requireRuntime(new URL("emulator.min.js", dataPath), signal),
-      loadedFrame()
+      loadedFrame(signal)
     ]);
     if (session !== ticket || ticket.failed) return;
     ui.idle.hidden = true;
@@ -311,8 +347,8 @@ async function start() {
     frame.contentWindow.addEventListener("keyup", handleKey, true);
     frame.contentWindow.addEventListener("blur", releaseKeyboard);
     await runtime().boot({
-      core: config.core, profile, pack, rom, bios, biosName: firmware.path?.split("/").at(-1),
-      dataPath, audit: probe, filter: currentDisplay().filter, color: config.display.theme.accent,
+      profile, pack, rom, bios, biosName: firmware.path?.split("/").at(-1), sram,
+      dataPath, audit: probe, volume, filter: currentDisplay().filter, color: config.display.theme.accent,
       settings: {...profile.options, ...choice?.settings, rewindEnabled: config.rules.allowRewind ? "enabled" : "disabled"}
     }, {
       error: fail,
@@ -320,6 +356,8 @@ async function start() {
         if (session !== ticket || ticket.failed) return;
         clearTimeout(timeout);
         ticket.ready = true;
+        ticket.sram = sram;
+        if (!probe) ticket.saveTimer = setInterval(() => persistSram(ticket), 5000);
         status("running");
         renderSelection();
         renderTouch();
@@ -332,18 +370,84 @@ async function start() {
 }
 
 function stateKey(current, slot = ui.slot.value) { return JSON.stringify([current.key, slot]); }
+function sramKey(current) { return JSON.stringify([current.key, "sram"]); }
+
+function persistSram(current) {
+  if (!current.ready || probe) return;
+  try {
+    const data = runtime()?.getSram();
+    if (!data?.length || (current.sram?.length === data.length
+      && data.every((byte, index) => byte === current.sram[index]))) return;
+    pendingSave = pendingSave.then(async () => {
+      await exchangeState(sramKey(current), data);
+      current.sram = data;
+    }).catch(error => announce(error.message));
+  } catch (error) { announce(error.message); }
+}
 
 async function stateAction(saving) {
   const current = session;
-  if (!current?.ready || !config.rules.allowSaveStates || !runtime()?.supportsSave()) return;
+  if (!current?.ready || current.restoring || !config.rules.allowSaveStates || !runtime()?.supportsSave()) return;
   try {
     const key = stateKey(current);
     const stored = await exchangeState(key, saving ? runtime().getState() : undefined);
     if (session !== current) return;
-    if (!saving && stored) runtime().loadState(new Uint8Array(stored));
+    if (!saving && stored) await restoreState(current, stored);
+    if (session !== current) return;
+    if (saving || stored) persistSram(current);
     text("state-status", t(saving ? "save.stored" : stored ? "save.loaded" : "save.empty"));
   } catch (error) {
-    text("state-status", error.message);
+    if (session === current) text("state-status", t(error.message));
+  }
+}
+
+async function restoreState(current, data) {
+  current.restoring = true;
+  releaseAll();
+  try { await runtime().loadState(new Uint8Array(data)); }
+  finally { current.restoring = false; }
+}
+
+async function exportSave(type) {
+  const current = session;
+  if (!current?.ready || current.restoring) return;
+  try {
+    const data = type === "state" ? runtime().getState() : runtime().getSram();
+    if (!data?.length) throw new Error("save.noSram");
+    const file = await saveFile(type, current.key, data);
+    if (session !== current) return;
+    download(file, `${current.pack.driver}-${type}.arcade-save`);
+    persistSram(current);
+  } catch (error) { text("state-status", t(error.message)); }
+}
+
+function chooseSave(type) {
+  if (!session?.ready || session.restoring) return;
+  saveImport = {type, current: session, slot: ui.slot.value};
+  ui["save-file"].click();
+}
+
+async function importSave() {
+  const input = ui["save-file"];
+  const [file] = input.files;
+  input.value = "";
+  if (!file || !saveImport) return;
+  const {type, current, slot} = saveImport;
+  saveImport = null;
+  try {
+    const data = await readSaveFile(file, type, current.key);
+    if (session !== current || current.restoring) return;
+    if (type === "state") {
+      await restoreState(current, data);
+      await exchangeState(stateKey(current, slot), data);
+    } else {
+      runtime().loadSram(data);
+      await exchangeState(sramKey(current), data);
+      current.sram = data;
+    }
+    if (session === current) text("state-status", t("save.imported"));
+  } catch (error) {
+    if (session === current) text("state-status", t(error.message));
   }
 }
 
@@ -351,6 +455,9 @@ async function stop(restore = true) {
   const current = session;
   if (!current) return;
   const save = current.ready && config.rules.saveOnExit && config.rules.allowSaveStates && runtime()?.supportsSave();
+  clearInterval(current.saveTimer);
+  persistSram(current);
+  const key = stateKey(current);
   let state;
   try { if (save) state = runtime().getState(); } catch (error) { announce(error.message); }
   session = null;
@@ -367,18 +474,19 @@ async function stop(restore = true) {
   else {
     ui.stop.hidden = true;
     ui.play.hidden = false;
+    ui.play.disabled = false;
     ui.core.disabled = false;
     ui.bios.disabled = false;
   }
   if (state) {
-    try { await exchangeState(stateKey(current), state); } catch (error) { announce(error.message); }
+    try { await exchangeState(key, state); } catch (error) { announce(error.message); }
   }
 }
 
 function drive(source, player, action, held) {
   const input = config.controls.actions[action];
   const id = `${player}/${input}`;
-  if (!session?.ready || paused || input === undefined) return;
+  if (!session?.ready || session.restoring || paused || input === undefined) return;
   const inputs = active.get(id) ?? new Set();
   const before = inputs.size > 0;
   if (held) inputs.add(source); else inputs.delete(source);
@@ -460,7 +568,7 @@ function renderTouch() {
 }
 
 function setPaused(next) {
-  if (!session?.ready || paused === next) return;
+  if (!session?.ready || session.restoring || paused === next) return;
   paused = next;
   if (paused) releaseAll();
   runtime()?.setPaused(paused);
@@ -518,7 +626,7 @@ function renderSettings() {
       };
       const axis = make("select");
       axis.setAttribute("aria-label", `${label} · ${t("settings.axis")}`);
-      populate(axis, [["", t("settings.none")], ...Array.from({length: 8}, (_, index) => [index, -1, 1])
+      populate(axis, [["", t("settings.none")], ...Array.from({length: 32}, (_, index) => [index, -1, 1])
         .flatMap(([index, ...directions]) => directions.map(direction => [`${index},${direction}`, `${index} ${direction > 0 ? "+" : "−"}`]))],
       player.gamepad.axes[action]?.toString() ?? "");
       axis.onchange = () => {
@@ -544,15 +652,52 @@ function renderSettings() {
     };
     label.append(deadzone);
     group.append(label);
+    const padLabel = make("label", t("settings.padIndex") + " ");
+    const padIndex = make("input");
+    Object.assign(padIndex, {type: "number", min: "0", max: "31", value: player.gamepad.index});
+    padIndex.onchange = () => {
+      if (!updateSetting(candidate => {
+        candidate.controls.players.find(item => item.index === player.index).gamepad.index = padIndex.valueAsNumber;
+      })) padIndex.value = player.gamepad.index;
+    };
+    padLabel.append(padIndex);
+    group.append(padLabel);
     return group;
   });
   ui.bindings.replaceChildren(...entries);
 }
 
+function download(blob, filename) {
+  const url = URL.createObjectURL(blob);
+  const link = make("a");
+  link.href = url;
+  link.download = filename;
+  link.click();
+  setTimeout(() => URL.revokeObjectURL(url), 1000);
+}
+
+function setCore(value) {
+  const previous = session?.pack.profile;
+  ui.core.value = ui["settings-core"].value = value;
+  corePreferences[selected] = value;
+  storage.write("arcade-core-choices", JSON.stringify(corePreferences));
+  if (previous && previous !== activePack()?.profile) {
+    ui.settings.close();
+    void stop();
+    void start();
+  } else renderSelection();
+}
+
 function bindEvents() {
-  ui.play.onclick = start;
+  ui.play.onclick = () => start();
   ui.stop.onclick = () => stop();
-  ui.core.onchange = renderSelection;
+  ui.core.onchange = () => setCore(ui.core.value);
+  ui["settings-core"].onchange = () => setCore(ui["settings-core"].value);
+  ui.volume.oninput = () => {
+    volume = ui.volume.valueAsNumber;
+    storage.write("arcade-volume", String(volume));
+    runtime()?.setVolume(probe ? 0 : volume);
+  };
   ui.pause.onclick = () => { setPaused(!paused); if (!paused) frame?.focus(); };
   ui.fullscreen.onclick = async () => {
     try {
@@ -570,6 +715,11 @@ function bindEvents() {
   };
   ui.save.onclick = () => stateAction(true);
   ui.load.onclick = () => stateAction(false);
+  ui["state-export"].onclick = () => exportSave("state");
+  ui["sram-export"].onclick = () => exportSave("sram");
+  ui["state-import"].onclick = () => chooseSave("state");
+  ui["sram-import"].onclick = () => chooseSave("sram");
+  ui["save-file"].onchange = importSave;
   ui["settings-open"].onclick = () => {
     releaseAll();
     renderSettings();
@@ -592,12 +742,7 @@ function bindEvents() {
     button.textContent = cleanKey(config.controls.players.find(item => item.index === player).keyboard[action] ?? t("settings.none"));
   }, true);
   ui.export.onclick = () => {
-    const url = URL.createObjectURL(new Blob([JSON.stringify(settingsBundle(config), null, 2) + "\n"], {type: "application/json"}));
-    const link = make("a");
-    link.href = url;
-    link.download = "arcade-settings.json";
-    link.click();
-    setTimeout(() => URL.revokeObjectURL(url), 1000);
+    download(new Blob([JSON.stringify(settingsBundle(config), null, 2) + "\n"], {type: "application/json"}), "arcade-settings.json");
   };
   ui.import.onclick = () => ui["import-file"].click();
   ui["import-file"].onchange = async () => {
@@ -621,6 +766,7 @@ function bindEvents() {
   window.addEventListener("blur", releaseKeyboard);
   document.addEventListener("visibilitychange", () => {
     if (document.hidden) {
+      if (session) persistSram(session);
       releaseAll();
       if (!probe && config.rules.pauseWhenHidden && session?.ready && !paused) {
         autoPaused = true;
@@ -642,10 +788,23 @@ async function init() {
     const saved = JSON.parse(storage.read(settingsKey) ?? "null");
     if (saved) config = withSettings(base, saved);
   } catch (error) { invalid = error.message; }
+  try {
+    const choices = JSON.parse(storage.read("arcade-core-choices") ?? "{}");
+    if (choices && typeof choices === "object") corePreferences = {...choices};
+  } catch { /* use automatic routing */ }
+  const savedVolume = storage.read("arcade-volume");
+  volume = savedVolume !== null && Number(savedVolume) >= 0 && Number(savedVolume) <= 1
+    ? Number(savedVolume) : config.core.volume;
+  ui.volume.value = volume;
   dependencies = new Map(config.packs.dependencies.map(entry => [entry.id, entry]));
   for (const pack of [...config.packs.packs].sort((a, b) => a.title.localeCompare(b.title))) {
     if (!groups.has(pack.source)) groups.set(pack.source, []);
     groups.get(pack.source).push(pack);
+  }
+  const priority = Object.keys(config.core.profiles);
+  for (const packs of groups.values()) {
+    packs.sort((a, b) => Number(Boolean(b.verified)) - Number(Boolean(a.verified))
+      || priority.indexOf(a.profile) - priority.indexOf(b.profile));
   }
   const displayEntries = new Map((config.packs.catalog ?? []).map(entry => [entry.source, entry]));
   for (const [source, packs] of groups) {
@@ -680,7 +839,9 @@ async function init() {
   bindEvents();
   const requested = config.packs.packs.find(pack => pack.id === params.get("pack"));
   const firstPlayable = [...catalog.keys()].find(source => groups.get(source)?.some(playable));
-  select(requested?.source ?? firstPlayable ?? catalog.keys().next().value, requested?.profile);
+  const requestedSource = params.get("game") ?? storage.read("arcade-game");
+  select(requested?.source ?? (catalog.has(requestedSource) ? requestedSource : firstPlayable)
+    ?? catalog.keys().next().value, requested?.profile);
   renderLanguage();
   if (invalid) announce(t("settings.invalid", {error: invalid}));
   requestAnimationFrame(gamepads);

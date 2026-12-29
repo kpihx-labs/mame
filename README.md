@@ -1,8 +1,9 @@
 # Arcade
 
 Arcade runs locally owned cartridge and arcade packs in a static browser
-app. EmulatorJS runs the pinned FinalBurn Neo and MAME 2003-Plus WebAssembly
-cores in Chromium. The launcher, display profiles, bindings, firmware
+app. EmulatorJS 4.2.3 runs pinned FinalBurn Neo, MAME 2003-Plus and FB Alpha
+2012 CPS1/CPS2 WebAssembly cores. FBNeo also covers Neo Geo MVS, CPS3 and PGM.
+The launcher, display profiles, bindings, firmware
 selection, runtime rules and language catalogues are driven by JSON.
 
 ## Launch
@@ -30,6 +31,14 @@ For deployment with your own static host, serve `index.html`, `src/`,
 `config/`, `vendor/emulatorjs/`, `work/previews/` and authorized `work/packs/` over HTTPS.
 Keep your source archives private.
 
+The loader uses verified ZIP members from the local inventory to prepare
+parent and clone sets. Identical driver ZIPs share a generated archive
+across cores. Firmware is checked separately, so a missing Neo Geo BIOS
+doesn't block CPS or other independent games. Use the individual compatibility
+report to identify missing chip names and checksums. The Gridlee test uses a
+local copy of the ROM offered by its authors for non-commercial use.
+[MAMEDev Gridlee download and terms](https://www.mamedev.org/roms/gridlee/).
+
 ## Library previews
 
 Run `python3 scripts/prepare_previews.py` to add or refresh artwork for existing
@@ -40,27 +49,37 @@ and stores the originals in gitignored `work/previews/`. Existing local
 gameplay captures are used when upstream art is unavailable. Use `--offline`
 to rebuild with cached art and local captures.
 
-The generated `config/packs.json` catalog retains discovered games even
-when they have no compatible pack. Chromium verified **65/65 runnable**
-and **181/181 discovered** titles with real arcade previews. The
-[launcher screenshot](work/proofs/launcher-preview.png) and
-[mobile screenshot](work/proofs/launcher-preview-mobile.png) are local.
+The catalog includes discovered archives and requested titles awaiting
+local dumps. It has artwork for **193/193 entries**, including the **66**
+with a verified Chromium boot. Artwork for a title awaiting a dump comes
+from the thumbnail index. A gameplay capture appears separately in the proof
+report.
 [Libretro FBNeo thumbnails](https://github.com/libretro-thumbnails/FBNeo_-_Arcade_Games),
 [Libretro MAME thumbnails](https://github.com/libretro-thumbnails/MAME).
 
 ## Playing
 
-Search the library. Choose a matching core and available firmware, then select
-**Play game**. The first-player defaults are **5** for Coin, **Enter** for Start,
-arrow keys for movement, and **Z X C V** for the four action buttons. Settings
-can remap physical keys, gamepad buttons and axes. The touch deck appears on
+Select **Play game** from the library tile or player heading. Automatic routing
+prefers a compatible core with a verified boot and tries the next complete
+candidate if a launch reports an error. Choose a core for the current game in
+**Settings** or in the player. A manual selection is saved per title. Titles
+waiting for dumps or firmware show the preparation status when selected.
+
+The first-player defaults are **5** for Coin, **Enter** for Start, the arrow
+keys for movement and **Z X C V B N M H** for action buttons. Settings
+can remap physical keys, gamepad indexes, buttons and axes, and set volume.
+The touch deck appears on
 coarse-pointer devices. Display choices include integer native scaling,
 cabinet aspect, scanlines and smooth scaling. Pause, fullscreen and save/load
 are available in the player when supported by the configured rules and core.
 
 Save slots use IndexedDB on the current origin and are scoped by the core,
-pack fingerprint, firmware fingerprint and BIOS choice. The settings file
-contains JSON configuration. Save-state binaries remain in the browser.
+pack fingerprint, firmware fingerprint and BIOS choice. Save state files
+can be exported and imported into a slot for the same pairing. SRAM exposed
+through the libretro frontend is saved independently and can be exported and
+imported when the core provides it. Some arcade cores write private NVRAM
+files and expose no generic SRAM. The settings file carries the editable
+preferences and bindings.
 
 ## Configuration
 

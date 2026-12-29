@@ -69,3 +69,14 @@ and the library uses three columns on desktop and two at the tested mobile
 width. Chromium decoded all 181 card images, switched to an unavailable
 cartridge's preview, launched and exited a playable game, and replaced a
 deliberately missing image with the styled placeholder.
+
+## Multi-core and save controls
+
+Chromium baselines at 1440 × 940 and Pixel 7 are in `work/baseline/`.
+The accent Play action is easy to find next to the selected title. A blocked
+firmware selection dims the action and leaves the reason in the preview
+caption. The narrow layout keeps the preview readable. The long input grid
+uses most of the settings viewport, with control labels wrapping at that size.
+Keep Play in the heading, give blocked titles an actionable diagnosis, and
+place core selection and volume before the input grid. Let storage actions
+wrap in a separate row so they fit beneath the display on a narrow screen.

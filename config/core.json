@@ -26,6 +26,20 @@
         "mame2003-plus_skip_warnings": "enabled",
         "mame2003-plus_input_interface": "retropad"
       }
+    },
+    "cps1": {
+      "label": "FB Alpha 2012 · CPS1",
+      "core": "fbalpha2012_cps1",
+      "controlScheme": "arcade",
+      "coreFile": "cores/fbalpha2012_cps1-legacy-wasm.data",
+      "options": {}
+    },
+    "cps2": {
+      "label": "FB Alpha 2012 · CPS2",
+      "core": "fbalpha2012_cps2",
+      "controlScheme": "arcade",
+      "coreFile": "cores/fbalpha2012_cps2-legacy-wasm.data",
+      "options": {}
     }
   }
 }

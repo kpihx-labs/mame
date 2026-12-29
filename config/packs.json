@@ -4,6 +4,7 @@
   "dependencies": [
     {
       "id": "fbneo",
+      "profile": "fbneo",
       "status": "missing-firmware",
       "missing": [
         "sfix.sfix",
@@ -23,7 +24,18 @@
       "bytes": 35576
     },
     {
+      "id": "fbneo-pgm",
+      "profile": "fbneo",
+      "status": "missing-firmware",
+      "missing": [
+        "pgm_m01s.rom",
+        "pgm_t01s.rom"
+      ],
+      "options": []
+    },
+    {
       "id": "mame2003plus",
+      "profile": "mame2003plus",
       "status": "ready",
       "missing": [],
       "options": [
@@ -39,6 +51,17 @@
       "path": "work/packs/mame2003plus/776715b5a12a06da7f1a56a7/neogeo.zip",
       "sha256": "5f205011d7ba3d31f791c8ae86470ada8bb38d91357ae7b933cb5ebdcd097418",
       "bytes": 67613
+    },
+    {
+      "id": "mame2003plus-pgm",
+      "profile": "mame2003plus",
+      "status": "missing-firmware",
+      "missing": [
+        "pgm_m01s.rom",
+        "pgm_p01s.rom",
+        "pgm_t01s.rom"
+      ],
+      "options": []
     }
   ],
   "packs": [
@@ -49,6 +72,7 @@
       "source": "aggressorsofdarkkombat.zip",
       "profile": "fbneo",
       "dependency": "fbneo",
+      "family": "neogeo",
       "year": "1994",
       "parent": "",
       "video": {
@@ -59,7 +83,8 @@
       },
       "path": "work/packs/fbneo/d5a6e01c003e664cad1e292b/aodk.zip",
       "sha256": "257e283bc4553cc3e34bb4f627837f8f82241e8c8722e23af203db525323b4d2",
-      "bytes": 10804640
+      "bytes": 10804640,
+      "verified": false
     },
     {
       "id": "fbneo--artoffighting2",
@@ -68,6 +93,7 @@
       "source": "artoffighting2.zip",
       "profile": "fbneo",
       "dependency": "fbneo",
+      "family": "neogeo",
       "year": "1994",
       "parent": "",
       "video": {
@@ -78,7 +104,8 @@
       },
       "path": "work/packs/fbneo/fe846b4b17668b4dd2dbd507/aof2.zip",
       "sha256": "c5c36b92dc6a7df1d9ce79022f3267229904fd2eead95531f05c00bc72d26dcf",
-      "bytes": 13051327
+      "bytes": 13051327,
+      "verified": false
     },
     {
       "id": "fbneo--artoffighting3",
@@ -87,6 +114,7 @@
       "source": "artoffighting3.zip",
       "profile": "fbneo",
       "dependency": "fbneo",
+      "family": "neogeo",
       "year": "1996",
       "parent": "",
       "video": {
@@ -97,7 +125,8 @@
       },
       "path": "work/packs/fbneo/01fe0b8ca6aa22a14e75cdc3/aof3.zip",
       "sha256": "f4ccdd266a16b878f36899deb640d81d8ec1672b128181037a27a590cd66325b",
-      "bytes": 18536951
+      "bytes": 18536951,
+      "verified": false
     },
     {
       "id": "fbneo--blazingstar",
@@ -106,6 +135,7 @@
       "source": "blazingstar.zip",
       "profile": "fbneo",
       "dependency": "fbneo",
+      "family": "neogeo",
       "year": "1998",
       "parent": "",
       "video": {
@@ -116,7 +146,8 @@
       },
       "path": "work/packs/fbneo/bbbd53ad7928289cd7a0745b/blazstar.zip",
       "sha256": "b1a707fcc771f862c9e683bfd05fe87dadeebfb427657b19f287a7417e0a19bf",
-      "bytes": 22948940
+      "bytes": 22948940,
+      "verified": false
     },
     {
       "id": "fbneo--breakers",
@@ -125,6 +156,7 @@
       "source": "breakers.zip",
       "profile": "fbneo",
       "dependency": "fbneo",
+      "family": "neogeo",
       "year": "1996",
       "parent": "",
       "video": {
@@ -135,7 +167,8 @@
       },
       "path": "work/packs/fbneo/10c8a2865e2eb657a9d0cb3e/breakers.zip",
       "sha256": "0128fc8186edab09ec1e2ef8714e608695fd0fc0f8ef43b045ac332640a4d585",
-      "bytes": 14671541
+      "bytes": 14671541,
+      "verified": false
     },
     {
       "id": "fbneo--doubledragon",
@@ -144,6 +177,7 @@
       "source": "doubledragon.zip",
       "profile": "fbneo",
       "dependency": "fbneo",
+      "family": "neogeo",
       "year": "1995",
       "parent": "",
       "video": {
@@ -154,7 +188,8 @@
       },
       "path": "work/packs/fbneo/b1feda2831159e03b62775e5/doubledr.zip",
       "sha256": "de2465b6ec660ff2f11224fa5e4b18eff8930eaf83b353dd5466caea4c89d5b3",
-      "bytes": 10164999
+      "bytes": 10164999,
+      "verified": false
     },
     {
       "id": "fbneo--fatalfury3",
@@ -163,6 +198,7 @@
       "source": "fatalfury3.zip",
       "profile": "fbneo",
       "dependency": "fbneo",
+      "family": "neogeo",
       "year": "1995",
       "parent": "",
       "video": {
@@ -173,7 +209,8 @@
       },
       "path": "work/packs/fbneo/1aedb514fd85570664f98878/fatfury3.zip",
       "sha256": "83c505cf4617235950595947ac3f1b20c87a6bdb668f345f979cc80a166ab9c4",
-      "bytes": 20540531
+      "bytes": 20540531,
+      "verified": false
     },
     {
       "id": "fbneo--fatalfuryspecial",
@@ -182,6 +219,7 @@
       "source": "fatalfuryspecial.zip",
       "profile": "fbneo",
       "dependency": "fbneo",
+      "family": "neogeo",
       "year": "1993",
       "parent": "",
       "video": {
@@ -192,7 +230,8 @@
       },
       "path": "work/packs/fbneo/49624a4dc565a634c3a4b752/fatfursp.zip",
       "sha256": "ec783ca1df824cf7148c914c4cf0cfe9f748f9faa6acadc0855af4478ac4a652",
-      "bytes": 11851829
+      "bytes": 11851829,
+      "verified": false
     },
     {
       "id": "fbneo--galaxyfight",
@@ -201,6 +240,7 @@
       "source": "galaxyfight.zip",
       "profile": "fbneo",
       "dependency": "fbneo",
+      "family": "neogeo",
       "year": "1995",
       "parent": "",
       "video": {
@@ -211,7 +251,29 @@
       },
       "path": "work/packs/fbneo/9e021b33704711bb5841c9ad/galaxyfg.zip",
       "sha256": "bf6511f5d30992777848f3237500448e48c1907b9c529bfb21e157c2504764d5",
-      "bytes": 11427929
+      "bytes": 11427929,
+      "verified": false
+    },
+    {
+      "id": "fbneo--gridlee",
+      "driver": "gridlee",
+      "title": "Gridlee",
+      "source": "gridlee.zip",
+      "profile": "fbneo",
+      "dependency": null,
+      "family": "arcade",
+      "year": "1983",
+      "parent": "",
+      "video": {
+        "width": 256,
+        "height": 240,
+        "aspectx": 4,
+        "aspecty": 3
+      },
+      "path": "work/packs/fbneo/73ea39727243588c3bab3e50/gridlee.zip",
+      "sha256": "958b7efce391acd5c9af1544c7d82c5e37620b827403ad6b2799a0649d425b30",
+      "bytes": 26267,
+      "verified": true
     },
     {
       "id": "fbneo--kabukiklash",
@@ -220,6 +282,7 @@
       "source": "kabukiklash.zip",
       "profile": "fbneo",
       "dependency": "fbneo",
+      "family": "neogeo",
       "year": "1995",
       "parent": "",
       "video": {
@@ -230,7 +293,8 @@
       },
       "path": "work/packs/fbneo/d4eacb9a8f50ceff3165de92/kabukikl.zip",
       "sha256": "10479acf2878919de67f286c76d8c3f3c6f6db453d385e48b1be1feb4ed08953",
-      "bytes": 12893910
+      "bytes": 12893910,
+      "verified": false
     },
     {
       "id": "fbneo--kof94",
@@ -239,6 +303,7 @@
       "source": "kof94.zip",
       "profile": "fbneo",
       "dependency": "fbneo",
+      "family": "neogeo",
       "year": "1994",
       "parent": "",
       "video": {
@@ -249,7 +314,8 @@
       },
       "path": "work/packs/fbneo/3ffdddd50005dd64208f67f3/kof94.zip",
       "sha256": "80c49092b0aa29e9909e56dfe469a92d726573504d16af83f3a8573744b12b33",
-      "bytes": 13609859
+      "bytes": 13609859,
+      "verified": false
     },
     {
       "id": "fbneo--kof95",
@@ -258,6 +324,7 @@
       "source": "kof95.zip",
       "profile": "fbneo",
       "dependency": "fbneo",
+      "family": "neogeo",
       "year": "1995",
       "parent": "kof95",
       "video": {
@@ -268,7 +335,8 @@
       },
       "path": "work/packs/fbneo/52545c9c57bb01aca7ea0d09/kof95a.zip",
       "sha256": "9364c16513a9fb3cdf68900481762d53dee8c7132fc1aa36d0be44b76e32547d",
-      "bytes": 17234946
+      "bytes": 17234946,
+      "verified": false
     },
     {
       "id": "fbneo--kof96",
@@ -277,6 +345,7 @@
       "source": "kof96.zip",
       "profile": "fbneo",
       "dependency": "fbneo",
+      "family": "neogeo",
       "year": "1996",
       "parent": "",
       "video": {
@@ -287,7 +356,8 @@
       },
       "path": "work/packs/fbneo/9500ef358ec13928f2abed94/kof96.zip",
       "sha256": "61d02d245a5984a344374ad5310075392273dba6b8b6581f035fa644c95e8cc6",
-      "bytes": 25130446
+      "bytes": 25130446,
+      "verified": false
     },
     {
       "id": "fbneo--kof96bootleg",
@@ -296,6 +366,7 @@
       "source": "kof96bootleg.zip",
       "profile": "fbneo",
       "dependency": "fbneo",
+      "family": "neogeo",
       "year": "1996",
       "parent": "",
       "video": {
@@ -306,7 +377,8 @@
       },
       "path": "work/packs/fbneo/9500ef358ec13928f2abed94/kof96.zip",
       "sha256": "61d02d245a5984a344374ad5310075392273dba6b8b6581f035fa644c95e8cc6",
-      "bytes": 25130446
+      "bytes": 25130446,
+      "verified": false
     },
     {
       "id": "fbneo--kof97",
@@ -315,6 +387,7 @@
       "source": "kof97.zip",
       "profile": "fbneo",
       "dependency": "fbneo",
+      "family": "neogeo",
       "year": "1997",
       "parent": "",
       "video": {
@@ -325,7 +398,8 @@
       },
       "path": "work/packs/fbneo/cee70794c0d7b61a4a3f50f9/kof97.zip",
       "sha256": "6365a8fc161cde4b98616f2b6b977f63a5a01cc21a5df776b2e249d799a202fa",
-      "bytes": 30806868
+      "bytes": 30806868,
+      "verified": false
     },
     {
       "id": "fbneo--kof97plus",
@@ -334,6 +408,7 @@
       "source": "kof97plus.zip",
       "profile": "fbneo",
       "dependency": "fbneo",
+      "family": "neogeo",
       "year": "1997",
       "parent": "kof97",
       "video": {
@@ -344,7 +419,8 @@
       },
       "path": "work/packs/fbneo/8ee2541e8fcba9368455adbc/kof97pls.zip",
       "sha256": "8ae567fccb275591e6348cd9e3cfa160903870133df40dea57b24702ce494309",
-      "bytes": 30809907
+      "bytes": 30809907,
+      "verified": false
     },
     {
       "id": "fbneo--kof97pluss2",
@@ -353,6 +429,7 @@
       "source": "kof97pluss2.zip",
       "profile": "fbneo",
       "dependency": "fbneo",
+      "family": "neogeo",
       "year": "1997",
       "parent": "",
       "video": {
@@ -363,7 +440,8 @@
       },
       "path": "work/packs/fbneo/cee70794c0d7b61a4a3f50f9/kof97.zip",
       "sha256": "6365a8fc161cde4b98616f2b6b977f63a5a01cc21a5df776b2e249d799a202fa",
-      "bytes": 30806868
+      "bytes": 30806868,
+      "verified": false
     },
     {
       "id": "fbneo--kof98",
@@ -372,6 +450,7 @@
       "source": "kof98.zip",
       "profile": "fbneo",
       "dependency": "fbneo",
+      "family": "neogeo",
       "year": "1998",
       "parent": "kof98",
       "video": {
@@ -382,7 +461,8 @@
       },
       "path": "work/packs/fbneo/2b34cb93982ac7e913bde8ee/kof98h.zip",
       "sha256": "a59cd3b106c3c6c12199d4085f170b57759bbf19d4127500227cf8b404be2e0f",
-      "bytes": 43255426
+      "bytes": 43255426,
+      "verified": false
     },
     {
       "id": "fbneo--kof99",
@@ -391,6 +471,7 @@
       "source": "kof99.zip",
       "profile": "fbneo",
       "dependency": "fbneo",
+      "family": "neogeo",
       "year": "1999",
       "parent": "kof99",
       "video": {
@@ -401,7 +482,8 @@
       },
       "path": "work/packs/fbneo/1d166a3e3d696507fa768b59/kof99fd.zip",
       "sha256": "cab84bb8d3357aae79e8a45f396b0cc8906a4872f4ad68ead67704ccef9baca9",
-      "bytes": 38356333
+      "bytes": 38356333,
+      "verified": false
     },
     {
       "id": "fbneo--magicaldrop3",
@@ -410,6 +492,7 @@
       "source": "magicaldrop3.zip",
       "profile": "fbneo",
       "dependency": "fbneo",
+      "family": "neogeo",
       "year": "1997",
       "parent": "",
       "video": {
@@ -420,7 +503,8 @@
       },
       "path": "work/packs/fbneo/847c5ae7cd2ad931f5ca29c0/magdrop3.zip",
       "sha256": "0ce0ca4ea242484b91b1ddb712b12eaaf8e1cba0cdff8a6aa0705e8c5e299d22",
-      "bytes": 9262695
+      "bytes": 9262695,
+      "verified": false
     },
     {
       "id": "fbneo--metalslug1",
@@ -429,6 +513,7 @@
       "source": "metalslug1.zip",
       "profile": "fbneo",
       "dependency": "fbneo",
+      "family": "neogeo",
       "year": "1996",
       "parent": "",
       "video": {
@@ -439,7 +524,8 @@
       },
       "path": "work/packs/fbneo/5c355bc8c49ae9437c29f7c9/mslug.zip",
       "sha256": "fd85009fcb24b29f8c418ff14bca8d02a215746335b31110a2013302a53d939f",
-      "bytes": 13855573
+      "bytes": 13855573,
+      "verified": false
     },
     {
       "id": "fbneo--metalslug2",
@@ -448,6 +534,7 @@
       "source": "metalslug2.zip",
       "profile": "fbneo",
       "dependency": "fbneo",
+      "family": "neogeo",
       "year": "1998",
       "parent": "",
       "video": {
@@ -458,7 +545,8 @@
       },
       "path": "work/packs/fbneo/e209d5dad0c1fa05706ec1c8/mslug2.zip",
       "sha256": "8f0e667f72477a1cf2332eef36a00e4ca0637509cb243799e4a0f44d7f0cf937",
-      "bytes": 18635951
+      "bytes": 18635951,
+      "verified": false
     },
     {
       "id": "fbneo--neobomberman",
@@ -467,6 +555,7 @@
       "source": "neobomberman.zip",
       "profile": "fbneo",
       "dependency": "fbneo",
+      "family": "neogeo",
       "year": "1997",
       "parent": "",
       "video": {
@@ -477,7 +566,8 @@
       },
       "path": "work/packs/fbneo/40f74fae746a832e7a3b6547/neobombe.zip",
       "sha256": "098594556e8e327469979eedea75f30fc41705e1f3d141d6a15ab63258965560",
-      "bytes": 6555759
+      "bytes": 6555759,
+      "verified": false
     },
     {
       "id": "fbneo--neodriftout",
@@ -486,6 +576,7 @@
       "source": "neodriftout.zip",
       "profile": "fbneo",
       "dependency": "fbneo",
+      "family": "neogeo",
       "year": "1996",
       "parent": "",
       "video": {
@@ -496,7 +587,8 @@
       },
       "path": "work/packs/fbneo/da67d97bab19f5afafac5998/neodrift.zip",
       "sha256": "e443a6bf42c35c045539849fcf893f3ea3e85aa9db92b295077102e9ca0b48d4",
-      "bytes": 8980878
+      "bytes": 8980878,
+      "verified": false
     },
     {
       "id": "fbneo--neoturfmasters",
@@ -505,6 +597,7 @@
       "source": "neoturfmasters.zip",
       "profile": "fbneo",
       "dependency": "fbneo",
+      "family": "neogeo",
       "year": "1996",
       "parent": "",
       "video": {
@@ -515,7 +608,8 @@
       },
       "path": "work/packs/fbneo/357eeee0c86d37e3e6169df8/turfmast.zip",
       "sha256": "7322e878a8626fd96085a230b1f6e5df9a5e7862191c8ad8433e55d8859086bd",
-      "bytes": 9870368
+      "bytes": 9870368,
+      "verified": false
     },
     {
       "id": "fbneo--ninjamasters",
@@ -524,6 +618,7 @@
       "source": "ninjamasters.zip",
       "profile": "fbneo",
       "dependency": "fbneo",
+      "family": "neogeo",
       "year": "1996",
       "parent": "",
       "video": {
@@ -534,7 +629,8 @@
       },
       "path": "work/packs/fbneo/fded568663635ef01e7c2bfc/ninjamas.zip",
       "sha256": "2c6e84b6ae7202252cb85abee7ea6d01e3275e851be28a376686eb9f5f67f390",
-      "bytes": 19469855
+      "bytes": 19469855,
+      "verified": false
     },
     {
       "id": "fbneo--overtop",
@@ -543,6 +639,7 @@
       "source": "overtop.zip",
       "profile": "fbneo",
       "dependency": "fbneo",
+      "family": "neogeo",
       "year": "1996",
       "parent": "",
       "video": {
@@ -553,7 +650,29 @@
       },
       "path": "work/packs/fbneo/2ba7ceba04eb3cb177521a2a/overtop.zip",
       "sha256": "85a0b8373131387857709021f10756fa61ceaa35443df708b4f47340a7d791a4",
-      "bytes": 13022958
+      "bytes": 13022958,
+      "verified": false
+    },
+    {
+      "id": "fbneo--puzzlebobble1",
+      "driver": "pbobble",
+      "title": "Puzzle Bobble (Japan, B-System)",
+      "source": "puzzlebobble1.zip",
+      "profile": "fbneo",
+      "dependency": null,
+      "family": "arcade",
+      "year": "1994",
+      "parent": "",
+      "video": {
+        "width": 320,
+        "height": 224,
+        "aspectx": 4,
+        "aspecty": 3
+      },
+      "path": "work/packs/fbneo/7f4da043471c88db0af33e63/pbobble.zip",
+      "sha256": "ae17f06748ed4556254c1de436eb57326ffcba153b2ff1db09ba71539ca3a33b",
+      "bytes": 1077424,
+      "verified": true
     },
     {
       "id": "fbneo--puzzlebobble2",
@@ -562,6 +681,7 @@
       "source": "puzzlebobble2.zip",
       "profile": "fbneo",
       "dependency": "fbneo",
+      "family": "neogeo",
       "year": "1999",
       "parent": "",
       "video": {
@@ -572,7 +692,8 @@
       },
       "path": "work/packs/fbneo/2279c1b1fa8e42d4ff936531/pbobbl2n.zip",
       "sha256": "83fec57d1b8af708f5ee70757dbdd1870b4c2c8b6e3bbca87a6854649ac490e7",
-      "bytes": 8871987
+      "bytes": 8871987,
+      "verified": false
     },
     {
       "id": "fbneo--ragnagard",
@@ -581,6 +702,7 @@
       "source": "ragnagard.zip",
       "profile": "fbneo",
       "dependency": "fbneo",
+      "family": "neogeo",
       "year": "1996",
       "parent": "",
       "video": {
@@ -591,7 +713,8 @@
       },
       "path": "work/packs/fbneo/c187ebc9ec5e7150ebf7afb8/ragnagrd.zip",
       "sha256": "c6ed360f7e36c8ace649a07e521454afcb5dbbe833d360a7383bc0ca8030faad",
-      "bytes": 24181654
+      "bytes": 24181654,
+      "verified": false
     },
     {
       "id": "fbneo--realboutfatalfury1",
@@ -600,6 +723,7 @@
       "source": "realboutfatalfury1.zip",
       "profile": "fbneo",
       "dependency": "fbneo",
+      "family": "neogeo",
       "year": "1995",
       "parent": "",
       "video": {
@@ -610,7 +734,8 @@
       },
       "path": "work/packs/fbneo/021a9b8b8c5651be9bf07ed7/rbff1.zip",
       "sha256": "0f66b1a9c8f350687fd8756b19ba3cf2c9724bf7b6d71a8396d3d065b2b08fc5",
-      "bytes": 25484580
+      "bytes": 25484580,
+      "verified": false
     },
     {
       "id": "fbneo--realboutfatalfuryspecial",
@@ -619,6 +744,7 @@
       "source": "realboutfatalfuryspecial.zip",
       "profile": "fbneo",
       "dependency": "fbneo",
+      "family": "neogeo",
       "year": "1996",
       "parent": "",
       "video": {
@@ -629,7 +755,8 @@
       },
       "path": "work/packs/fbneo/8383b5573c9d61efcf0857ba/rbffspec.zip",
       "sha256": "eea04792343b830e585912dca0f5381b6b1dacb742ae8c729e60fe729950d62e",
-      "bytes": 26418377
+      "bytes": 26418377,
+      "verified": false
     },
     {
       "id": "fbneo--samuraishodown1",
@@ -638,6 +765,7 @@
       "source": "samuraishodown1.zip",
       "profile": "fbneo",
       "dependency": "fbneo",
+      "family": "neogeo",
       "year": "1993",
       "parent": "samsho",
       "video": {
@@ -648,7 +776,8 @@
       },
       "path": "work/packs/fbneo/1218074a3a55dcdaa73ccb8d/samshoa.zip",
       "sha256": "50295869e4037a01c48e96b91529b50c06aac535271aa302140f8dc7051ea0c9",
-      "bytes": 8804445
+      "bytes": 8804445,
+      "verified": false
     },
     {
       "id": "fbneo--samuraishodown2",
@@ -657,6 +786,7 @@
       "source": "samuraishodown2.zip",
       "profile": "fbneo",
       "dependency": "fbneo",
+      "family": "neogeo",
       "year": "1994",
       "parent": "",
       "video": {
@@ -667,7 +797,8 @@
       },
       "path": "work/packs/fbneo/c3ab5e04416f7214fb8ae4ff/samsho2.zip",
       "sha256": "dec1f26918d412752214f06a6c2f9a68dab5b78d57782761dc6d2d6020271870",
-      "bytes": 15259760
+      "bytes": 15259760,
+      "verified": false
     },
     {
       "id": "fbneo--samuraishodown4",
@@ -676,6 +807,7 @@
       "source": "samuraishodown4.zip",
       "profile": "fbneo",
       "dependency": "fbneo",
+      "family": "neogeo",
       "year": "1996",
       "parent": "",
       "video": {
@@ -686,7 +818,8 @@
       },
       "path": "work/packs/fbneo/fe877e3d190e73eb72bb9115/samsho4.zip",
       "sha256": "44e756cf4d631c8704a54d831f3a07fb1dd901cf6106e41a7d65154e08b37002",
-      "bytes": 24263691
+      "bytes": 24263691,
+      "verified": false
     },
     {
       "id": "fbneo--shocktroopers1",
@@ -695,6 +828,7 @@
       "source": "shocktroopers1.zip",
       "profile": "fbneo",
       "dependency": "fbneo",
+      "family": "neogeo",
       "year": "1997",
       "parent": "shocktro",
       "video": {
@@ -705,7 +839,8 @@
       },
       "path": "work/packs/fbneo/5389b03dee7dcc5374ca2129/shocktroa.zip",
       "sha256": "d1663ba526cf8d87be9f803894d3558c156a01a171f046f982dbb1b5b5636b61",
-      "bytes": 21017893
+      "bytes": 21017893,
+      "verified": false
     },
     {
       "id": "fbneo--shocktroopers2",
@@ -714,6 +849,7 @@
       "source": "shocktroopers2.zip",
       "profile": "fbneo",
       "dependency": "fbneo",
+      "family": "neogeo",
       "year": "1998",
       "parent": "",
       "video": {
@@ -724,7 +860,8 @@
       },
       "path": "work/packs/fbneo/c942067914048cf7b20dabc6/shocktr2.zip",
       "sha256": "4a8d489aa575e6f63bdbf22f70862efe9d9c1759b108cd6b526b0f270962f473",
-      "bytes": 30750912
+      "bytes": 30750912,
+      "verified": false
     },
     {
       "id": "fbneo--stakeswinner2",
@@ -733,6 +870,7 @@
       "source": "stakeswinner2.zip",
       "profile": "fbneo",
       "dependency": "fbneo",
+      "family": "neogeo",
       "year": "1996",
       "parent": "",
       "video": {
@@ -743,7 +881,8 @@
       },
       "path": "work/packs/fbneo/522856cfbc3b90c809394596/stakwin2.zip",
       "sha256": "3ef9b306507655dd2e7f0a174df198f2a33579a65d953280d797e5d0ed1cd950",
-      "bytes": 11497629
+      "bytes": 11497629,
+      "verified": false
     },
     {
       "id": "fbneo--superdodgeball",
@@ -752,6 +891,7 @@
       "source": "superdodgeball.zip",
       "profile": "fbneo",
       "dependency": "fbneo",
+      "family": "neogeo",
       "year": "1996",
       "parent": "",
       "video": {
@@ -762,7 +902,8 @@
       },
       "path": "work/packs/fbneo/269d26ae1a6136f5faf6c00d/sdodgeb.zip",
       "sha256": "f3e4d541effcce55d5832371a567b886a63e75527db900872888eb4a2a4cd31c",
-      "bytes": 7773336
+      "bytes": 7773336,
+      "verified": false
     },
     {
       "id": "fbneo--supersidekicks2",
@@ -771,6 +912,7 @@
       "source": "supersidekicks2.zip",
       "profile": "fbneo",
       "dependency": "fbneo",
+      "family": "neogeo",
       "year": "1994",
       "parent": "",
       "video": {
@@ -781,7 +923,8 @@
       },
       "path": "work/packs/fbneo/2f9446f6b1c44787ec94149c/ssideki2.zip",
       "sha256": "1636bb09281766c73374c8f5154d396d0d5c33bcfa81f00c40c45657b7414d87",
-      "bytes": 7274881
+      "bytes": 7274881,
+      "verified": false
     },
     {
       "id": "fbneo--supersidekicks3",
@@ -790,6 +933,7 @@
       "source": "supersidekicks3.zip",
       "profile": "fbneo",
       "dependency": "fbneo",
+      "family": "neogeo",
       "year": "1995",
       "parent": "",
       "video": {
@@ -800,7 +944,8 @@
       },
       "path": "work/packs/fbneo/ba2eeb4635fac1925f5446f0/ssideki3.zip",
       "sha256": "9025fd3a3785fa3e9d773b13be45b67fa3d6af4948014fcdb75ca96764045518",
-      "bytes": 10508466
+      "bytes": 10508466,
+      "verified": false
     },
     {
       "id": "fbneo--thelastblade2",
@@ -809,6 +954,7 @@
       "source": "thelastblade2.zip",
       "profile": "fbneo",
       "dependency": "fbneo",
+      "family": "neogeo",
       "year": "1998",
       "parent": "",
       "video": {
@@ -819,7 +965,8 @@
       },
       "path": "work/packs/fbneo/adbf366ae5ff75b5d080cffc/lastbld2.zip",
       "sha256": "05da2eba7a1c93c86768809495d75a6827d3c674c3776b646aaf93ad4b6a8e72",
-      "bytes": 34829241
+      "bytes": 34829241,
+      "verified": false
     },
     {
       "id": "fbneo--theultimate2",
@@ -828,6 +975,7 @@
       "source": "theultimate2.zip",
       "profile": "fbneo",
       "dependency": "fbneo",
+      "family": "neogeo",
       "year": "1996",
       "parent": "",
       "video": {
@@ -838,7 +986,8 @@
       },
       "path": "work/packs/fbneo/6960123980f3ed0653c657b2/ssideki4.zip",
       "sha256": "231d2ee8427672d02ba13a44bd80bb0966094e388baec79897982039e03be5da",
-      "bytes": 14649149
+      "bytes": 14649149,
+      "verified": false
     },
     {
       "id": "fbneo--tophunter",
@@ -847,6 +996,7 @@
       "source": "tophunter.zip",
       "profile": "fbneo",
       "dependency": "fbneo",
+      "family": "neogeo",
       "year": "1994",
       "parent": "",
       "video": {
@@ -857,7 +1007,8 @@
       },
       "path": "work/packs/fbneo/1374f91018a21739b44121c0/tophuntr.zip",
       "sha256": "dd9a2b43a6c2acd51cb8c742ba63500bc394f7c89bc8d376e3ff771e2a43027c",
-      "bytes": 7349670
+      "bytes": 7349670,
+      "verified": false
     },
     {
       "id": "fbneo--twinklestarsprites",
@@ -866,6 +1017,7 @@
       "source": "twinklestarsprites.zip",
       "profile": "fbneo",
       "dependency": "fbneo",
+      "family": "neogeo",
       "year": "1996",
       "parent": "",
       "video": {
@@ -876,7 +1028,8 @@
       },
       "path": "work/packs/fbneo/7c1ceee557588d2f96e87ecb/twinspri.zip",
       "sha256": "2456766ee95a91080aa826070a03209ba896699d086fb154cd7df8edc15e8c03",
-      "bytes": 9574206
+      "bytes": 9574206,
+      "verified": false
     },
     {
       "id": "fbneo--wakuwaku7",
@@ -885,6 +1038,7 @@
       "source": "wakuwaku7.zip",
       "profile": "fbneo",
       "dependency": "fbneo",
+      "family": "neogeo",
       "year": "1996",
       "parent": "",
       "video": {
@@ -895,7 +1049,8 @@
       },
       "path": "work/packs/fbneo/323f2315f28a4d0a5e0fd7e6/wakuwak7.zip",
       "sha256": "eb998d178bbfdb27f4dbf6e6d236ab5ab4bedd2b70f84ff2622bee61f8b7d732",
-      "bytes": 14953554
+      "bytes": 14953554,
+      "verified": false
     },
     {
       "id": "fbneo--worldheroes2",
@@ -904,6 +1059,7 @@
       "source": "worldheroes2.zip",
       "profile": "fbneo",
       "dependency": "fbneo",
+      "family": "neogeo",
       "year": "1993",
       "parent": "",
       "video": {
@@ -914,7 +1070,8 @@
       },
       "path": "work/packs/fbneo/a10fd59f06a0d572880c295d/wh2.zip",
       "sha256": "27ecbcabd5670cead89609a076d48d3d0d52552e724eaf55b4378d25f55a4f45",
-      "bytes": 9601756
+      "bytes": 9601756,
+      "verified": false
     },
     {
       "id": "fbneo--worldheroes2jet",
@@ -923,6 +1080,7 @@
       "source": "worldheroes2jet.zip",
       "profile": "fbneo",
       "dependency": "fbneo",
+      "family": "neogeo",
       "year": "1994",
       "parent": "",
       "video": {
@@ -933,7 +1091,8 @@
       },
       "path": "work/packs/fbneo/b36708be010f1b22e2151313/wh2j.zip",
       "sha256": "db8f090f2d8f4401d9a8c9b6914cfbf1d9236e556f0005cc018144201f7d8a5b",
-      "bytes": 11626144
+      "bytes": 11626144,
+      "verified": false
     },
     {
       "id": "fbneo--worldheroesperfect",
@@ -942,6 +1101,7 @@
       "source": "worldheroesperfect.zip",
       "profile": "fbneo",
       "dependency": "fbneo",
+      "family": "neogeo",
       "year": "1995",
       "parent": "",
       "video": {
@@ -952,7 +1112,8 @@
       },
       "path": "work/packs/fbneo/c55c3f0842db4a1275ae4da2/whp.zip",
       "sha256": "f4da3f7f2b889b10571e9608007a547841a278a7fd9fd888cc852d15d6c90fa5",
-      "bytes": 15957079
+      "bytes": 15957079,
+      "verified": false
     },
     {
       "id": "fbneo--zedblade",
@@ -961,6 +1122,7 @@
       "source": "zedblade.zip",
       "profile": "fbneo",
       "dependency": "fbneo",
+      "family": "neogeo",
       "year": "1994",
       "parent": "",
       "video": {
@@ -971,7 +1133,8 @@
       },
       "path": "work/packs/fbneo/cdf44e2bbc5c41f287dc9284/zedblade.zip",
       "sha256": "ad69f6f014dd748df5a820b938407b8184f091090538348824bd9cd3bc4fd369",
-      "bytes": 5406257
+      "bytes": 5406257,
+      "verified": false
     },
     {
       "id": "mame2003plus--aggressorsofdarkkombat",
@@ -980,6 +1143,7 @@
       "source": "aggressorsofdarkkombat.zip",
       "profile": "mame2003plus",
       "dependency": "mame2003plus",
+      "family": "neogeo",
       "year": "1994",
       "parent": "",
       "video": {
@@ -990,7 +1154,8 @@
       },
       "path": "work/packs/mame2003plus/4c1a50e5b05fe23614c04ca4/aodk.zip",
       "sha256": "428e2948f545ac9c732cfaf8dde757bb843203b9ea16bdb55d92da81bcc6e71c",
-      "bytes": 10804666
+      "bytes": 10804666,
+      "verified": true
     },
     {
       "id": "mame2003plus--artoffighting2",
@@ -999,6 +1164,7 @@
       "source": "artoffighting2.zip",
       "profile": "mame2003plus",
       "dependency": "mame2003plus",
+      "family": "neogeo",
       "year": "1994",
       "parent": "",
       "video": {
@@ -1009,7 +1175,8 @@
       },
       "path": "work/packs/mame2003plus/a939efe96b9e3eafb631d8a1/aof2.zip",
       "sha256": "ac3dd2c8084ba44cb1e72c25739998bba02fc09a28520ea79b5638ce4e257b38",
-      "bytes": 13051355
+      "bytes": 13051355,
+      "verified": true
     },
     {
       "id": "mame2003plus--artoffighting3",
@@ -1018,6 +1185,7 @@
       "source": "artoffighting3.zip",
       "profile": "mame2003plus",
       "dependency": "mame2003plus",
+      "family": "neogeo",
       "year": "1996",
       "parent": "",
       "video": {
@@ -1028,7 +1196,8 @@
       },
       "path": "work/packs/mame2003plus/db4f815d7af04e8eec234573/aof3.zip",
       "sha256": "70f6b23f517d2e913f1dd8161777280ad2c0c5f72dd6af9e5aab16a7a3fc1c1a",
-      "bytes": 18537023
+      "bytes": 18537023,
+      "verified": true
     },
     {
       "id": "mame2003plus--blazingstar",
@@ -1037,6 +1206,7 @@
       "source": "blazingstar.zip",
       "profile": "mame2003plus",
       "dependency": "mame2003plus",
+      "family": "neogeo",
       "year": "1998",
       "parent": "",
       "video": {
@@ -1047,7 +1217,8 @@
       },
       "path": "work/packs/mame2003plus/71bd3c308664ece453084ccb/blazstar.zip",
       "sha256": "6d704bd870da9cf02a3788c3554a06f33b64604986c930a71ea7dbb7b6e2ab44",
-      "bytes": 22953329
+      "bytes": 22953329,
+      "verified": true
     },
     {
       "id": "mame2003plus--breakers",
@@ -1056,6 +1227,7 @@
       "source": "breakers.zip",
       "profile": "mame2003plus",
       "dependency": "mame2003plus",
+      "family": "neogeo",
       "year": "1996",
       "parent": "",
       "video": {
@@ -1066,7 +1238,8 @@
       },
       "path": "work/packs/mame2003plus/289c56e91fefd6b8c0fc0ea7/breakers.zip",
       "sha256": "14e14df57a1bd07eef862e5e3d1b1f70dffcccfdf233a6e0651f1748e6011a9b",
-      "bytes": 14671559
+      "bytes": 14671559,
+      "verified": true
     },
     {
       "id": "mame2003plus--breakersrevenge",
@@ -1075,6 +1248,7 @@
       "source": "breakersrevenge.zip",
       "profile": "mame2003plus",
       "dependency": "mame2003plus",
+      "family": "neogeo",
       "year": "1998",
       "parent": "breakers",
       "video": {
@@ -1085,7 +1259,8 @@
       },
       "path": "work/packs/mame2003plus/2a3887e488fc900e220e0578/breakrev.zip",
       "sha256": "c97b8275ea8e12cd1758a5d7a2b237ebe7b8c041403c0a68b9351fdf0dd2e8df",
-      "bytes": 16811645
+      "bytes": 16811645,
+      "verified": true
     },
     {
       "id": "mame2003plus--doubledragon",
@@ -1094,6 +1269,7 @@
       "source": "doubledragon.zip",
       "profile": "mame2003plus",
       "dependency": "mame2003plus",
+      "family": "neogeo",
       "year": "1995",
       "parent": "",
       "video": {
@@ -1104,7 +1280,8 @@
       },
       "path": "work/packs/mame2003plus/397ee5803d9b60a57a06100a/doubledr.zip",
       "sha256": "393cf044090c44f0ef337141a6d343b8cc56f2c8d3115ad27b60a61b773bc845",
-      "bytes": 10165025
+      "bytes": 10165025,
+      "verified": true
     },
     {
       "id": "mame2003plus--fatalfury3",
@@ -1113,6 +1290,7 @@
       "source": "fatalfury3.zip",
       "profile": "mame2003plus",
       "dependency": "mame2003plus",
+      "family": "neogeo",
       "year": "1995",
       "parent": "",
       "video": {
@@ -1123,7 +1301,8 @@
       },
       "path": "work/packs/mame2003plus/76c6d074f1d00caeb9e005ce/fatfury3.zip",
       "sha256": "43df13ce88d8be0794a752f9108a326a69acdb95ec25256ac01be72a2b0e4406",
-      "bytes": 20540553
+      "bytes": 20540553,
+      "verified": true
     },
     {
       "id": "mame2003plus--fatalfuryspecial",
@@ -1132,6 +1311,7 @@
       "source": "fatalfuryspecial.zip",
       "profile": "mame2003plus",
       "dependency": "mame2003plus",
+      "family": "neogeo",
       "year": "1993",
       "parent": "",
       "video": {
@@ -1142,7 +1322,8 @@
       },
       "path": "work/packs/mame2003plus/669ec8d30e1b6a2bce04de3f/fatfursp.zip",
       "sha256": "070064ec96182e688ed2a41cd40d6b000bcdd19046c9e63b0888bda888dddec2",
-      "bytes": 11851853
+      "bytes": 11851853,
+      "verified": true
     },
     {
       "id": "mame2003plus--galaxyfight",
@@ -1151,6 +1332,7 @@
       "source": "galaxyfight.zip",
       "profile": "mame2003plus",
       "dependency": "mame2003plus",
+      "family": "neogeo",
       "year": "1995",
       "parent": "",
       "video": {
@@ -1161,7 +1343,29 @@
       },
       "path": "work/packs/mame2003plus/3c81736d4dc8ed9aff3cab7a/galaxyfg.zip",
       "sha256": "54fe9abc15fc46185b98bfe261d310504e1e812808d600c83051b174c20ef4fc",
-      "bytes": 11427957
+      "bytes": 11427957,
+      "verified": true
+    },
+    {
+      "id": "mame2003plus--gridlee",
+      "driver": "gridlee",
+      "title": "Gridlee",
+      "source": "gridlee.zip",
+      "profile": "mame2003plus",
+      "dependency": null,
+      "family": "arcade",
+      "year": "1983",
+      "parent": "",
+      "video": {
+        "width": 256,
+        "height": 240,
+        "aspectx": 4,
+        "aspecty": 3
+      },
+      "path": "work/packs/fbneo/73ea39727243588c3bab3e50/gridlee.zip",
+      "sha256": "958b7efce391acd5c9af1544c7d82c5e37620b827403ad6b2799a0649d425b30",
+      "bytes": 26267,
+      "verified": true
     },
     {
       "id": "mame2003plus--kabukiklash",
@@ -1170,6 +1374,7 @@
       "source": "kabukiklash.zip",
       "profile": "mame2003plus",
       "dependency": "mame2003plus",
+      "family": "neogeo",
       "year": "1995",
       "parent": "",
       "video": {
@@ -1180,7 +1385,8 @@
       },
       "path": "work/packs/mame2003plus/9edbdfb781e4936101aab5d7/kabukikl.zip",
       "sha256": "2203f7a5f3b33d9a8a526793dd63f60d99016ebd3cdd288288b831b91a4014ea",
-      "bytes": 12894359
+      "bytes": 12894359,
+      "verified": true
     },
     {
       "id": "mame2003plus--kizunaencounter",
@@ -1189,6 +1395,7 @@
       "source": "kizunaencounter.zip",
       "profile": "mame2003plus",
       "dependency": "mame2003plus",
+      "family": "neogeo",
       "year": "1996",
       "parent": "",
       "video": {
@@ -1199,7 +1406,8 @@
       },
       "path": "work/packs/mame2003plus/5a3d8c61e855c3d026aa301f/kizuna.zip",
       "sha256": "7d2d8d5517d48b9e496b99e08da3864bb5b5367c8854aece8340f33f63468c9f",
-      "bytes": 17716947
+      "bytes": 17716947,
+      "verified": true
     },
     {
       "id": "mame2003plus--kof94",
@@ -1208,6 +1416,7 @@
       "source": "kof94.zip",
       "profile": "mame2003plus",
       "dependency": "mame2003plus",
+      "family": "neogeo",
       "year": "1994",
       "parent": "",
       "video": {
@@ -1218,7 +1427,8 @@
       },
       "path": "work/packs/mame2003plus/6c4547ab58d1fc0b17ecc5a1/kof94.zip",
       "sha256": "5f8a888aac9cfaf7550cae084f19b5d41e9da692739577a233f19aa22f030fb7",
-      "bytes": 13609887
+      "bytes": 13609887,
+      "verified": true
     },
     {
       "id": "mame2003plus--kof95",
@@ -1227,6 +1437,7 @@
       "source": "kof95.zip",
       "profile": "mame2003plus",
       "dependency": "mame2003plus",
+      "family": "neogeo",
       "year": "1995",
       "parent": "",
       "video": {
@@ -1237,7 +1448,8 @@
       },
       "path": "work/packs/mame2003plus/5a81ac860c238fa387aabe86/kof95.zip",
       "sha256": "0f576d7a22b2ccfd49b77d0ca5d1d4021796b1ff2bffb9b63922d0c91294694e",
-      "bytes": 17236202
+      "bytes": 17236202,
+      "verified": true
     },
     {
       "id": "mame2003plus--kof96",
@@ -1246,6 +1458,7 @@
       "source": "kof96.zip",
       "profile": "mame2003plus",
       "dependency": "mame2003plus",
+      "family": "neogeo",
       "year": "1996",
       "parent": "",
       "video": {
@@ -1256,7 +1469,8 @@
       },
       "path": "work/packs/mame2003plus/081b59cb48f6991420afcf57/kof96.zip",
       "sha256": "2c18ca9d05ded749854e5d653acdace0067ca69e1d1249af3fc6e90c86af6377",
-      "bytes": 25130474
+      "bytes": 25130474,
+      "verified": true
     },
     {
       "id": "mame2003plus--kof96bootleg",
@@ -1265,6 +1479,7 @@
       "source": "kof96bootleg.zip",
       "profile": "mame2003plus",
       "dependency": "mame2003plus",
+      "family": "neogeo",
       "year": "1996",
       "parent": "",
       "video": {
@@ -1275,7 +1490,8 @@
       },
       "path": "work/packs/mame2003plus/081b59cb48f6991420afcf57/kof96.zip",
       "sha256": "2c18ca9d05ded749854e5d653acdace0067ca69e1d1249af3fc6e90c86af6377",
-      "bytes": 25130474
+      "bytes": 25130474,
+      "verified": true
     },
     {
       "id": "mame2003plus--kof97",
@@ -1284,6 +1500,7 @@
       "source": "kof97.zip",
       "profile": "mame2003plus",
       "dependency": "mame2003plus",
+      "family": "neogeo",
       "year": "1997",
       "parent": "",
       "video": {
@@ -1294,7 +1511,8 @@
       },
       "path": "work/packs/mame2003plus/23fc6ff265f875aac1c47fc0/kof97.zip",
       "sha256": "99fe4ec0320bd4bf52299b17b82017eeea496db72715700073287afe6296f559",
-      "bytes": 30806892
+      "bytes": 30806892,
+      "verified": true
     },
     {
       "id": "mame2003plus--kof97plus",
@@ -1303,6 +1521,7 @@
       "source": "kof97plus.zip",
       "profile": "mame2003plus",
       "dependency": "mame2003plus",
+      "family": "neogeo",
       "year": "1997",
       "parent": "kof97",
       "video": {
@@ -1313,7 +1532,8 @@
       },
       "path": "work/packs/mame2003plus/1f958a44179ec3bd76995acf/kof97pls.zip",
       "sha256": "a2d2bbe6456bc223076fd1aa109119bef5877b55d52843b0f32743d53011d95e",
-      "bytes": 30809921
+      "bytes": 30809921,
+      "verified": true
     },
     {
       "id": "mame2003plus--kof97pluss2",
@@ -1322,6 +1542,7 @@
       "source": "kof97pluss2.zip",
       "profile": "mame2003plus",
       "dependency": "mame2003plus",
+      "family": "neogeo",
       "year": "1997",
       "parent": "",
       "video": {
@@ -1332,7 +1553,8 @@
       },
       "path": "work/packs/mame2003plus/23fc6ff265f875aac1c47fc0/kof97.zip",
       "sha256": "99fe4ec0320bd4bf52299b17b82017eeea496db72715700073287afe6296f559",
-      "bytes": 30806892
+      "bytes": 30806892,
+      "verified": true
     },
     {
       "id": "mame2003plus--kof98",
@@ -1341,6 +1563,7 @@
       "source": "kof98.zip",
       "profile": "mame2003plus",
       "dependency": "mame2003plus",
+      "family": "neogeo",
       "year": "1998",
       "parent": "kof98",
       "video": {
@@ -1351,7 +1574,8 @@
       },
       "path": "work/packs/mame2003plus/11f390626ecf702ce78a00fc/kof98n.zip",
       "sha256": "eeef37916d15ce7b59b45dcdc2ad46a03aea9b4d27e4226048836a6ae66f492f",
-      "bytes": 43255452
+      "bytes": 43255452,
+      "verified": true
     },
     {
       "id": "mame2003plus--magicaldrop3",
@@ -1360,6 +1584,7 @@
       "source": "magicaldrop3.zip",
       "profile": "mame2003plus",
       "dependency": "mame2003plus",
+      "family": "neogeo",
       "year": "1997",
       "parent": "",
       "video": {
@@ -1370,7 +1595,8 @@
       },
       "path": "work/packs/mame2003plus/2403f2d0adf41763ad6a7109/magdrop3.zip",
       "sha256": "c50bc780d796a331df37f3da4b089d5344e6429823a67b32707da928715c8b7e",
-      "bytes": 9267924
+      "bytes": 9267924,
+      "verified": true
     },
     {
       "id": "mame2003plus--marukosdeluxequiz",
@@ -1379,6 +1605,7 @@
       "source": "marukosdeluxequiz.zip",
       "profile": "mame2003plus",
       "dependency": "mame2003plus",
+      "family": "neogeo",
       "year": "1995",
       "parent": "",
       "video": {
@@ -1389,7 +1616,8 @@
       },
       "path": "work/packs/mame2003plus/a8a9133e114e1914233ce74a/marukodq.zip",
       "sha256": "f0316d1d50d298450416eb6fcfab32255f472542e81f22533dd0329fe6042a49",
-      "bytes": 4811806
+      "bytes": 4811806,
+      "verified": true
     },
     {
       "id": "mame2003plus--metalslug1",
@@ -1398,6 +1626,7 @@
       "source": "metalslug1.zip",
       "profile": "mame2003plus",
       "dependency": "mame2003plus",
+      "family": "neogeo",
       "year": "1996",
       "parent": "",
       "video": {
@@ -1408,7 +1637,8 @@
       },
       "path": "work/packs/mame2003plus/dbb8f4acf52f0ef747a07f8c/mslug.zip",
       "sha256": "6a9027841b222c3474b3fc05d29d30f54568914d5bad3c41356abaef15d404c5",
-      "bytes": 13857470
+      "bytes": 13857470,
+      "verified": true
     },
     {
       "id": "mame2003plus--metalslug2",
@@ -1417,6 +1647,7 @@
       "source": "metalslug2.zip",
       "profile": "mame2003plus",
       "dependency": "mame2003plus",
+      "family": "neogeo",
       "year": "1998",
       "parent": "",
       "video": {
@@ -1427,7 +1658,8 @@
       },
       "path": "work/packs/mame2003plus/7b024f8524c4603cdd8cc079/mslug2.zip",
       "sha256": "854f5cd163365ebf02f3d50c1368cb9fb3a18804391385a9216031800394bddb",
-      "bytes": 18635969
+      "bytes": 18635969,
+      "verified": true
     },
     {
       "id": "mame2003plus--moneyidolexchanger",
@@ -1436,6 +1668,7 @@
       "source": "moneyidolexchanger.zip",
       "profile": "mame2003plus",
       "dependency": "mame2003plus",
+      "family": "neogeo",
       "year": "1997",
       "parent": "",
       "video": {
@@ -1446,7 +1679,8 @@
       },
       "path": "work/packs/mame2003plus/eaac1bfb0c1b4f9a6e2e3a69/miexchng.zip",
       "sha256": "a0a28fb7b19a50bbc05e9f9042dcc23084c805aebf78aea7d44bd23d7d9de4e4",
-      "bytes": 5658881
+      "bytes": 5658881,
+      "verified": true
     },
     {
       "id": "mame2003plus--neobomberman",
@@ -1455,6 +1689,7 @@
       "source": "neobomberman.zip",
       "profile": "mame2003plus",
       "dependency": "mame2003plus",
+      "family": "neogeo",
       "year": "1997",
       "parent": "",
       "video": {
@@ -1465,7 +1700,8 @@
       },
       "path": "work/packs/mame2003plus/2441c7708f373925507e6801/neobombe.zip",
       "sha256": "01c4ee682fbb9ff42582997e36c34818841fb2b81b9e61801e9fec949a7cea5f",
-      "bytes": 6556922
+      "bytes": 6556922,
+      "verified": true
     },
     {
       "id": "mame2003plus--neodriftout",
@@ -1474,6 +1710,7 @@
       "source": "neodriftout.zip",
       "profile": "mame2003plus",
       "dependency": "mame2003plus",
+      "family": "neogeo",
       "year": "1996",
       "parent": "",
       "video": {
@@ -1484,7 +1721,8 @@
       },
       "path": "work/packs/mame2003plus/40d5da87345d15631ab54cf4/neodrift.zip",
       "sha256": "0644f82809708c3fe06a632dd5b1d068b74c14ff8b04c62f1b4fecd6b8daa44e",
-      "bytes": 8982657
+      "bytes": 8982657,
+      "verified": true
     },
     {
       "id": "mame2003plus--neogeocup98",
@@ -1493,6 +1731,7 @@
       "source": "neogeocup98.zip",
       "profile": "mame2003plus",
       "dependency": "mame2003plus",
+      "family": "neogeo",
       "year": "1998",
       "parent": "",
       "video": {
@@ -1503,7 +1742,8 @@
       },
       "path": "work/packs/mame2003plus/84126420b96de3fca5e7e7df/neocup98.zip",
       "sha256": "6160e3c2d51e3c3a4c97581c1b5fb708ae93bd0d92830cc136bd50e9805f0981",
-      "bytes": 10701997
+      "bytes": 10701997,
+      "verified": true
     },
     {
       "id": "mame2003plus--neoturfmasters",
@@ -1512,6 +1752,7 @@
       "source": "neoturfmasters.zip",
       "profile": "mame2003plus",
       "dependency": "mame2003plus",
+      "family": "neogeo",
       "year": "1996",
       "parent": "",
       "video": {
@@ -1522,7 +1763,8 @@
       },
       "path": "work/packs/mame2003plus/2990336fe76c51d5e7bc9840/turfmast.zip",
       "sha256": "905965819f43bff59e77a04377cd620bf6390a38fc8833928ef0fccc44ba71f5",
-      "bytes": 9872226
+      "bytes": 9872226,
+      "verified": true
     },
     {
       "id": "mame2003plus--ninjamasters",
@@ -1531,6 +1773,7 @@
       "source": "ninjamasters.zip",
       "profile": "mame2003plus",
       "dependency": "mame2003plus",
+      "family": "neogeo",
       "year": "1996",
       "parent": "",
       "video": {
@@ -1541,7 +1784,8 @@
       },
       "path": "work/packs/mame2003plus/2b9afa98036c25d735c37c75/ninjamas.zip",
       "sha256": "ab62bda7983fcf82b94ea5ff57763b7c322cfad4accbfab8e2d96266f18cc1db",
-      "bytes": 19470371
+      "bytes": 19470371,
+      "verified": true
     },
     {
       "id": "mame2003plus--overtop",
@@ -1550,6 +1794,7 @@
       "source": "overtop.zip",
       "profile": "mame2003plus",
       "dependency": "mame2003plus",
+      "family": "neogeo",
       "year": "1996",
       "parent": "",
       "video": {
@@ -1560,7 +1805,8 @@
       },
       "path": "work/packs/mame2003plus/df9866ef87ce3849b577edaa/overtop.zip",
       "sha256": "be4aada403ba9a9e31106405d6d6204b0f5a25acec8023ef8f35d0316f781a40",
-      "bytes": 13022978
+      "bytes": 13022978,
+      "verified": true
     },
     {
       "id": "mame2003plus--pleasuregoal",
@@ -1569,6 +1815,7 @@
       "source": "pleasuregoal.zip",
       "profile": "mame2003plus",
       "dependency": "mame2003plus",
+      "family": "neogeo",
       "year": "1996",
       "parent": "",
       "video": {
@@ -1579,7 +1826,8 @@
       },
       "path": "work/packs/mame2003plus/60833d3cfdf0af31945f66c4/pgoal.zip",
       "sha256": "4ddf5e931e090a77141919df13ef634d6fa642981ba20b62624cb1c2642acf02",
-      "bytes": 7740578
+      "bytes": 7740578,
+      "verified": true
     },
     {
       "id": "mame2003plus--pulstar",
@@ -1588,6 +1836,7 @@
       "source": "pulstar.zip",
       "profile": "mame2003plus",
       "dependency": "mame2003plus",
+      "family": "neogeo",
       "year": "1995",
       "parent": "",
       "video": {
@@ -1598,7 +1847,8 @@
       },
       "path": "work/packs/mame2003plus/70e693a16d3766d279e68647/pulstar.zip",
       "sha256": "0b59b1203145774fd236269691b55af904360da45f240fb3bec516002e0cb711",
-      "bytes": 19934052
+      "bytes": 19934052,
+      "verified": true
     },
     {
       "id": "mame2003plus--puzzlebobble1",
@@ -1607,6 +1857,7 @@
       "source": "puzzlebobble1.zip",
       "profile": "mame2003plus",
       "dependency": "mame2003plus",
+      "family": "neogeo",
       "year": "1994",
       "parent": "",
       "video": {
@@ -1617,7 +1868,8 @@
       },
       "path": "work/packs/mame2003plus/50127b07c08d50b4d37b7a89/pbobblen.zip",
       "sha256": "6d13cf9e10596b1d52b167d03ca6e5e02d466acd5d004ec3548ad064379e91d8",
-      "bytes": 1458281
+      "bytes": 1458281,
+      "verified": true
     },
     {
       "id": "mame2003plus--puzzlebobble2",
@@ -1626,6 +1878,7 @@
       "source": "puzzlebobble2.zip",
       "profile": "mame2003plus",
       "dependency": "mame2003plus",
+      "family": "neogeo",
       "year": "1999",
       "parent": "",
       "video": {
@@ -1636,7 +1889,8 @@
       },
       "path": "work/packs/mame2003plus/eff5de8f5ca40d8f74e98ac7/pbobbl2n.zip",
       "sha256": "c6b1bb8645fe45e1eb78a14804f900e706ab4f5068605bb4d09cbb6347c8c231",
-      "bytes": 8872005
+      "bytes": 8872005,
+      "verified": true
     },
     {
       "id": "mame2003plus--quizkingoffighters",
@@ -1645,6 +1899,7 @@
       "source": "quizkingoffighters.zip",
       "profile": "mame2003plus",
       "dependency": "mame2003plus",
+      "family": "neogeo",
       "year": "1995",
       "parent": "",
       "video": {
@@ -1655,7 +1910,8 @@
       },
       "path": "work/packs/mame2003plus/0842e9427acb21167bc2451b/quizkof.zip",
       "sha256": "9f6db8301a62da7e2e401fc328361811cc685a4b2b06466c79ee7bd51e80c811",
-      "bytes": 9112813
+      "bytes": 9112813,
+      "verified": true
     },
     {
       "id": "mame2003plus--ragnagard",
@@ -1664,6 +1920,7 @@
       "source": "ragnagard.zip",
       "profile": "mame2003plus",
       "dependency": "mame2003plus",
+      "family": "neogeo",
       "year": "1996",
       "parent": "",
       "video": {
@@ -1674,7 +1931,8 @@
       },
       "path": "work/packs/mame2003plus/7bbaa5cf09a087fe0326f7ec/ragnagrd.zip",
       "sha256": "c2a411762961d67d43f30924b342e9b48692013a99100e79f138c17c9652a1d7",
-      "bytes": 24183726
+      "bytes": 24183726,
+      "verified": true
     },
     {
       "id": "mame2003plus--realboutfatalfury1",
@@ -1683,6 +1941,7 @@
       "source": "realboutfatalfury1.zip",
       "profile": "mame2003plus",
       "dependency": "mame2003plus",
+      "family": "neogeo",
       "year": "1995",
       "parent": "",
       "video": {
@@ -1693,7 +1952,8 @@
       },
       "path": "work/packs/mame2003plus/67e2d7f37f1b2535514a0fb8/rbff1.zip",
       "sha256": "859b005aadae5b75d890d47fab6eeb2551bead325c70c15e7566dc69c4d3ca97",
-      "bytes": 25484608
+      "bytes": 25484608,
+      "verified": true
     },
     {
       "id": "mame2003plus--realboutfatalfury2",
@@ -1702,6 +1962,7 @@
       "source": "realboutfatalfury2.zip",
       "profile": "mame2003plus",
       "dependency": "mame2003plus",
+      "family": "neogeo",
       "year": "1998",
       "parent": "",
       "video": {
@@ -1712,7 +1973,8 @@
       },
       "path": "work/packs/mame2003plus/8f1c7ef2bceece2f66bc2b18/rbff2.zip",
       "sha256": "5b0d2ce1502e28c76f0827468969c57c9d3eb439ebc8f3328b5d8886ec57986e",
-      "bytes": 33035025
+      "bytes": 33035025,
+      "verified": true
     },
     {
       "id": "mame2003plus--realboutfatalfuryspecial",
@@ -1721,6 +1983,7 @@
       "source": "realboutfatalfuryspecial.zip",
       "profile": "mame2003plus",
       "dependency": "mame2003plus",
+      "family": "neogeo",
       "year": "1996",
       "parent": "",
       "video": {
@@ -1731,7 +1994,8 @@
       },
       "path": "work/packs/mame2003plus/9dd74bd7bf155d12535eb4b8/rbffspec.zip",
       "sha256": "1c3e31aa7688d0952f26716a9a7f10c8cc42988ef3718b0f3c20cc8ce645d671",
-      "bytes": 26423439
+      "bytes": 26423439,
+      "verified": true
     },
     {
       "id": "mame2003plus--samuraishodown1",
@@ -1740,6 +2004,7 @@
       "source": "samuraishodown1.zip",
       "profile": "mame2003plus",
       "dependency": "mame2003plus",
+      "family": "neogeo",
       "year": "1993",
       "parent": "",
       "video": {
@@ -1750,7 +2015,8 @@
       },
       "path": "work/packs/mame2003plus/9204ecb9401f903c6515397c/samsho.zip",
       "sha256": "bd084bb80afbf02b94ed6bcc2c3388f2064604098d16baada172a8364e360d1e",
-      "bytes": 8804461
+      "bytes": 8804461,
+      "verified": true
     },
     {
       "id": "mame2003plus--samuraishodown2",
@@ -1759,6 +2025,7 @@
       "source": "samuraishodown2.zip",
       "profile": "mame2003plus",
       "dependency": "mame2003plus",
+      "family": "neogeo",
       "year": "1994",
       "parent": "",
       "video": {
@@ -1769,7 +2036,8 @@
       },
       "path": "work/packs/mame2003plus/2771d060a4afa93284dcfa19/samsho2.zip",
       "sha256": "81249be226e0d10fc5d59ba889fc698c02ff4661044b8a0b348aaf5e7d692b7b",
-      "bytes": 15259790
+      "bytes": 15259790,
+      "verified": true
     },
     {
       "id": "mame2003plus--samuraishodown3",
@@ -1778,6 +2046,7 @@
       "source": "samuraishodown3.zip",
       "profile": "mame2003plus",
       "dependency": "mame2003plus",
+      "family": "neogeo",
       "year": "1995",
       "parent": "",
       "video": {
@@ -1788,7 +2057,8 @@
       },
       "path": "work/packs/mame2003plus/c511a4fbce19d3a469bf676b/samsho3.zip",
       "sha256": "25f32058e15e83f6d3120d4a9009a04b380d35688ebe0ceb23f07e29d4a9b72b",
-      "bytes": 18844301
+      "bytes": 18844301,
+      "verified": true
     },
     {
       "id": "mame2003plus--samuraishodown4",
@@ -1797,6 +2067,7 @@
       "source": "samuraishodown4.zip",
       "profile": "mame2003plus",
       "dependency": "mame2003plus",
+      "family": "neogeo",
       "year": "1996",
       "parent": "",
       "video": {
@@ -1807,7 +2078,8 @@
       },
       "path": "work/packs/mame2003plus/0ea9832818d8276ad5cb2d65/samsho4.zip",
       "sha256": "3e9c31326dbfee96385f50cf19c80eaef0d33078e48d2ebb06141f511079f900",
-      "bytes": 24267878
+      "bytes": 24267878,
+      "verified": true
     },
     {
       "id": "mame2003plus--sengoku2",
@@ -1816,6 +2088,7 @@
       "source": "sengoku2.zip",
       "profile": "mame2003plus",
       "dependency": "mame2003plus",
+      "family": "neogeo",
       "year": "1993",
       "parent": "",
       "video": {
@@ -1826,7 +2099,8 @@
       },
       "path": "work/packs/mame2003plus/d3304d1d55e0696134abaa03/sengoku2.zip",
       "sha256": "87b827e537d9e547e1259f151ada62ad95e32a4b31b33e610f39e61333e7b070",
-      "bytes": 7017552
+      "bytes": 7017552,
+      "verified": true
     },
     {
       "id": "mame2003plus--shocktroopers1",
@@ -1835,6 +2109,7 @@
       "source": "shocktroopers1.zip",
       "profile": "mame2003plus",
       "dependency": "mame2003plus",
+      "family": "neogeo",
       "year": "1997",
       "parent": "",
       "video": {
@@ -1845,7 +2120,8 @@
       },
       "path": "work/packs/mame2003plus/c76f653c82a36ecef798c8f6/shocktro.zip",
       "sha256": "9d49d1cb382189fda50716e70bf541c132155cd00ef047d19a52eab524fbbba8",
-      "bytes": 21018734
+      "bytes": 21018734,
+      "verified": true
     },
     {
       "id": "mame2003plus--shocktroopers2",
@@ -1854,6 +2130,7 @@
       "source": "shocktroopers2.zip",
       "profile": "mame2003plus",
       "dependency": "mame2003plus",
+      "family": "neogeo",
       "year": "1998",
       "parent": "",
       "video": {
@@ -1864,7 +2141,8 @@
       },
       "path": "work/packs/mame2003plus/31ea9bbb727914208cd01604/shocktr2.zip",
       "sha256": "762d54ec161e0cb99d489f66b6891010c1baa5edd6ade6a8ca690a75fe7e47c5",
-      "bytes": 30750936
+      "bytes": 30750936,
+      "verified": true
     },
     {
       "id": "mame2003plus--sonicwings2",
@@ -1873,6 +2151,7 @@
       "source": "sonicwings2.zip",
       "profile": "mame2003plus",
       "dependency": "mame2003plus",
+      "family": "neogeo",
       "year": "1994",
       "parent": "",
       "video": {
@@ -1883,7 +2162,8 @@
       },
       "path": "work/packs/mame2003plus/56cc856abc13a0cdeff99d82/sonicwi2.zip",
       "sha256": "14a695fc54c4b09861f13a44d5d3b33cb2424a44254288216d8d9dbab141ea23",
-      "bytes": 5894098
+      "bytes": 5894098,
+      "verified": true
     },
     {
       "id": "mame2003plus--sonicwings3",
@@ -1892,6 +2172,7 @@
       "source": "sonicwings3.zip",
       "profile": "mame2003plus",
       "dependency": "mame2003plus",
+      "family": "neogeo",
       "year": "1995",
       "parent": "",
       "video": {
@@ -1902,7 +2183,8 @@
       },
       "path": "work/packs/mame2003plus/77dfc2ed66a2302a2fff0f14/sonicwi3.zip",
       "sha256": "ae015dbff34df49bf3bd5755499a56d458b708f2969a14235b7ef1ab193515e7",
-      "bytes": 9869703
+      "bytes": 9869703,
+      "verified": true
     },
     {
       "id": "mame2003plus--stakeswinner2",
@@ -1911,6 +2193,7 @@
       "source": "stakeswinner2.zip",
       "profile": "mame2003plus",
       "dependency": "mame2003plus",
+      "family": "neogeo",
       "year": "1996",
       "parent": "",
       "video": {
@@ -1921,7 +2204,8 @@
       },
       "path": "work/packs/mame2003plus/a11ea39e948eb368945d359d/stakwin2.zip",
       "sha256": "09a8dceab7336fc20b7d387cbec04de1ee378353721196126e3f509f6529dac5",
-      "bytes": 11497647
+      "bytes": 11497647,
+      "verified": true
     },
     {
       "id": "mame2003plus--superdodgeball",
@@ -1930,6 +2214,7 @@
       "source": "superdodgeball.zip",
       "profile": "mame2003plus",
       "dependency": "mame2003plus",
+      "family": "neogeo",
       "year": "1996",
       "parent": "",
       "video": {
@@ -1940,7 +2225,8 @@
       },
       "path": "work/packs/mame2003plus/23c2e65e86b11ad3f20d4f3e/sdodgeb.zip",
       "sha256": "4c516ecbe1e2c12340c65dda64113b70ee190d927d628da01fe4ccb7ef94afa5",
-      "bytes": 7773419
+      "bytes": 7773419,
+      "verified": true
     },
     {
       "id": "mame2003plus--supersidekicks2",
@@ -1949,6 +2235,7 @@
       "source": "supersidekicks2.zip",
       "profile": "mame2003plus",
       "dependency": "mame2003plus",
+      "family": "neogeo",
       "year": "1994",
       "parent": "",
       "video": {
@@ -1959,7 +2246,8 @@
       },
       "path": "work/packs/mame2003plus/80e791a746d98ef4b9547068/ssideki2.zip",
       "sha256": "d59a6c328f4db1004f9d07b40fe0ff9e28a835bf5df61ff4746fb44cb4051c58",
-      "bytes": 7274875
+      "bytes": 7274875,
+      "verified": true
     },
     {
       "id": "mame2003plus--supersidekicks3",
@@ -1968,6 +2256,7 @@
       "source": "supersidekicks3.zip",
       "profile": "mame2003plus",
       "dependency": "mame2003plus",
+      "family": "neogeo",
       "year": "1995",
       "parent": "",
       "video": {
@@ -1978,7 +2267,8 @@
       },
       "path": "work/packs/mame2003plus/186096b1c4fd4a6be67b2180/ssideki3.zip",
       "sha256": "a16823f398bb7291e40246de4e2a6f0d56e13526d598ccc00ab3b30c210819c0",
-      "bytes": 10508490
+      "bytes": 10508490,
+      "verified": true
     },
     {
       "id": "mame2003plus--tecmoworldsoccer96",
@@ -1987,6 +2277,7 @@
       "source": "tecmoworldsoccer96.zip",
       "profile": "mame2003plus",
       "dependency": "mame2003plus",
+      "family": "neogeo",
       "year": "1996",
       "parent": "",
       "video": {
@@ -1997,7 +2288,8 @@
       },
       "path": "work/packs/mame2003plus/06a47eb025a5f589dcf24fa6/tws96.zip",
       "sha256": "ea79ec8c93e9fd0c3cc64f9ec02fcea030a68cd2ef4f7f9860c2a5c78ce1edac",
-      "bytes": 6524988
+      "bytes": 6524988,
+      "verified": true
     },
     {
       "id": "mame2003plus--thelastblade1",
@@ -2006,6 +2298,7 @@
       "source": "thelastblade1.zip",
       "profile": "mame2003plus",
       "dependency": "mame2003plus",
+      "family": "neogeo",
       "year": "1997",
       "parent": "",
       "video": {
@@ -2016,7 +2309,8 @@
       },
       "path": "work/packs/mame2003plus/f86ba424a53d7825def67037/lastblad.zip",
       "sha256": "e2bd3d1ed60c883f325b575f61ee4ca9c96a70aa19965cbb095432db3d830cff",
-      "bytes": 28213840
+      "bytes": 28213840,
+      "verified": true
     },
     {
       "id": "mame2003plus--thelastblade2",
@@ -2025,6 +2319,7 @@
       "source": "thelastblade2.zip",
       "profile": "mame2003plus",
       "dependency": "mame2003plus",
+      "family": "neogeo",
       "year": "1998",
       "parent": "",
       "video": {
@@ -2035,7 +2330,8 @@
       },
       "path": "work/packs/mame2003plus/0ed3451b38df82dae388f594/lastbld2.zip",
       "sha256": "df77fbef22e763b01d78c7c516d257e4d5697ee28f766c4c40643d2a401a9e28",
-      "bytes": 34829263
+      "bytes": 34829263,
+      "verified": true
     },
     {
       "id": "mame2003plus--theultimate2",
@@ -2044,6 +2340,7 @@
       "source": "theultimate2.zip",
       "profile": "mame2003plus",
       "dependency": "mame2003plus",
+      "family": "neogeo",
       "year": "1996",
       "parent": "",
       "video": {
@@ -2054,7 +2351,8 @@
       },
       "path": "work/packs/mame2003plus/0d5fb3e20dc952283ba4a69f/ssideki4.zip",
       "sha256": "41ff9dbce2adf916b19adbf6aa11f6bd4d793ede5392529f8af66ce862f92333",
-      "bytes": 14649759
+      "bytes": 14649759,
+      "verified": true
     },
     {
       "id": "mame2003plus--tophunter",
@@ -2063,6 +2361,7 @@
       "source": "tophunter.zip",
       "profile": "mame2003plus",
       "dependency": "mame2003plus",
+      "family": "neogeo",
       "year": "1994",
       "parent": "",
       "video": {
@@ -2073,7 +2372,8 @@
       },
       "path": "work/packs/mame2003plus/53d8c3029d59eac27c243f3f/tophuntr.zip",
       "sha256": "008e5c2e85e9e9af9da155c4370844eea59e64d5b7a1e8488955ddd512f8628b",
-      "bytes": 7349700
+      "bytes": 7349700,
+      "verified": true
     },
     {
       "id": "mame2003plus--twinklestarsprites",
@@ -2082,6 +2382,7 @@
       "source": "twinklestarsprites.zip",
       "profile": "mame2003plus",
       "dependency": "mame2003plus",
+      "family": "neogeo",
       "year": "1996",
       "parent": "",
       "video": {
@@ -2092,7 +2393,8 @@
       },
       "path": "work/packs/mame2003plus/09774f26d525d71f7ce3dd72/twinspri.zip",
       "sha256": "b077e206497dd2794f61aec3471b16df8e7b0709548a173c094295662bff5f4f",
-      "bytes": 9574131
+      "bytes": 9574131,
+      "verified": true
     },
     {
       "id": "mame2003plus--voltagefightergowcaizer",
@@ -2101,6 +2403,7 @@
       "source": "voltagefightergowcaizer.zip",
       "profile": "mame2003plus",
       "dependency": "mame2003plus",
+      "family": "neogeo",
       "year": "1995",
       "parent": "",
       "video": {
@@ -2111,7 +2414,8 @@
       },
       "path": "work/packs/mame2003plus/088fe9149baae7238cea545a/gowcaizr.zip",
       "sha256": "1379f362d54621b44a3a9023ba7281365e05dfc8e9e419ae3ce51f604a56b3f1",
-      "bytes": 13364810
+      "bytes": 13364810,
+      "verified": true
     },
     {
       "id": "mame2003plus--wakuwaku7",
@@ -2120,6 +2424,7 @@
       "source": "wakuwaku7.zip",
       "profile": "mame2003plus",
       "dependency": "mame2003plus",
+      "family": "neogeo",
       "year": "1996",
       "parent": "",
       "video": {
@@ -2130,7 +2435,8 @@
       },
       "path": "work/packs/mame2003plus/77cc11de3c4208c68f47d170/wakuwak7.zip",
       "sha256": "3d67e193f4f26656733be9d98106db5ba59ee11a0a2872f1565202ecb61da2cc",
-      "bytes": 14958167
+      "bytes": 14958167,
+      "verified": true
     },
     {
       "id": "mame2003plus--worldheroes2",
@@ -2139,6 +2445,7 @@
       "source": "worldheroes2.zip",
       "profile": "mame2003plus",
       "dependency": "mame2003plus",
+      "family": "neogeo",
       "year": "1993",
       "parent": "",
       "video": {
@@ -2149,7 +2456,8 @@
       },
       "path": "work/packs/mame2003plus/45817c81a9095d643d1b04c5/wh2.zip",
       "sha256": "70fb98ec86b3c4fefcffa74e91abb45264b21a863c6c8b474594c54b8f697927",
-      "bytes": 9601778
+      "bytes": 9601778,
+      "verified": true
     },
     {
       "id": "mame2003plus--worldheroes2jet",
@@ -2158,6 +2466,7 @@
       "source": "worldheroes2jet.zip",
       "profile": "mame2003plus",
       "dependency": "mame2003plus",
+      "family": "neogeo",
       "year": "1994",
       "parent": "",
       "video": {
@@ -2168,7 +2477,8 @@
       },
       "path": "work/packs/mame2003plus/5273baf858ddc1d87607b341/wh2j.zip",
       "sha256": "9685ab3d85c270869e4c585fbc20b51fab329dcb5cb6f606b5b02c06d50b80ac",
-      "bytes": 11626170
+      "bytes": 11626170,
+      "verified": true
     },
     {
       "id": "mame2003plus--worldheroesperfect",
@@ -2177,6 +2487,7 @@
       "source": "worldheroesperfect.zip",
       "profile": "mame2003plus",
       "dependency": "mame2003plus",
+      "family": "neogeo",
       "year": "1995",
       "parent": "",
       "video": {
@@ -2187,7 +2498,8 @@
       },
       "path": "work/packs/mame2003plus/4c0f5d0ceb1bf686164ea5ef/whp.zip",
       "sha256": "065922daa24a735562b605e899944fe3cdb8a788a4a27e931ec458824c547b8a",
-      "bytes": 15958189
+      "bytes": 15958189,
+      "verified": true
     },
     {
       "id": "mame2003plus--zedblade",
@@ -2196,6 +2508,7 @@
       "source": "zedblade.zip",
       "profile": "mame2003plus",
       "dependency": "mame2003plus",
+      "family": "neogeo",
       "year": "1994",
       "parent": "",
       "video": {
@@ -2206,7 +2519,8 @@
       },
       "path": "work/packs/mame2003plus/be4324171eabc6301c53b9ae/zedblade.zip",
       "sha256": "b8f96ca506d2a6edc6915100984581882c89f89a00b6edb9fd9ebfbf12095879",
-      "bytes": 5406277
+      "bytes": 5406277,
+      "verified": true
     }
   ],
   "catalog": [
@@ -2458,6 +2772,34 @@
       }
     },
     {
+      "source": "captaven.zip",
+      "title": "Captain America and The Avengers (Asia Version 1.4)",
+      "driver": "captaven",
+      "year": "1991",
+      "inputNeeded": true,
+      "preview": {
+        "path": "work/previews/ecdcdae5aefcea1cf786bf4abcf5702538079431e97a87f7921f9f936b075240.png",
+        "kind": "snap",
+        "origin": "https://raw.githubusercontent.com/libretro-thumbnails/MAME/98a416763471b2325914712aec42b9fe7cf5d37b/Named_Snaps/Captain%20America%20and%20The%20Avengers%20%28Asia%20Rev%201.9%29.png",
+        "width": 320,
+        "height": 240
+      }
+    },
+    {
+      "source": "captcomm.zip",
+      "title": "Captain Commando (World 911202)",
+      "driver": "captcomm",
+      "year": "1991",
+      "inputNeeded": true,
+      "preview": {
+        "path": "work/previews/df6b38efc26820a7b99f10243c7c4d85522f99a93eb9bdb66415884ce6a2984e.png",
+        "kind": "snap",
+        "origin": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/701bce96b276cabee65970b57d8aa00926f692bc/Named_Snaps/Captain%20Commando%20%28World%20911014%29.png",
+        "width": 512,
+        "height": 384
+      }
+    },
+    {
       "source": "columns.zip",
       "title": "Columns - Neo Geo (HB)",
       "driver": "columnsn",
@@ -2533,6 +2875,20 @@
         "origin": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/701bce96b276cabee65970b57d8aa00926f692bc/Named_Snaps/Cyber-Lip%20%28NGM-010%29.png",
         "width": 304,
         "height": 224
+      }
+    },
+    {
+      "source": "dino.zip",
+      "title": "Cadillacs and Dinosaurs (World 930201)",
+      "driver": "dino",
+      "year": "1993",
+      "inputNeeded": true,
+      "preview": {
+        "path": "work/previews/037a65beaddf61ad3fd696ec78c33b71154f9cda3db46e31109edc833482c7f8.png",
+        "kind": "snap",
+        "origin": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/701bce96b276cabee65970b57d8aa00926f692bc/Named_Snaps/Cadillacs%20and%20Dinosaurs%20%28World%20930201%29.png",
+        "width": 512,
+        "height": 384
       }
     },
     {
@@ -2715,6 +3071,19 @@
         "origin": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/701bce96b276cabee65970b57d8aa00926f692bc/Named_Snaps/Goal%21%20Goal%21%20Goal%21.png",
         "width": 304,
         "height": 224
+      }
+    },
+    {
+      "source": "gridlee.zip",
+      "title": "Gridlee",
+      "driver": "gridlee",
+      "year": "1983",
+      "preview": {
+        "path": "work/previews/710b1f85273e657df40311daa74c19ff882e0e6796499fb97663a511839c6e46.png",
+        "kind": "snap",
+        "origin": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/701bce96b276cabee65970b57d8aa00926f692bc/Named_Snaps/Gridlee.png",
+        "width": 512,
+        "height": 384
       }
     },
     {
@@ -3433,6 +3802,34 @@
       }
     },
     {
+      "source": "msh.zip",
+      "title": "Marvel Super Heroes (Europe 951024)",
+      "driver": "msh",
+      "year": "1995",
+      "inputNeeded": true,
+      "preview": {
+        "path": "work/previews/380a36750cb4e56dafd17b20361a6b96cf19ef7b98b683723cfc84356da35d0e.png",
+        "kind": "snap",
+        "origin": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/701bce96b276cabee65970b57d8aa00926f692bc/Named_Snaps/Marvel%20Super%20Heroes%20%28951024%20Euro%29.png",
+        "width": 384,
+        "height": 224
+      }
+    },
+    {
+      "source": "mshvsf.zip",
+      "title": "Marvel Super Heroes Vs. Street Fighter (Europe 970625)",
+      "driver": "mshvsf",
+      "year": "1997",
+      "inputNeeded": true,
+      "preview": {
+        "path": "work/previews/2743fc7e6b0941b8bad90d3d8e1bb449bdd653829b0828b61f820c15522420b9.png",
+        "kind": "snap",
+        "origin": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/701bce96b276cabee65970b57d8aa00926f692bc/Named_Snaps/Marvel%20Super%20Heroes%20vs%20Street%20Fighter%20%28970625%20Euro%29.png",
+        "width": 384,
+        "height": 224
+      }
+    },
+    {
       "source": "mutationnation.zip",
       "title": "Mutation Nation (NGM-014 ~ NGH-014)",
       "driver": "mutnat",
@@ -3442,6 +3839,20 @@
         "kind": "snap",
         "origin": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/701bce96b276cabee65970b57d8aa00926f692bc/Named_Snaps/Mutation%20Nation%20%28NGM-014%29%28NGH-014%29.png",
         "width": 320,
+        "height": 224
+      }
+    },
+    {
+      "source": "mvsc.zip",
+      "title": "Marvel Vs. Capcom: Clash of Super Heroes (Europe 980123)",
+      "driver": "mvsc",
+      "year": "1998",
+      "inputNeeded": true,
+      "preview": {
+        "path": "work/previews/4762e32c0d88030ca6ef0a09fee7a59c128abe5f7b2193704dfc2fdde426c940.png",
+        "kind": "snap",
+        "origin": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/701bce96b276cabee65970b57d8aa00926f692bc/Named_Snaps/Marvel%20Vs.%20Capcom_%20Clash%20of%20Super%20Heroes%20%28Euro%20980123%29.png",
+        "width": 384,
         "height": 224
       }
     },
@@ -3732,14 +4143,28 @@
       }
     },
     {
+      "source": "punisher.zip",
+      "title": "The Punisher (World 930422)",
+      "driver": "punisher",
+      "year": "1993",
+      "inputNeeded": true,
+      "preview": {
+        "path": "work/previews/a6dfc196e942a9d165c82b703f3ed74e969b445c0259803da5ec4df4e63ccf6c.png",
+        "kind": "snap",
+        "origin": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/701bce96b276cabee65970b57d8aa00926f692bc/Named_Snaps/The%20Punisher%20%28World%20930422%29.png",
+        "width": 512,
+        "height": 384
+      }
+    },
+    {
       "source": "puzzlebobble1.zip",
-      "title": "Puzzle Bobble / Bust-A-Move (Neo-Geo) (set 1)",
-      "driver": "pbobblen",
+      "title": "Puzzle Bobble (Japan, B-System)",
+      "driver": "pbobble",
       "year": "1994",
       "preview": {
-        "path": "work/previews/c5a599d6deb2fab96e82cb9f334266c3b84e71eab77821fb5b4eef279aede464.png",
+        "path": "work/previews/af763182951bff828d8af0c69132f8284992008f70bee15d164632d507253017.png",
         "kind": "snap",
-        "origin": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/701bce96b276cabee65970b57d8aa00926f692bc/Named_Snaps/Puzzle%20Bobble%20_%20Bust-A-Move%20%28Neo-Geo%2C%20NGM-083%29.png",
+        "origin": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/701bce96b276cabee65970b57d8aa00926f692bc/Named_Snaps/Puzzle%20Bobble%20%28Japan%2C%20B-System%29.png",
         "width": 320,
         "height": 224
       }
@@ -4054,6 +4479,48 @@
         "origin": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/701bce96b276cabee65970b57d8aa00926f692bc/Named_Snaps/Sengoku%203%20_%20Sengoku%20Densho%202001%20%28set%201%29.png",
         "width": 320,
         "height": 224
+      }
+    },
+    {
+      "source": "sfiii.zip",
+      "title": "Street Fighter III: New Generation (Europe 970204)",
+      "driver": "sfiii",
+      "year": "1997",
+      "inputNeeded": true,
+      "preview": {
+        "path": "work/previews/9934e9ca8a2768b6c30570f56a46da7918904cad8fb1982b61244d5dfbc8b8fd.png",
+        "kind": "snap",
+        "origin": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/701bce96b276cabee65970b57d8aa00926f692bc/Named_Snaps/Street%20Fighter%20III_%20New%20Generation%20%28Europe%20970204%29.png",
+        "width": 512,
+        "height": 384
+      }
+    },
+    {
+      "source": "sfiii2.zip",
+      "title": "Street Fighter III 2nd Impact: Giant Attack (USA 970930)",
+      "driver": "sfiii2",
+      "year": "1997",
+      "inputNeeded": true,
+      "preview": {
+        "path": "work/previews/ef3523d7fdcbd0ea9429cb2ec160c506a7e2388d147139fb82cfc75d814cd391.png",
+        "kind": "snap",
+        "origin": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/701bce96b276cabee65970b57d8aa00926f692bc/Named_Snaps/Street%20Fighter%20III%202nd%20Impact_%20Giant%20Attack%20%28USA%20970930%29.png",
+        "width": 512,
+        "height": 384
+      }
+    },
+    {
+      "source": "sfiii3.zip",
+      "title": "Street Fighter III 3rd Strike: Fight for the Future (Europe 990608)",
+      "driver": "sfiii3",
+      "year": "1999",
+      "inputNeeded": true,
+      "preview": {
+        "path": "work/previews/5066d070467e14a0b39b663ab7a3d6a32da857c4b38e37e2e930c450cd36f010.png",
+        "kind": "snap",
+        "origin": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/701bce96b276cabee65970b57d8aa00926f692bc/Named_Snaps/Street%20Fighter%20III%203rd%20Strike_%20Fight%20for%20the%20Future%20%28Europe%20990608%29.png",
+        "width": 512,
+        "height": 384
       }
     },
     {
@@ -4521,6 +4988,20 @@
         "kind": "snap",
         "origin": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/701bce96b276cabee65970b57d8aa00926f692bc/Named_Snaps/World%20Heroes%20Perfect.png",
         "width": 320,
+        "height": 224
+      }
+    },
+    {
+      "source": "xmvsf.zip",
+      "title": "X-Men Vs. Street Fighter (Europe 961004)",
+      "driver": "xmvsf",
+      "year": "1996",
+      "inputNeeded": true,
+      "preview": {
+        "path": "work/previews/940e46a227401311fefcd2367ed1f289efb446ffc00b07c982cb5b873975a29a.png",
+        "kind": "snap",
+        "origin": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/701bce96b276cabee65970b57d8aa00926f692bc/Named_Snaps/X-Men%20vs%20Street%20Fighter%20%28961004%20Euro%29.png",
+        "width": 384,
         "height": 224
       }
     },

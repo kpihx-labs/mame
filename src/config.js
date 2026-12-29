@@ -1,5 +1,5 @@
 const domains = ["core", "packs", "controls", "display", "rules", "i18n"];
-const editable = domains;
+const editable = ["controls", "display", "rules", "i18n"];
 const safeId = /^[a-z0-9][a-z0-9_-]*$/;
 const identifier = value => typeof value === "string" && safeId.test(value);
 const safePath = /^(?:[\w.+()-]+\/)*[\w.+()-]+\/?$/;
@@ -55,26 +55,29 @@ export function validate(config) {
     && between(rules.maxZipBytes, 1, 1073741824) && between(rules.maxPlayers, 1, 4), "rules", "valid limits and behavior flags");
   const file = value => pathIs(value.path, packs.root.replace(/\/$/, "") + "/") && value.path.endsWith(".zip")
     && typeof value.sha256 === "string" && digest.test(value.sha256) && between(value.bytes, 1, rules.maxZipBytes);
-  const dependencyIds = new Set();
+  const dependencyIds = new Map();
   for (const entry of packs.dependencies) {
-    requireValue(object(entry) && Object.hasOwn(core.profiles, entry.id) && !dependencyIds.has(entry.id)
+    requireValue(object(entry) && identifier(entry.id) && Object.hasOwn(core.profiles, entry.profile ?? entry.id) && !dependencyIds.has(entry.id)
       && enumOf(entry.status, ["ready", "missing-firmware"]) && Array.isArray(entry.missing)
       && entry.missing.every(text) && Array.isArray(entry.options) && (entry.path === undefined || file(entry)),
       "packs.dependencies", "unique dependencies with firmware status and options");
-    dependencyIds.add(entry.id);
+    dependencyIds.set(entry.id, entry.profile ?? entry.id);
     const optionIds = new Set();
     for (const choice of entry.options) {
       requireValue(object(choice) && identifier(choice.id) && !optionIds.has(choice.id) && text(choice.label)
         && text(choice.member) && options(choice.settings), `packs.dependencies.${entry.id}.options`, "unique BIOS options");
       optionIds.add(choice.id);
     }
-    requireValue(entry.status !== "ready" || (entry.path && entry.options.length && entry.missing.length === 0),
+    requireValue(entry.status !== "ready" || (entry.path && entry.missing.length === 0),
       `packs.dependencies.${entry.id}`, "a complete firmware archive when ready");
   }
   const packIds = new Set();
   for (const entry of packs.packs) {
     requireValue(object(entry) && identifier(entry.id) && !packIds.has(entry.id) && identifier(entry.driver)
-      && Object.hasOwn(core.profiles, entry.profile) && entry.profile === entry.dependency && dependencyIds.has(entry.dependency)
+      && Object.hasOwn(core.profiles, entry.profile)
+      && (entry.dependency === null || dependencyIds.get(entry.dependency) === entry.profile)
+      && (entry.family === undefined || identifier(entry.family))
+      && (entry.verified === undefined || typeof entry.verified === "boolean")
       && text(entry.title) && text(entry.source) && typeof entry.year === "string" && typeof entry.parent === "string"
       && video(entry.video) && file(entry) && entry.path.endsWith(`/${entry.driver}.zip`),
       `packs.packs.${entry?.id ?? "entry"}`, "unique identity, driver, runtime, metadata and checksummed ZIP");
@@ -86,7 +89,8 @@ export function validate(config) {
     const sources = new Set();
     for (const entry of packs.catalog) {
       requireValue(object(entry) && /^[^/\\]+\.zip$/i.test(entry.source) && !sources.has(entry.source)
-        && text(entry.title) && (entry.driver === "" || identifier(entry.driver)) && typeof entry.year === "string",
+        && text(entry.title) && (entry.driver === "" || identifier(entry.driver)) && typeof entry.year === "string"
+        && (entry.inputNeeded === undefined || typeof entry.inputNeeded === "boolean"),
         "packs.catalog", "unique source archives with display metadata");
       sources.add(entry.source);
       const art = entry.preview;
@@ -166,6 +170,14 @@ export function withSettings(base, bundle) {
   const config = {...base};
   for (const name of editable) {
     if (Object.hasOwn(bundle, name)) config[name] = bundle[name];
+  }
+  if (object(config.controls?.actions)) {
+    config.controls = structuredClone(config.controls);
+    for (const [action, input] of Object.entries(base.controls.actions)) {
+      if (!Object.hasOwn(config.controls.actions, action) && !Object.values(config.controls.actions).includes(input)) {
+        config.controls.actions[action] = input;
+      }
+    }
   }
   return validate(config);
 }

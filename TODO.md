@@ -23,6 +23,15 @@
 - [x] Cache and verify local previews for 65/65 runnable and 181/181
       discovered cartridges. Inspect the thumbnail grid and selection banner
       in desktop and mobile Chromium.
+- [x] Pin FB Alpha 2012 CPS1/CPS2 and cover arcade-wide matches through FBNeo
+      and MAME 2003-Plus. Route automatically, with per-game core selection.
+- [x] Verify 66 boots from 182 local archives. Add playable Gridlee and
+      artwork for all 193 library entries, including the 11 dump requests.
+- [x] Keep Play available per title and add save-file import and export.
 - [ ] Obtain verified local dumps for the sources and firmware currently
       blocked by missing bytes or incompatible revisions.
+- [ ] Boot-test CPS1/CPS2 specialist cores and FBNeo CPS3/PGM with compatible
+      authorized dumps.
+- [ ] Verify a data-bearing SRAM round trip and support core-private
+      arcade NVRAM where needed.
 - [ ] Verify playback in Firefox and WebKit and test a physical gamepad.

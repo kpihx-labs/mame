@@ -1,47 +1,153 @@
 {
   "schemaVersion": 1,
   "actions": {
-    "up": 4, "down": 5, "left": 6, "right": 7,
-    "coin": 2, "start": 3,
-    "primary": 8, "secondary": 0, "tertiary": 9, "quaternary": 1
+    "up": 4,
+    "down": 5,
+    "left": 6,
+    "right": 7,
+    "coin": 2,
+    "start": 3,
+    "primary": 8,
+    "secondary": 0,
+    "tertiary": 9,
+    "quaternary": 1,
+    "fifth": 10,
+    "sixth": 11,
+    "seventh": 12,
+    "eighth": 13
   },
   "players": [
     {
       "index": 0,
       "keyboard": {
-        "up": "ArrowUp", "down": "ArrowDown", "left": "ArrowLeft", "right": "ArrowRight",
-        "coin": "Digit5", "start": "Enter",
-        "primary": "KeyZ", "secondary": "KeyX", "tertiary": "KeyC", "quaternary": "KeyV"
+        "up": "ArrowUp",
+        "down": "ArrowDown",
+        "left": "ArrowLeft",
+        "right": "ArrowRight",
+        "coin": "Digit5",
+        "start": "Enter",
+        "primary": "KeyZ",
+        "secondary": "KeyX",
+        "tertiary": "KeyC",
+        "quaternary": "KeyV",
+        "fifth": "KeyB",
+        "sixth": "KeyN",
+        "seventh": "KeyM",
+        "eighth": "KeyH"
       },
       "gamepad": {
-        "index": 0, "deadzone": 0.24,
+        "index": 0,
+        "deadzone": 0.24,
         "axes": {
-          "up": [1, -1], "down": [1, 1], "left": [0, -1], "right": [0, 1]
+          "up": [
+            1,
+            -1
+          ],
+          "down": [
+            1,
+            1
+          ],
+          "left": [
+            0,
+            -1
+          ],
+          "right": [
+            0,
+            1
+          ]
         },
         "buttons": {
-          "up": 12, "down": 13, "left": 14, "right": 15, "coin": 8, "start": 9,
-          "primary": 0, "secondary": 1, "tertiary": 2, "quaternary": 3
+          "up": 12,
+          "down": 13,
+          "left": 14,
+          "right": 15,
+          "coin": 8,
+          "start": 9,
+          "primary": 0,
+          "secondary": 1,
+          "tertiary": 2,
+          "quaternary": 3,
+          "fifth": 4,
+          "sixth": 5,
+          "seventh": 6,
+          "eighth": 7
         }
       }
     },
     {
       "index": 1,
       "keyboard": {
-        "up": "KeyI", "down": "KeyK", "left": "KeyJ", "right": "KeyL",
-        "coin": "Digit6", "start": "Digit2",
-        "primary": "KeyA", "secondary": "KeyS", "tertiary": "KeyD", "quaternary": "KeyF"
+        "up": "KeyI",
+        "down": "KeyK",
+        "left": "KeyJ",
+        "right": "KeyL",
+        "coin": "Digit6",
+        "start": "Digit2",
+        "primary": "KeyA",
+        "secondary": "KeyS",
+        "tertiary": "KeyD",
+        "quaternary": "KeyF",
+        "fifth": "KeyQ",
+        "sixth": "KeyW",
+        "seventh": "KeyE",
+        "eighth": "KeyR"
       },
       "gamepad": {
-        "index": 1, "deadzone": 0.24,
+        "index": 1,
+        "deadzone": 0.24,
         "axes": {
-          "up": [1, -1], "down": [1, 1], "left": [0, -1], "right": [0, 1]
+          "up": [
+            1,
+            -1
+          ],
+          "down": [
+            1,
+            1
+          ],
+          "left": [
+            0,
+            -1
+          ],
+          "right": [
+            0,
+            1
+          ]
         },
         "buttons": {
-          "up": 12, "down": 13, "left": 14, "right": 15, "coin": 8, "start": 9,
-          "primary": 0, "secondary": 1, "tertiary": 2, "quaternary": 3
+          "up": 12,
+          "down": 13,
+          "left": 14,
+          "right": 15,
+          "coin": 8,
+          "start": 9,
+          "primary": 0,
+          "secondary": 1,
+          "tertiary": 2,
+          "quaternary": 3,
+          "fifth": 4,
+          "sixth": 5,
+          "seventh": 6,
+          "eighth": 7
         }
       }
     }
   ],
-  "touchGroups": [["up", "left", "down", "right"], ["coin", "start"], ["primary", "secondary", "tertiary", "quaternary"]]
+  "touchGroups": [
+    [
+      "up",
+      "left",
+      "down",
+      "right"
+    ],
+    [
+      "coin",
+      "start"
+    ],
+    [
+      "primary",
+      "secondary",
+      "tertiary",
+      "quaternary"
+    ]
+  ]
 }

@@ -22,9 +22,10 @@ browser validation. [FinalBurn Neo DAT](https://github.com/libretro/FBNeo/blob/2
 
 The MAME 2003-Plus XML snapshot is byte-identical to the XML at commit
 `3a72dae`, which the WASM core identifies in Chromium. Newer upstream XML
-omits the Neo Geo driver rows present in this snapshot. FBNeo uses a pinned
-Neo Geo DAT and the audit checks the older 4.2.3 bundle independently of
-the DAT. [MAME 2003-Plus XML at the core revision](https://github.com/libretro/mame2003-plus-libretro/blob/3a72dae/metadata/mame2003-plus.xml).
+omits the Neo Geo driver rows present in this snapshot. FBNeo uses the pinned arcade DAT for Neo Geo, CPS, PGM and other drivers.
+The CPS1 and CPS2 profiles use the ROM tables from the source revisions of
+the respective EmulatorJS forks. The pinned WASM bundles are audited
+independently of these metadata checks. [MAME 2003-Plus XML at the core revision](https://github.com/libretro/mame2003-plus-libretro/blob/3a72dae/metadata/mame2003-plus.xml).
 
 ## Firmware recovery
 

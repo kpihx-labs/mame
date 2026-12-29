@@ -26,7 +26,7 @@
         <div class="truncated"><h2 id="selected"></h2><p id="metadata"></p></div>
         <div id="play-actions">
           <button id="stop" type="button" class="quiet" data-text="player.stop" hidden></button>
-          <button id="play" type="button" class="accent" hidden></button>
+          <button id="play" type="button" class="accent" data-text="player.launch">Play</button>
         </div>
       </header>
       <div id="stage" class="stage">
@@ -62,9 +62,18 @@
           <select id="slot"></select>
           <button id="save" data-text="save.save" type="button"></button>
           <button id="load" data-text="save.load" type="button"></button>
+          <button id="state-export" data-text="save.export" type="button"></button>
+          <button id="state-import" data-text="save.import" type="button"></button>
         </div>
-        <p id="state-status" role="status"></p>
       </div>
+      <div class="deck utility" id="sram-controls" hidden>
+        <div class="session-controls">
+          <button id="sram-export" data-text="save.sramExport" type="button"></button>
+          <button id="sram-import" data-text="save.sramImport" type="button"></button>
+        </div>
+      </div>
+      <input id="save-file" type="file" accept=".arcade-save" hidden>
+      <p id="state-status" class="state-status" role="status"></p>
       <div class="touch" id="touch" hidden></div>
     </section>
 
@@ -83,6 +92,10 @@
       <h2 data-text="settings.title"></h2>
       <button class="accent" data-text="settings.close"></button>
     </form>
+    <div class="session-controls settings-session">
+      <label id="settings-core-control" hidden><span data-text="settings.core"></span><select id="settings-core"></select></label>
+      <label><span data-text="settings.volume"></span><input id="volume" type="range" min="0" max="1" step=".05"></label>
+    </div>
     <p id="pad-status" role="status"></p>
     <div id="bindings"></div>
     <p id="settings-status" role="status"></p>

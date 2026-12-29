@@ -7,49 +7,15 @@
   "sha1Source": "vendor/mame-neogeo.cpp",
   "firmwareArchives": [
     "neogeo.zip",
-    "uni-bios 1.3.zip"
+    "uni-bios 1.3.zip",
+    "pgm.zip",
+    "qsound.zip",
+    "qsound_hle.zip"
   ],
   "profiles": [
     {
       "id": "fbneo",
-      "firmware": "neogeo",
-      "dat": "vendor/fbneo-neogeo.dat",
-      "firmwareExtra": [
-        {
-          "name": "000-lo.lo",
-          "size": 131072,
-          "crc": "5a86cff2",
-          "sha1": "5992277debadeb64d1c1c64b0a92d9293eaf7e4a"
-        }
-      ],
-      "firmwareRequired": [
-        "000-lo.lo",
-        "sfix.sfix",
-        "sm1.sm1",
-        "sp-s3.sp1"
-      ],
-      "firmwareOptions": [
-        {
-          "id": "mvs-default",
-          "label": "Asia/Europe MVS \u00b7 ver. 6",
-          "member": "sp-s3.sp1",
-          "settings": {}
-        },
-        {
-          "id": "mvs",
-          "label": "Europe MVS",
-          "member": "sp-s2.sp1",
-          "settings": {}
-        },
-        {
-          "id": "universe13",
-          "label": "Universe BIOS 1.3",
-          "member": "uni-bios_1_3.rom",
-          "settings": {
-            "fbneo-neogeo-mode": "UNIBIOS"
-          }
-        }
-      ],
+      "dat": "vendor/fbneo-arcade.dat",
       "preferred": {
         "metalslug1.zip": "mslug",
         "metalslug2.zip": "mslug2",
@@ -61,35 +27,58 @@
         "kof2002.zip": "kof2002",
         "blazingstar.zip": "blazstar",
         "shocktroopers1.zip": "shocktro"
-      }
+      },
+      "firmwares": {
+        "neogeo": {
+          "required": [
+            "000-lo.lo",
+            "sfix.sfix",
+            "sm1.sm1",
+            "sp-s3.sp1"
+          ],
+          "options": [
+            {
+              "id": "mvs-default",
+              "label": "Asia/Europe MVS \u00b7 ver. 6",
+              "member": "sp-s3.sp1",
+              "settings": {}
+            },
+            {
+              "id": "mvs",
+              "label": "Europe MVS",
+              "member": "sp-s2.sp1",
+              "settings": {}
+            },
+            {
+              "id": "universe13",
+              "label": "Universe BIOS 1.3",
+              "member": "uni-bios_1_3.rom",
+              "settings": {
+                "fbneo-neogeo-mode": "UNIBIOS"
+              }
+            }
+          ],
+          "extra": [
+            {
+              "name": "000-lo.lo",
+              "size": 131072,
+              "crc": "5a86cff2",
+              "sha1": "5992277debadeb64d1c1c64b0a92d9293eaf7e4a"
+            }
+          ]
+        },
+        "pgm": {
+          "required": [
+            "pgm_t01s.rom",
+            "pgm_m01s.rom"
+          ]
+        }
+      },
+      "optionalSource": "vendor/fbneo-cps1.cpp"
     },
     {
       "id": "mame2003plus",
-      "firmware": "neogeo",
       "dat": "vendor/mame2003-plus.xml",
-      "firmwareRequired": [
-        "mamelo.lo",
-        "mame.sm1",
-        "sfix.sfx"
-      ],
-      "firmwareOptions": [
-        {
-          "id": "mvs",
-          "label": "Europe MVS",
-          "member": "sp-s2.sp1",
-          "settings": {
-            "mame2003-plus_neogeo_bios": "euro"
-          }
-        },
-        {
-          "id": "universe13",
-          "label": "Universe BIOS 1.3",
-          "member": "uni-bios_1_3.rom",
-          "settings": {
-            "mame2003-plus_neogeo_bios": "unibios13"
-          }
-        }
-      ],
       "preferred": {
         "metalslug1.zip": "mslug",
         "metalslug2.zip": "mslug2",
@@ -101,7 +90,49 @@
         "kof2002.zip": "kof2002",
         "blazingstar.zip": "blazstar",
         "shocktroopers1.zip": "shocktro"
+      },
+      "firmwares": {
+        "neogeo": {
+          "required": [
+            "mamelo.lo",
+            "mame.sm1",
+            "sfix.sfx"
+          ],
+          "options": [
+            {
+              "id": "mvs",
+              "label": "Europe MVS",
+              "member": "sp-s2.sp1",
+              "settings": {
+                "mame2003-plus_neogeo_bios": "euro"
+              }
+            },
+            {
+              "id": "universe13",
+              "label": "Universe BIOS 1.3",
+              "member": "uni-bios_1_3.rom",
+              "settings": {
+                "mame2003-plus_neogeo_bios": "unibios13"
+              }
+            }
+          ]
+        },
+        "pgm": {
+          "required": [
+            "pgm_t01s.rom",
+            "pgm_m01s.rom",
+            "pgm_p01s.rom"
+          ]
+        }
       }
+    },
+    {
+      "id": "cps1",
+      "driverSource": "vendor/fbalpha2012-cps1.cpp"
+    },
+    {
+      "id": "cps2",
+      "driverSource": "vendor/fbalpha2012-cps2.c"
     }
   ]
 }

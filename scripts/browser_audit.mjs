@@ -46,7 +46,7 @@ const dependencies = new Map(manifest.dependencies.map(item => [item.id, item]))
 const base = new URL(values.url);
 if (!["http:", "https:"].includes(base.protocol)) throw new Error("--url must be an HTTP(S) origin");
 let browserVersion;
-const method = sha(JSON.stringify({version: 2, coreConfig, controls, viewport}));
+const method = sha(JSON.stringify({version: 3, coreConfig, controls, viewport}));
 
 function sha(buffer) {
   return createHash("sha256").update(buffer).digest("hex");
@@ -125,7 +125,7 @@ async function audit(pack) {
   const start = Date.now();
   const result = {id: pack.id, driver: pack.driver, profile: pack.profile, source: pack.source,
     method, packSha256: pack.sha256, firmwareSha256: dependencies.get(pack.dependency)?.sha256,
-    firmwareStatus: dependencies.get(pack.dependency)?.status, frames: [], diagnostics};
+    firmwareStatus: dependencies.get(pack.dependency)?.status ?? "ready", frames: [], diagnostics};
   let browser;
   try {
     browser = await launch();
@@ -181,7 +181,7 @@ async function runAudit() {
       const resultPath = `work/browser/results/${pack.id}.json`;
       const cached = await read(resultPath).catch(() => null);
       const item = cached?.packSha256 === pack.sha256 && cached.firmwareSha256 === dependencies.get(pack.dependency)?.sha256
-        && ((cached.status === "booted" && cached.method === method) || cached.status === "missing-firmware")
+        && cached.method === method && ["booted", "missing-firmware"].includes(cached.status)
         ? cached : await audit(pack);
       browserVersion ??= item.browser;
       item.browser = browserVersion;
@@ -205,6 +205,12 @@ async function runAudit() {
   const report = {schemaVersion: 1, browser: browserVersion, sourceCount: outcome.length, attemptCount: results.size,
     counts: count(outcome), attemptCounts: count([...results.values()]), archives: outcome};
   await writeJSON(values.source ? "work/boot-audit-sample.json" : "research/boot-audit.json", report);
+  if (!values.source) {
+    for (const pack of manifest.packs) {
+      pack.verified = results.get(pack.id)?.status === "booted";
+    }
+    await writeJSON("config/packs.json", manifest);
+  }
   console.log(JSON.stringify({sources: report.counts, attempts: report.attemptCounts}));
 }
 

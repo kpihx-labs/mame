@@ -41,6 +41,7 @@
     "magicaldrop2.zip": "magdrop2",
     "metalslug1.zip": "mslug",
     "metalslug4plus.zip": "ms4plus",
+    "metalslug5.zip": "mslug5",
     "metalslug5plus.zip": "ms5plus",
     "minnasanookagesa.zip": "minasan",
     "pochi&nyaa.zip": "pnyaa",
@@ -56,5 +57,18 @@
     "stakeswinner1.zip": "stakwin",
     "supersidekicks1.zip": "ssideki",
     "syouginotatsujin.zip": "moshougi"
+  },
+  "wanted": {
+    "mvsc.zip": "mvsc",
+    "xmvsf.zip": "xmvsf",
+    "msh.zip": "msh",
+    "mshvsf.zip": "mshvsf",
+    "captaven.zip": "captaven",
+    "punisher.zip": "punisher",
+    "dino.zip": "dino",
+    "captcomm.zip": "captcomm",
+    "sfiii.zip": "sfiii",
+    "sfiii2.zip": "sfiii2",
+    "sfiii3.zip": "sfiii3"
   }
 }
