@@ -47,3 +47,25 @@ sessions. The shooter snapshot shows the 1P score and credit count against a
 vertical playfield. Breakers Revenge and Samurai Shodown II frame the fighters
 with a round timer, health bars and lower power meters. Their sources are in
 the same local reference manifest.
+
+## Launcher previews
+
+Reviewed the previous desktop capture in `work/shell-desktop.png` and the
+arcade snapshot sheet in `work/reference-sheet.png` before changing the
+launcher. The original selection stage had generous space but no visual cue
+beyond the title. The snapshots retain distinct palettes, HUD silhouettes and
+sprite detail at a small size when their full aspect ratio is preserved.
+
+Use a centered, uncropped arcade frame on the selection stage and a compact
+image grid in the library. Keep the title, year and runnable state legible
+outside the art. Use nearest-neighbor enlargement for low-resolution snaps
+and keep box art in its original aspect ratio. Missing assets should render a
+styled placeholder without an empty image element or a broken-image icon.
+
+Inspected the updated desktop and Pixel 7 layouts in
+`work/proofs/launcher-preview.png` and `work/proofs/launcher-preview-mobile.png`.
+The selected snapshot fills the player without cropping the timer or credits,
+and the library uses three columns on desktop and two at the tested mobile
+width. Chromium decoded all 181 card images, switched to an unavailable
+cartridge's preview, launched and exited a playable game, and replaced a
+deliberately missing image with the styled placeholder.

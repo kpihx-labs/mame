@@ -4,3 +4,4 @@
 /vendor/
 /refs/
 /AGENTS.md
+__pycache__/

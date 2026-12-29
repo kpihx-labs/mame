@@ -1,7 +1,9 @@
 {
   "schemaVersion": 1,
   "canonicalLanguage": "en",
-  "fallbackChain": ["en"],
+  "fallbackChain": [
+    "en"
+  ],
   "catalogs": {
     "en": {
       "app.title": "Arcade",
@@ -9,9 +11,9 @@
       "app.region": "Arcade player",
       "library.title": "Library",
       "library.search": "Search games",
-      "library.all": "All packs",
+      "library.all": "All games",
       "library.ready": "Playable",
-      "library.blocked": "Needs firmware",
+      "library.blocked": "Unavailable",
       "library.count": "{count} games",
       "library.noResults": "No games match these filters.",
       "player.idle": "Select a game",
@@ -70,7 +72,13 @@
       "action.primary": "A",
       "action.secondary": "B",
       "action.tertiary": "C",
-      "action.quaternary": "D"
+      "action.quaternary": "D",
+      "preview.snap": "Arcade gameplay",
+      "preview.title": "Arcade title screen",
+      "preview.box": "Arcade artwork",
+      "preview.capture": "Local gameplay capture",
+      "preview.unavailable": "Preview unavailable",
+      "preview.catalogOnly": "No compatible cartridge pack is prepared for this game."
     }
   }
 }

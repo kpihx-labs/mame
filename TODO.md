@@ -20,6 +20,9 @@
       references. See the [proof report](research/GAMEPLAY_PROOFS.md) for
       per-title results and paths.
 - [x] Check Git hygiene for ROMs, cores, videos, screenshots and reference data.
+- [x] Cache and verify local previews for 65/65 runnable and 181/181
+      discovered cartridges. Inspect the thumbnail grid and selection banner
+      in desktop and mobile Chromium.
 - [ ] Obtain verified local dumps for the sources and firmware currently
       blocked by missing bytes or incompatible revisions.
 - [ ] Verify playback in Firefox and WebKit and test a physical gamepad.

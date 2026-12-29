@@ -2208,5 +2208,2360 @@
       "sha256": "b8f96ca506d2a6edc6915100984581882c89f89a00b6edb9fd9ebfbf12095879",
       "bytes": 5406277
     }
+  ],
+  "catalog": [
+    {
+      "source": "2020superbaseball.zip",
+      "title": "2020 Super Baseball (set 1)",
+      "driver": "2020bb",
+      "year": "1991",
+      "preview": {
+        "path": "work/previews/222caab4eda2bc8134237ca5af3eceb5a03e5611777c072b540485699c0f3ac6.png",
+        "kind": "snap",
+        "origin": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/701bce96b276cabee65970b57d8aa00926f692bc/Named_Snaps/2020%20Super%20Baseball%20%28set%201%29.png",
+        "width": 304,
+        "height": 224
+      }
+    },
+    {
+      "source": "3countbout.zip",
+      "title": "3 Count Bout / Fire Suplex (NGM-043 ~ NGH-043)",
+      "driver": "3countb",
+      "year": "1993",
+      "preview": {
+        "path": "work/previews/196600d7e8db2b8bd831f37bb712f4696c338dd7f73603753efe3b6a2d96bd15.png",
+        "kind": "snap",
+        "origin": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/701bce96b276cabee65970b57d8aa00926f692bc/Named_Snaps/3%20Count%20Bout%20_%20Fire%20Suplex%20%28NGM-043%29%28NGH-043%29.png",
+        "width": 320,
+        "height": 224
+      }
+    },
+    {
+      "source": "aggressorsofdarkkombat.zip",
+      "title": "Aggressors of Dark Kombat / Tsuukai GANGAN Koushinkyoku",
+      "driver": "aodk",
+      "year": "1994",
+      "preview": {
+        "path": "work/previews/bf32d1c41f6b5c34da8fcc2349d775027a1f9f36955fa672eb2f6c8bd4098e1e.png",
+        "kind": "snap",
+        "origin": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/701bce96b276cabee65970b57d8aa00926f692bc/Named_Snaps/Aggressors%20of%20Dark%20Kombat%20_%20Tsuukai%20GANGAN%20Koushinkyoku%20%28ADM-008%29%28ADH-008%29.png",
+        "width": 320,
+        "height": 224
+      }
+    },
+    {
+      "source": "alphamission2.zip",
+      "title": "Alpha Mission II / ASO II - Last Guardian (NGM-007 ~ NGH-007)",
+      "driver": "alpham2",
+      "year": "1991",
+      "preview": {
+        "path": "work/previews/6cf0d91f3a589cf1258a4eed5c6a37db748e7225daacb0d37d9d4a6c9b211d28.png",
+        "kind": "snap",
+        "origin": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/701bce96b276cabee65970b57d8aa00926f692bc/Named_Snaps/Alpha%20Mission%20II%20_%20ASO%20II%20-%20Last%20Guardian%20%28NGM-007%29%28NGH-007%29.png",
+        "width": 320,
+        "height": 224
+      }
+    },
+    {
+      "source": "androdunos.zip",
+      "title": "Andro Dunos (NGM-049 ~ NGH-049)",
+      "driver": "androdun",
+      "year": "1992",
+      "preview": {
+        "path": "work/previews/be641eff52d891f3949dfa8f2a9eb91f8f5086295069fd34d60a30081848ace3.png",
+        "kind": "snap",
+        "origin": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/701bce96b276cabee65970b57d8aa00926f692bc/Named_Snaps/Andro%20Dunos%20%28NGM-049%29%28NGH-049%29.png",
+        "width": 320,
+        "height": 224
+      }
+    },
+    {
+      "source": "artoffighting1.zip",
+      "title": "Art of Fighting / Ryuuko no Ken (NGM-044 ~ NGH-044)",
+      "driver": "aof",
+      "year": "1992",
+      "preview": {
+        "path": "work/previews/97160d4b2527072d39e55c785c7ba550f81ec33da98804c55fca8d2611ae782d.png",
+        "kind": "snap",
+        "origin": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/701bce96b276cabee65970b57d8aa00926f692bc/Named_Snaps/Art%20of%20Fighting%20_%20Ryuuko%20no%20Ken%20%28NGM-044%29%28NGH-044%29.png",
+        "width": 320,
+        "height": 224
+      }
+    },
+    {
+      "source": "artoffighting2.zip",
+      "title": "Art of Fighting 2 / Ryuuko no Ken 2",
+      "driver": "aof2",
+      "year": "1994",
+      "preview": {
+        "path": "work/previews/4e37bc5831d632437ea73a5f912890f39415095c3d79f5d5e60fac094823f82d.png",
+        "kind": "snap",
+        "origin": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/701bce96b276cabee65970b57d8aa00926f692bc/Named_Snaps/Art%20of%20Fighting%202%20_%20Ryuuko%20no%20Ken%202%20%28NGM-056%29.png",
+        "width": 304,
+        "height": 224
+      }
+    },
+    {
+      "source": "artoffighting3.zip",
+      "title": "Art of Fighting 3 - The Path of the Warrior / Art of Fighting - Ryuuko no Ken Gaiden",
+      "driver": "aof3",
+      "year": "1996",
+      "preview": {
+        "path": "work/previews/6dc52b82478b4d075573bebc108f72855a5cc7fd3119f1a6bbc6bc67b5461b2f.png",
+        "kind": "snap",
+        "origin": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/701bce96b276cabee65970b57d8aa00926f692bc/Named_Snaps/Art%20of%20Fighting%203%20-%20The%20Path%20of%20the%20Warrior%20_%20Art%20of%20Fighting%20-%20Ryuuko%20no%20Ken%20Gaiden.png",
+        "width": 304,
+        "height": 224
+      }
+    },
+    {
+      "source": "bakatonosmahjong.zip",
+      "title": "Bakatonosama Mahjong Manyuuki (MOM-002 ~ MOH-002)",
+      "driver": "bakatono",
+      "year": "1991",
+      "preview": {
+        "path": "work/previews/abe2f8a56f0c0354b938cf58f9e2673598f928290efa025dbbed0fe469ca9721.png",
+        "kind": "snap",
+        "origin": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/701bce96b276cabee65970b57d8aa00926f692bc/Named_Snaps/Bakatonosama%20Mahjong%20Manyuuki%20%28MOM-002%29%28MOH-002%29.png",
+        "width": 320,
+        "height": 224
+      }
+    },
+    {
+      "source": "bangbead.zip",
+      "title": "Bang Bead",
+      "driver": "bangbead",
+      "year": "2000",
+      "preview": {
+        "path": "work/previews/b10a05e47a156d02f328bc5929a3daf1bcb6dbb8769d52f3acbcfc6fd509bfd4.png",
+        "kind": "snap",
+        "origin": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/701bce96b276cabee65970b57d8aa00926f692bc/Named_Snaps/Bang%20Bead.png",
+        "width": 304,
+        "height": 224
+      }
+    },
+    {
+      "source": "baseballstars2.zip",
+      "title": "Baseball Stars 2",
+      "driver": "bstars2",
+      "year": "1992",
+      "preview": {
+        "path": "work/previews/31f82eaf5218ef9585535c8df46807dda66173f054ed7c88e526b7a10ac3ad5e.png",
+        "kind": "snap",
+        "origin": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/701bce96b276cabee65970b57d8aa00926f692bc/Named_Snaps/Baseball%20Stars%202.png",
+        "width": 304,
+        "height": 224
+      }
+    },
+    {
+      "source": "baseballstarsprofessional.zip",
+      "title": "Baseball Stars Professional (NGM-002)",
+      "driver": "bstars",
+      "year": "1990",
+      "preview": {
+        "path": "work/previews/7f612d72f5b2d0227f09b300ef3b99f7f9c63a3a7125ccba27eb18279d8e6cd5.png",
+        "kind": "snap",
+        "origin": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/701bce96b276cabee65970b57d8aa00926f692bc/Named_Snaps/Baseball%20Stars%20Professional%20%28NGM-002%29.png",
+        "width": 320,
+        "height": 224
+      }
+    },
+    {
+      "source": "battleflipshot.zip",
+      "title": "Battle Flip Shot",
+      "driver": "flipshot",
+      "year": "1998",
+      "preview": {
+        "path": "work/previews/f8ac77e276e9afbe5ad515b7b37c0d177dd1fec9ba004438851f8d4829bf81fa.png",
+        "kind": "snap",
+        "origin": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/701bce96b276cabee65970b57d8aa00926f692bc/Named_Snaps/Battle%20Flip%20Shot.png",
+        "width": 304,
+        "height": 224
+      }
+    },
+    {
+      "source": "blazingstar.zip",
+      "title": "Blazing Star",
+      "driver": "blazstar",
+      "year": "1998",
+      "preview": {
+        "path": "work/previews/e4f2518532a88e77183ebdd0866ebad70e19173ca5bac0c830aceac401b66b61.png",
+        "kind": "snap",
+        "origin": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/701bce96b276cabee65970b57d8aa00926f692bc/Named_Snaps/Blazing%20Star.png",
+        "width": 304,
+        "height": 224
+      }
+    },
+    {
+      "source": "bluesjourney.zip",
+      "title": "Blue's Journey / Raguy (ALM-001 ~ ALH-001)",
+      "driver": "bjourney",
+      "year": "1990",
+      "preview": {
+        "path": "work/previews/2249159ceb9078072c9526ad00b749879d9c845083e2e2c5ee4288086ae77650.png",
+        "kind": "snap",
+        "origin": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/701bce96b276cabee65970b57d8aa00926f692bc/Named_Snaps/Blue%27s%20Journey%20_%20Raguy%20%28ALM-001%29%28ALH-001%29.png",
+        "width": 320,
+        "height": 224
+      }
+    },
+    {
+      "source": "breakers.zip",
+      "title": "Breakers",
+      "driver": "breakers",
+      "year": "1996",
+      "preview": {
+        "path": "work/previews/212df285f6fad4648216c5fe0d84b52e238cffb5e6996c65273433b811abcbac.png",
+        "kind": "snap",
+        "origin": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/701bce96b276cabee65970b57d8aa00926f692bc/Named_Snaps/Breakers.png",
+        "width": 320,
+        "height": 224
+      }
+    },
+    {
+      "source": "breakersrevenge.zip",
+      "title": "Breakers Revenge",
+      "driver": "breakrev",
+      "year": "1998",
+      "preview": {
+        "path": "work/previews/e4ebb893fb0cffebfcc372ce2bed5e78a8a612eb0d077d3d9513c73505e7dd74.png",
+        "kind": "snap",
+        "origin": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/701bce96b276cabee65970b57d8aa00926f692bc/Named_Snaps/Breakers%20Revenge.png",
+        "width": 320,
+        "height": 224
+      }
+    },
+    {
+      "source": "burningfight.zip",
+      "title": "Burning Fight (NGM-018 ~ NGH-018)",
+      "driver": "burningf",
+      "year": "1991",
+      "preview": {
+        "path": "work/previews/ace57b39dc117df21b3ee289fc2cf0f4c310b8352dd48136a517d35e8507a7f8.png",
+        "kind": "snap",
+        "origin": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/701bce96b276cabee65970b57d8aa00926f692bc/Named_Snaps/Burning%20Fight%20%28NGM-018%29%28NGH-018%29.png",
+        "width": 320,
+        "height": 224
+      }
+    },
+    {
+      "source": "captaintomaday.zip",
+      "title": "Captain Tomaday",
+      "driver": "ctomaday",
+      "year": "1999",
+      "preview": {
+        "path": "work/previews/42b8bf195182a14ffba0611a667ec1d5ba3ca13b4adb7cd1079461a7d2a153eb.png",
+        "kind": "snap",
+        "origin": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/701bce96b276cabee65970b57d8aa00926f692bc/Named_Snaps/Captain%20Tomaday.png",
+        "width": 304,
+        "height": 224
+      }
+    },
+    {
+      "source": "columns.zip",
+      "title": "Columns - Neo Geo (HB)",
+      "driver": "columnsn",
+      "year": "20??",
+      "preview": {
+        "path": "work/previews/648ac24259dc0b353151dc06fe7d1d8d720179974fc9d4939bdfb6b1f2fd8d47.png",
+        "kind": "snap",
+        "origin": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/701bce96b276cabee65970b57d8aa00926f692bc/Named_Snaps/Columns%20-%20Neo%20Geo%20%28HB%29.png",
+        "width": 304,
+        "height": 224
+      }
+    },
+    {
+      "source": "crossedswords.zip",
+      "title": "Crossed Swords (ALM-002 ~ ALH-002)",
+      "driver": "crsword",
+      "year": "1991",
+      "preview": {
+        "path": "work/previews/57288f1c965516bf8c88b9b577f8eee4c8a52bcdc8928159b7238913b70e0d91.png",
+        "kind": "snap",
+        "origin": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/701bce96b276cabee65970b57d8aa00926f692bc/Named_Snaps/Crossed%20Swords%20%28ALM-002%29%28ALH-002%29.png",
+        "width": 320,
+        "height": 224
+      }
+    },
+    {
+      "source": "cthd2003.zip",
+      "title": "Crouching Tiger Hidden Dragon 2003 (hack of The King of Fighters 2001)",
+      "driver": "cthd2003",
+      "year": "2003",
+      "preview": {
+        "path": "work/previews/3e672c3100db069b5461c7d69aa6bf532e0ab7d7ba467db26c3ccd5e5b169234.png",
+        "kind": "snap",
+        "origin": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/701bce96b276cabee65970b57d8aa00926f692bc/Named_Snaps/Crouching%20Tiger%20Hidden%20Dragon%202003%20%28The%20King%20of%20Fighters%202001%20bootleg%29.png",
+        "width": 320,
+        "height": 224
+      }
+    },
+    {
+      "source": "cthd2003s2.zip",
+      "title": "Crouching Tiger Hidden Dragon 2003 (The King of Fighters 2001 bootleg, set 2)",
+      "driver": "cthd2k3a",
+      "year": "2003",
+      "preview": {
+        "path": "work/previews/d605582e06d23f819353b0eeb93bd837d26e2d39dc6c6585c16ae8233ed14276.png",
+        "kind": "snap",
+        "origin": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/701bce96b276cabee65970b57d8aa00926f692bc/Named_Snaps/Crouching%20Tiger%20Hidden%20Dragon%202003%20%28The%20King%20of%20Fighters%202001%20bootleg%2C%20set%202%29.png",
+        "width": 304,
+        "height": 224
+      }
+    },
+    {
+      "source": "cthd2003superplus.zip",
+      "title": "Crouching Tiger Hidden Dragon 2003 Super Plus (hack of The King of Fighters 2001)",
+      "driver": "ct2k3sp",
+      "year": "2003",
+      "preview": {
+        "path": "work/previews/66d6cad4466b18bd04c98bfdeb65ced720a30ca4ff7d90ff0bc2494be8aef7c6.png",
+        "kind": "snap",
+        "origin": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/701bce96b276cabee65970b57d8aa00926f692bc/Named_Snaps/Crouching%20Tiger%20Hidden%20Dragon%202003%20Super%20Plus%20%28The%20King%20of%20Fighters%202001%20bootleg%29.png",
+        "width": 320,
+        "height": 224
+      }
+    },
+    {
+      "source": "cyberlip.zip",
+      "title": "Cyber-Lip (NGM-010)",
+      "driver": "cyberlip",
+      "year": "1990",
+      "preview": {
+        "path": "work/previews/35f4efff593558817362717db53572656110925721394fa1a39f82cbc3e58eb4.png",
+        "kind": "snap",
+        "origin": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/701bce96b276cabee65970b57d8aa00926f692bc/Named_Snaps/Cyber-Lip%20%28NGM-010%29.png",
+        "width": 304,
+        "height": 224
+      }
+    },
+    {
+      "source": "doubledragon.zip",
+      "title": "Double Dragon (Neo-Geo)",
+      "driver": "doubledr",
+      "year": "1995",
+      "preview": {
+        "path": "work/previews/f1ba56ad25250b550f2edaf86eff7a3004d70c5dbdf1aa12c055435093140783.png",
+        "kind": "snap",
+        "origin": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/701bce96b276cabee65970b57d8aa00926f692bc/Named_Snaps/Double%20Dragon%20%28Neo-Geo%29.png",
+        "width": 320,
+        "height": 224
+      }
+    },
+    {
+      "source": "eightman.zip",
+      "title": "Eight Man (NGM-025 ~ NGH-025)",
+      "driver": "eightman",
+      "year": "1991",
+      "preview": {
+        "path": "work/previews/95733948d69fb39d40e339ea99fbac22f13d7cd0db89472fe452d99060146392.png",
+        "kind": "snap",
+        "origin": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/701bce96b276cabee65970b57d8aa00926f692bc/Named_Snaps/Eight%20Man%20%28NGM-025%29%28NGH-025%29.png",
+        "width": 320,
+        "height": 224
+      }
+    },
+    {
+      "source": "fatalfury1.zip",
+      "title": "Fatal Fury - King of Fighters / Garou Densetsu - Shukumei no Tatakai (NGM-033 ~ NGH-033)",
+      "driver": "fatfury1",
+      "year": "1991",
+      "preview": {
+        "path": "work/previews/60a887b28173d978e1c8ced118c94d8a9f507c587f4a122fc642c7b76f5dcf89.png",
+        "kind": "snap",
+        "origin": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/701bce96b276cabee65970b57d8aa00926f692bc/Named_Snaps/Fatal%20Fury%20-%20King%20of%20Fighters%20_%20Garou%20Densetsu%20-%20shukumei%20no%20tatakai%20%28NGM-033%29%28NGH-033%29.png",
+        "width": 320,
+        "height": 224
+      }
+    },
+    {
+      "source": "fatalfury2.zip",
+      "title": "Fatal Fury 2 / Garou Densetsu 2 - Arata-naru Tatakai (NGM-047 ~ NGH-047)",
+      "driver": "fatfury2",
+      "year": "1992",
+      "preview": {
+        "path": "work/previews/e8bb67b98419a20734684b4032ee8e6eb6d0373f239c1e75c67c922c9f7c0923.png",
+        "kind": "snap",
+        "origin": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/701bce96b276cabee65970b57d8aa00926f692bc/Named_Snaps/Fatal%20Fury%202%20_%20Garou%20Densetsu%202%20-%20arata-naru%20tatakai%20%28NGM-047%29%28NGH-047%29.png",
+        "width": 320,
+        "height": 224
+      }
+    },
+    {
+      "source": "fatalfury3.zip",
+      "title": "Fatal Fury 3 - Road to the Final Victory / Garou Densetsu 3 - Haruka-naru Tatakai",
+      "driver": "fatfury3",
+      "year": "1995",
+      "preview": {
+        "path": "work/previews/444a65cb10f2563d742e3256a318ccb27c06304c6cc5e153d6e895d2dfbd20cd.png",
+        "kind": "snap",
+        "origin": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/701bce96b276cabee65970b57d8aa00926f692bc/Named_Snaps/Fatal%20Fury%203%20-%20Road%20to%20the%20Final%20Victory%20_%20Garou%20Densetsu%203%20-%20haruka-naru%20tatakai%20%28NGM-069%29%28NGH-069%29.png",
+        "width": 320,
+        "height": 224
+      }
+    },
+    {
+      "source": "fatalfuryspecial.zip",
+      "title": "Fatal Fury Special / Garou Densetsu Special (set 1)",
+      "driver": "fatfursp",
+      "year": "1993",
+      "preview": {
+        "path": "work/previews/9f69ece734cd762e8f31b11f392734d71e45dd380011708f65b63fe444489c24.png",
+        "kind": "snap",
+        "origin": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/701bce96b276cabee65970b57d8aa00926f692bc/Named_Snaps/Fatal%20Fury%20Special%20_%20Garou%20Densetsu%20Special%20%28NGM-058%20~%20NGH-058%2C%20set%201%29.png",
+        "width": 320,
+        "height": 224
+      }
+    },
+    {
+      "source": "fightfever.zip",
+      "title": "Fight Fever / Wang Jung Wang (set 1)",
+      "driver": "fightfev",
+      "year": "1994",
+      "preview": {
+        "path": "work/previews/a79f43eaa8e32a5925fac040856935861fdfdff56d82bfacb2a145e90ab227d9.png",
+        "kind": "snap",
+        "origin": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/701bce96b276cabee65970b57d8aa00926f692bc/Named_Snaps/Fight%20Fever%20%28set%201%29.png",
+        "width": 320,
+        "height": 224
+      }
+    },
+    {
+      "source": "footballfrenzy.zip",
+      "title": "Football Frenzy (NGM-034 ~ NGH-034)",
+      "driver": "fbfrenzy",
+      "year": "1992",
+      "preview": {
+        "path": "work/previews/4eecd8aba4307343043d45ad88d991f13f005cd0778b2c4982fc3c67125579b6.png",
+        "kind": "snap",
+        "origin": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/701bce96b276cabee65970b57d8aa00926f692bc/Named_Snaps/Football%20Frenzy%20%28NGM-034%29%28NGH-034%29.png",
+        "width": 320,
+        "height": 224
+      }
+    },
+    {
+      "source": "galaxyfight.zip",
+      "title": "Galaxy Fight - Universal Warriors",
+      "driver": "galaxyfg",
+      "year": "1995",
+      "preview": {
+        "path": "work/previews/a79a6981a64e71d04e4f01b882a01cf7811dfe1162eece6345e492d8869f38fd.png",
+        "kind": "snap",
+        "origin": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/701bce96b276cabee65970b57d8aa00926f692bc/Named_Snaps/Galaxy%20Fight%20-%20Universal%20Warriors.png",
+        "width": 304,
+        "height": 224
+      }
+    },
+    {
+      "source": "ganryu.zip",
+      "title": "Ganryu / Musashi Ganryuki",
+      "driver": "ganryu",
+      "year": "1999",
+      "preview": {
+        "path": "work/previews/4ab9b20bf8ca176d22552c70a459454f4f67fd1538554ebc140093eac19578ea.png",
+        "kind": "snap",
+        "origin": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/701bce96b276cabee65970b57d8aa00926f692bc/Named_Snaps/Ganryu%20_%20Musashi%20Ganryuki.png",
+        "width": 304,
+        "height": 224
+      }
+    },
+    {
+      "source": "garou.zip",
+      "title": "Garou - Mark of the Wolves (NGM-2530)",
+      "driver": "garou",
+      "year": "1999",
+      "preview": {
+        "path": "work/previews/7df347d3668e9fc30a2ff459539a979cf63ac5087b6d92ea6ba06c24911bcd5a.png",
+        "kind": "snap",
+        "origin": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/701bce96b276cabee65970b57d8aa00926f692bc/Named_Snaps/Garou%20-%20Mark%20of%20the%20Wolves%20%28NGM-2530%29.png",
+        "width": 320,
+        "height": 224
+      }
+    },
+    {
+      "source": "ghostlop.zip",
+      "title": "Ghostlop (prototype)",
+      "driver": "ghostlop",
+      "year": "1996",
+      "preview": {
+        "path": "work/previews/ac852a55f19675b15548cc4a2420b6c3542e461b78a5912ae37756f3d207b7e5.png",
+        "kind": "snap",
+        "origin": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/701bce96b276cabee65970b57d8aa00926f692bc/Named_Snaps/Ghostlop%20%28prototype%29.png",
+        "width": 304,
+        "height": 224
+      }
+    },
+    {
+      "source": "ghostpilots.zip",
+      "title": "Ghost Pilots (NGM-020 ~ NGH-020)",
+      "driver": "gpilots",
+      "year": "1991",
+      "preview": {
+        "path": "work/previews/56b1e4a5942dbbb6a0eac240215618d34902c47e34391298c905f79a3850120d.png",
+        "kind": "snap",
+        "origin": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/701bce96b276cabee65970b57d8aa00926f692bc/Named_Snaps/Ghost%20Pilots%20%28NGM-020%29%28NGH-020%29.png",
+        "width": 320,
+        "height": 224
+      }
+    },
+    {
+      "source": "goalgoalgoal.zip",
+      "title": "Goal! Goal! Goal!",
+      "driver": "goalx3",
+      "year": "1995",
+      "preview": {
+        "path": "work/previews/8ab40c53adaeef466cd75fc9f4b787f5f64615ab5d16ed0a509d864144b52162.png",
+        "kind": "snap",
+        "origin": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/701bce96b276cabee65970b57d8aa00926f692bc/Named_Snaps/Goal%21%20Goal%21%20Goal%21.png",
+        "width": 304,
+        "height": 224
+      }
+    },
+    {
+      "source": "gururin.zip",
+      "title": "Gururin",
+      "driver": "gururin",
+      "year": "1994",
+      "preview": {
+        "path": "work/previews/a9f4f57834b38e158637ab0ec3de729459cfc2892fed75fd25bfb31e63299aca.png",
+        "kind": "snap",
+        "origin": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/701bce96b276cabee65970b57d8aa00926f692bc/Named_Snaps/Gururin.png",
+        "width": 304,
+        "height": 224
+      }
+    },
+    {
+      "source": "jonasindiana.zip",
+      "title": "Jonas Indiana and the Lost Temple of RA (HB, ver. 20050717)",
+      "driver": "ltorb",
+      "year": "2005",
+      "preview": {
+        "path": "work/previews/f549a0b1e09b82b2ada35bda2906b1b7826c55bbf1857160438d9c406f6b466a.png",
+        "kind": "snap",
+        "origin": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/701bce96b276cabee65970b57d8aa00926f692bc/Named_Snaps/Jonas%20Indiana%20and%20the%20Lost%20Temple%20of%20RA%20%28HB%2C%20ver.%2020050717%29.png",
+        "width": 304,
+        "height": 224
+      }
+    },
+    {
+      "source": "jyanshindensetsu.zip",
+      "title": "Janshin Densetsu - Quest of Jongmaster",
+      "driver": "janshin",
+      "year": "1994",
+      "preview": {
+        "path": "work/previews/e98c3c2243464a4cc3d63e1023e0dbddccef2989bab42faecc01080cbb1c1d66.png",
+        "kind": "snap",
+        "origin": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/701bce96b276cabee65970b57d8aa00926f692bc/Named_Snaps/Janshin%20Densetsu%20-%20Quest%20of%20Jongmaster.png",
+        "width": 320,
+        "height": 224
+      }
+    },
+    {
+      "source": "kabukiklash.zip",
+      "title": "Far East of Eden - Kabuki Klash / Tengai Makyou - Shin Den",
+      "driver": "kabukikl",
+      "year": "1995",
+      "preview": {
+        "path": "work/previews/d43327b3efad160b8e9bca87a18802cb819e858b7c44c431eaf91529a5a77e1f.png",
+        "kind": "snap",
+        "origin": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/701bce96b276cabee65970b57d8aa00926f692bc/Named_Snaps/Far%20East%20of%20Eden%20-%20Kabuki%20Klash%20_%20Tengai%20Makyou%20-%20Shin%20Den.png",
+        "width": 320,
+        "height": 224
+      }
+    },
+    {
+      "source": "karnovsrevenge.zip",
+      "title": "Karnov's Revenge / Fighter's History Dynamite",
+      "driver": "karnovr",
+      "year": "1994",
+      "preview": {
+        "path": "work/previews/c19695c086da3e909f564e7d66780bdf72fc35d007628009a56733681633663f.png",
+        "kind": "snap",
+        "origin": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/701bce96b276cabee65970b57d8aa00926f692bc/Named_Snaps/Karnov%27s%20Revenge%20_%20Fighter%27s%20History%20Dynamite.png",
+        "width": 304,
+        "height": 224
+      }
+    },
+    {
+      "source": "kingofgladiator.zip",
+      "title": "King of Gladiator (bootleg of The King of Fighters '97)",
+      "driver": "kog",
+      "year": "1997",
+      "preview": {
+        "path": "work/previews/10d819229ebc8f84b449c232ffd65776cbbfc7a2547ea7a454f3a3f533da89c8.png",
+        "kind": "snap",
+        "origin": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/701bce96b276cabee65970b57d8aa00926f692bc/Named_Snaps/King%20of%20Gladiator%20%28The%20King%20of%20Fighters%20%2797%20bootleg%29.png",
+        "width": 304,
+        "height": 224
+      }
+    },
+    {
+      "source": "kingofthemonsters1.zip",
+      "title": "King of the Monsters (set 1)",
+      "driver": "kotm",
+      "year": "1991",
+      "preview": {
+        "path": "work/previews/de13c065b8d398128d98e798853714013fa4cb1b37dbd9dd9d4918b3baaed15f.png",
+        "kind": "snap",
+        "origin": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/701bce96b276cabee65970b57d8aa00926f692bc/Named_Snaps/King%20of%20the%20Monsters%20%28set%201%29.png",
+        "width": 304,
+        "height": 224
+      }
+    },
+    {
+      "source": "kingofthemonsters2.zip",
+      "title": "King of the Monsters 2 - The Next Thing (NGM-039 ~ NGH-039)",
+      "driver": "kotm2",
+      "year": "1992",
+      "preview": {
+        "path": "work/previews/312e896ee2ed8f93c3b5b4b1d0e2edaa9605db7a79f25d0492c0b052860d77f5.png",
+        "kind": "snap",
+        "origin": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/701bce96b276cabee65970b57d8aa00926f692bc/Named_Snaps/King%20of%20the%20Monsters%202%20-%20The%20Next%20Thing%20%28NGM-039%29%28NGH-039%29.png",
+        "width": 304,
+        "height": 224
+      }
+    },
+    {
+      "source": "kizunaencounter.zip",
+      "title": "Kizuna Encounter - Super Tag Battle / Fu'un Super Tag Battle",
+      "driver": "kizuna",
+      "year": "1996",
+      "preview": {
+        "path": "work/previews/1b66792281d8e66b5f3af7c0035329d1b6c1699d4c8607729d1b72e2d839d816.png",
+        "kind": "snap",
+        "origin": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/701bce96b276cabee65970b57d8aa00926f692bc/Named_Snaps/Kizuna%20Encounter%20-%20Super%20Tag%20Battle%20_%20Fu%27un%20Super%20Tag%20Battle.png",
+        "width": 304,
+        "height": 224
+      }
+    },
+    {
+      "source": "kof10th.zip",
+      "title": "The King of Fighters 10th Anniversary (bootleg of The King of Fighters 2002)",
+      "driver": "kof10th",
+      "year": "2002",
+      "preview": {
+        "path": "work/previews/72c18f0b4c34dd23ba904605739193864d16a4408f4386ed3421d28ada9c6150.png",
+        "kind": "snap",
+        "origin": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/701bce96b276cabee65970b57d8aa00926f692bc/Named_Snaps/The%20King%20of%20Fighters%2010th%20Anniversary%20%28bootleg%20of%20The%20King%20of%20Fighters%202002%29.png",
+        "width": 304,
+        "height": 224
+      }
+    },
+    {
+      "source": "kof10thextraplus.zip",
+      "title": "The King of Fighters 10th Anniversary Extra Plus (bootleg of The King of Fighters 2002)",
+      "driver": "kf10thep",
+      "year": "2005",
+      "preview": {
+        "path": "work/previews/d5ab75ad5cd6fd80bf8671c40f22a4ad41390f96354ecc138c75856bff032ae8.png",
+        "kind": "snap",
+        "origin": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/701bce96b276cabee65970b57d8aa00926f692bc/Named_Snaps/The%20King%20of%20Fighters%2010th%20Anniversary%20Extra%20Plus%20%28The%20King%20of%20Fighters%202002%20bootleg%29.png",
+        "width": 320,
+        "height": 224
+      }
+    },
+    {
+      "source": "kof10thunique.zip",
+      "title": "The King of Fighters 10th Anniversary 2005 Unique (bootleg of The King of Fighters 2002)",
+      "driver": "kf2k5uni",
+      "year": "2004",
+      "preview": {
+        "path": "work/previews/6a17ef44a2ef74a7d3cd4bdbdc0351986cce703e40cd3b01560bb75ffc561525.png",
+        "kind": "snap",
+        "origin": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/701bce96b276cabee65970b57d8aa00926f692bc/Named_Snaps/The%20King%20of%20Fighters%2010th%20Anniversary%202005%20Unique%20%28The%20King%20of%20Fighters%202002%20bootleg%29.png",
+        "width": 304,
+        "height": 224
+      }
+    },
+    {
+      "source": "kof2000.zip",
+      "title": "The King of Fighters 2000 (NGM-2570 ~ NGH-2570)",
+      "driver": "kof2000",
+      "year": "2000",
+      "preview": {
+        "path": "work/previews/0c875b6f4a319b990face1c4adc54a49cf6884520cfbbfaa3443cf7565a21629.png",
+        "kind": "snap",
+        "origin": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/701bce96b276cabee65970b57d8aa00926f692bc/Named_Snaps/The%20King%20of%20Fighters%202000%20%28NGM-2570%20~%20NGH-2570%29.png",
+        "width": 304,
+        "height": 224
+      }
+    },
+    {
+      "source": "kof2001.zip",
+      "title": "The King of Fighters 2001 (NGM-262?)",
+      "driver": "kof2001",
+      "year": "2001",
+      "preview": {
+        "path": "work/previews/bb7e8ae4b6d3b7727b14c9cfdd79c71fef70e7fdcd6cdb40e7d00f99ef82fe86.png",
+        "kind": "snap",
+        "origin": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/701bce96b276cabee65970b57d8aa00926f692bc/Named_Snaps/The%20King%20of%20Fighters%202001%20%28NGM-262_%29.png",
+        "width": 304,
+        "height": 224
+      }
+    },
+    {
+      "source": "kof2001plus.zip",
+      "title": "The King of Fighters 2001 Plus (set 1, bootleg / hack)",
+      "driver": "kf2k1pls",
+      "year": "2002",
+      "preview": {
+        "path": "work/previews/727d620379a972c7cbe1063094b4aff9482da689f0616e4b76cacc50f6b7e72e.png",
+        "kind": "snap",
+        "origin": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/701bce96b276cabee65970b57d8aa00926f692bc/Named_Snaps/The%20King%20of%20Fighters%202001%20Plus%20%28set%201%2C%20bootleg%20_%20hack%29.png",
+        "width": 304,
+        "height": 224
+      }
+    },
+    {
+      "source": "kof2001pluss2.zip",
+      "title": "The King of Fighters 2001 Plus (set 2, bootleg / hack)",
+      "driver": "kf2k1pla",
+      "year": "2002",
+      "preview": {
+        "path": "work/previews/b7ea6f491a291469fa0950175a0059b28b3025078ac756608d3b83358974646c.png",
+        "kind": "snap",
+        "origin": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/701bce96b276cabee65970b57d8aa00926f692bc/Named_Snaps/The%20King%20of%20Fighters%202001%20Plus%20%28set%202%2C%20bootleg%20_%20hack%29.png",
+        "width": 304,
+        "height": 224
+      }
+    },
+    {
+      "source": "kof2002.zip",
+      "title": "The King of Fighters 2002 (NGM-2650 ~ NGH-2650)",
+      "driver": "kof2002",
+      "year": "2002",
+      "preview": {
+        "path": "work/previews/7005d84ece76d45868775453d21dd1922a811d5447806bb5664458ddb90ebd1d.png",
+        "kind": "snap",
+        "origin": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/701bce96b276cabee65970b57d8aa00926f692bc/Named_Snaps/The%20King%20of%20Fighters%202002%20%28NGM-2650%29%28NGH-2650%29.png",
+        "width": 320,
+        "height": 224
+      }
+    },
+    {
+      "source": "kof2002magicplus.zip",
+      "title": "The King of Fighters 2002 Magic Plus (bootleg, set 1)",
+      "driver": "kf2k2mp",
+      "year": "2002",
+      "preview": {
+        "path": "work/previews/7cad5ddf058a708e58d90439f04b27c75077be104b8a3439080b0ec38e0afa98.png",
+        "kind": "snap",
+        "origin": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/701bce96b276cabee65970b57d8aa00926f692bc/Named_Snaps/The%20King%20of%20Fighters%202002%20Magic%20Plus%20%28bootleg%29.png",
+        "width": 512,
+        "height": 384
+      }
+    },
+    {
+      "source": "kof2002magicplus2.zip",
+      "title": "The King of Fighters 2002 Magic Plus II (bootleg)",
+      "driver": "kf2k2mp2",
+      "year": "2002",
+      "preview": {
+        "path": "work/previews/3d96afabc3601d3bd7015102d2db40b9ec304c0befe6f249c64e9e7e511ca497.png",
+        "kind": "snap",
+        "origin": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/701bce96b276cabee65970b57d8aa00926f692bc/Named_Snaps/The%20King%20of%20Fighters%202002%20Magic%20Plus%20II%20%28bootleg%29.png",
+        "width": 304,
+        "height": 224
+      }
+    },
+    {
+      "source": "kof2002plus.zip",
+      "title": "The King of Fighters 2002 Plus (bootleg set 1)",
+      "driver": "kf2k2pls",
+      "year": "2002",
+      "preview": {
+        "path": "work/previews/f2b7a3787b0f17bd53e2b79e6b9a3cd2a478c9b4340fa7d38a8bd0a5efa10479.png",
+        "kind": "snap",
+        "origin": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/701bce96b276cabee65970b57d8aa00926f692bc/Named_Snaps/The%20King%20of%20Fighters%202002%20Plus%20%28bootleg%20set%201%29.png",
+        "width": 304,
+        "height": 224
+      }
+    },
+    {
+      "source": "kof2002pluss2.zip",
+      "title": "The King of Fighters 2002 Plus (bootleg set 2)",
+      "driver": "kf2k2pla",
+      "year": "2002",
+      "preview": {
+        "path": "work/previews/40a14179f9b0e839919ae7afeb4dfb318d06ae7e84f9e1c2bf9a4e13d3d8ef40.png",
+        "kind": "snap",
+        "origin": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/701bce96b276cabee65970b57d8aa00926f692bc/Named_Snaps/The%20King%20of%20Fighters%202002%20Plus%20%28bootleg%20set%202%29.png",
+        "width": 304,
+        "height": 224
+      }
+    },
+    {
+      "source": "kof2002pluss3.zip",
+      "title": "The King of Fighters 2002 Plus (bootleg set 3)",
+      "driver": "kf2k2plb",
+      "year": "2002",
+      "preview": {
+        "path": "work/previews/22231a226d02ed9d77754b8d88788c1a2802bdfe8c5cf7fc14a35839ecd15d24.png",
+        "kind": "snap",
+        "origin": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/701bce96b276cabee65970b57d8aa00926f692bc/Named_Snaps/The%20King%20of%20Fighters%202002%20Plus%20%28bootleg%20set%203%29.png",
+        "width": 304,
+        "height": 224
+      }
+    },
+    {
+      "source": "kof2003.zip",
+      "title": "The King of Fighters 2003 (NGM-2710, Export)",
+      "driver": "kof2003",
+      "year": "2003",
+      "preview": {
+        "path": "work/previews/92fbe001dae022f1783786ba07800ad3b170ae3567530cd2dd03a79d1ea58940.png",
+        "kind": "snap",
+        "origin": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/701bce96b276cabee65970b57d8aa00926f692bc/Named_Snaps/The%20King%20of%20Fighters%202003%20%28NGM-2710%2C%20Export%29.png",
+        "width": 304,
+        "height": 224
+      }
+    },
+    {
+      "source": "kof2004hero.zip",
+      "title": "The King of Fighters 2004 Plus / Hero (bootleg of The King of Fighters 2003)",
+      "driver": "kf2k3pl",
+      "year": "2003",
+      "preview": {
+        "path": "work/previews/8cb8c057061f189289951ccdc83246d728fd0a13f29e0e016004b106b3ce3964.png",
+        "kind": "snap",
+        "origin": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/701bce96b276cabee65970b57d8aa00926f692bc/Named_Snaps/The%20King%20of%20Fighters%202004%20Plus%20_%20Hero%20%28The%20King%20of%20Fighters%202003%20bootleg%29.png",
+        "width": 304,
+        "height": 224
+      }
+    },
+    {
+      "source": "kof2004ultraplus.zip",
+      "title": "The King of Fighters 2004 Ultra Plus (bootleg of The King of Fighters 2003)",
+      "driver": "kf2k3upl",
+      "year": "2003",
+      "preview": {
+        "path": "work/previews/b267b8f13a77cbb4a66f0eb75b39168bf4ea2b20456a4ea6b573e802f824181f.png",
+        "kind": "snap",
+        "origin": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/701bce96b276cabee65970b57d8aa00926f692bc/Named_Snaps/The%20King%20of%20Fighters%202004%20Ultra%20Plus%20%28The%20King%20of%20Fighters%202003%20bootleg%29.png",
+        "width": 304,
+        "height": 224
+      }
+    },
+    {
+      "source": "kof94.zip",
+      "title": "The King of Fighters '94",
+      "driver": "kof94",
+      "year": "1994",
+      "preview": {
+        "path": "work/previews/7babf6c1e074899e22b102d17c3ce86cbf34ea02d978a53ecac547515cb3b840.png",
+        "kind": "snap",
+        "origin": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/701bce96b276cabee65970b57d8aa00926f692bc/Named_Snaps/The%20King%20of%20Fighters%20%2794%20%28NGM-055%29%28NGH-055%29.png",
+        "width": 320,
+        "height": 224
+      }
+    },
+    {
+      "source": "kof95.zip",
+      "title": "The King of Fighters '95 (set 1)",
+      "driver": "kof95",
+      "year": "1995",
+      "preview": {
+        "path": "work/previews/32226d44bb6d4b8c1453dbe3ced269fc9eb0fdaa1938f74fccb1ea3a4be00662.png",
+        "kind": "snap",
+        "origin": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/701bce96b276cabee65970b57d8aa00926f692bc/Named_Snaps/The%20King%20of%20Fighters%20%2795%20%28NGM-084%29.png",
+        "width": 304,
+        "height": 224
+      }
+    },
+    {
+      "source": "kof96.zip",
+      "title": "The King of Fighters '96 (set 1)",
+      "driver": "kof96",
+      "year": "1996",
+      "preview": {
+        "path": "work/previews/c3af62269d62493c8cbbe18bfe28bfcf0f1fbdcbcfa7223f0027e703861bb06f.png",
+        "kind": "snap",
+        "origin": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/701bce96b276cabee65970b57d8aa00926f692bc/Named_Snaps/The%20King%20of%20Fighters%20%2796%20%28NGM-214%29.png",
+        "width": 304,
+        "height": 224
+      }
+    },
+    {
+      "source": "kof96bootleg.zip",
+      "title": "The King of Fighters '96 (set 1)",
+      "driver": "kof96",
+      "year": "1996",
+      "preview": {
+        "path": "work/previews/c3af62269d62493c8cbbe18bfe28bfcf0f1fbdcbcfa7223f0027e703861bb06f.png",
+        "kind": "snap",
+        "origin": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/701bce96b276cabee65970b57d8aa00926f692bc/Named_Snaps/The%20King%20of%20Fighters%20%2796%20%28NGM-214%29.png",
+        "width": 304,
+        "height": 224
+      }
+    },
+    {
+      "source": "kof97.zip",
+      "title": "The King of Fighters '97 (set 1)",
+      "driver": "kof97",
+      "year": "1997",
+      "preview": {
+        "path": "work/previews/d98205ba980216c3e7c1c977e8e7bdd886bcb3a8ea8f6a45d78162f020bba95e.png",
+        "kind": "snap",
+        "origin": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/701bce96b276cabee65970b57d8aa00926f692bc/Named_Snaps/The%20King%20of%20Fighters%20%2797%20%28NGM-2320%29.png",
+        "width": 304,
+        "height": 224
+      }
+    },
+    {
+      "source": "kof97plus.zip",
+      "title": "The King of Fighters '97 Plus (bootleg)",
+      "driver": "kof97pls",
+      "year": "1997",
+      "preview": {
+        "path": "work/previews/e89865cb66d7ed7ce922b7d5c8f2bea276a958107fa3e44b4ca84c08a9f126cc.png",
+        "kind": "snap",
+        "origin": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/701bce96b276cabee65970b57d8aa00926f692bc/Named_Snaps/The%20King%20of%20Fighters%20%2797%20Plus%20%28bootleg%29.png",
+        "width": 304,
+        "height": 224
+      }
+    },
+    {
+      "source": "kof97pluss2.zip",
+      "title": "The King of Fighters '97 (set 1)",
+      "driver": "kof97",
+      "year": "1997",
+      "preview": {
+        "path": "work/previews/d98205ba980216c3e7c1c977e8e7bdd886bcb3a8ea8f6a45d78162f020bba95e.png",
+        "kind": "snap",
+        "origin": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/701bce96b276cabee65970b57d8aa00926f692bc/Named_Snaps/The%20King%20of%20Fighters%20%2797%20%28NGM-2320%29.png",
+        "width": 304,
+        "height": 224
+      }
+    },
+    {
+      "source": "kof98.zip",
+      "title": "The King of Fighters '98 - The Slugfest - King of Fighters '98 / Dream Match Never Ends (Decrypted)",
+      "driver": "kof98n",
+      "year": "1998",
+      "preview": {
+        "path": "work/previews/0fc40b6b3bf4dc6aca993a745da2bf3c545307eb3edbe26f762fff741bb90748.png",
+        "kind": "snap",
+        "origin": "https://raw.githubusercontent.com/libretro-thumbnails/MAME/98a416763471b2325914712aec42b9fe7cf5d37b/Named_Snaps/The%20King%20of%20Fighters%20%2798%20-%20The%20Slugfest%20-%20King%20of%20Fighters%20%2798%20_%20Dream%20Match%20Never%20Ends%20%28Decrypted%29.png",
+        "width": 320,
+        "height": 224
+      }
+    },
+    {
+      "source": "kof99.zip",
+      "title": "The King of Fighters '99 - Millennium Battle (Fully Decrypted)",
+      "driver": "kof99fd",
+      "year": "1999",
+      "preview": {
+        "path": "work/previews/6987daf2b6c61ef1766ce7f4da459db7e98cd997f4a785029c92a9b4650237b9.png",
+        "kind": "snap",
+        "origin": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/701bce96b276cabee65970b57d8aa00926f692bc/Named_Snaps/The%20King%20of%20Fighters%20%2799%20-%20Millennium%20Battle%20%28Fully%20Decrypted%29.png",
+        "width": 304,
+        "height": 224
+      }
+    },
+    {
+      "source": "kofspecial2004.zip",
+      "title": "The King of Fighters Special Edition 2004 (bootleg of The King of Fighters 2002)",
+      "driver": "kof2k4se",
+      "year": "2004",
+      "preview": {
+        "path": "work/previews/140e24c57a9acc0e10f2f7ab7930e7a4c0e22da065e28f78a7ddcdc6d94fd722.png",
+        "kind": "snap",
+        "origin": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/701bce96b276cabee65970b57d8aa00926f692bc/Named_Snaps/The%20King%20of%20Fighters%20Special%20Edition%202004%20%28The%20King%20of%20Fighters%202002%20bootleg%29.png",
+        "width": 320,
+        "height": 224
+      }
+    },
+    {
+      "source": "kofspecial2004plus.zip",
+      "title": "The King of Fighters Special Edition 2004 Plus (bootleg)",
+      "driver": "kf2k4pls",
+      "year": "2004",
+      "preview": {
+        "path": "work/previews/920f6ffb50b1e24df7666f67f170d44ab80131fbd1829af3bb886cddb9d8d8c4.png",
+        "kind": "snap",
+        "origin": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/701bce96b276cabee65970b57d8aa00926f692bc/Named_Snaps/The%20King%20of%20Fighters%20Special%20Edition%202004%20Plus%20%28bootleg%29.png",
+        "width": 304,
+        "height": 224
+      }
+    },
+    {
+      "source": "lansquenet2004.zip",
+      "title": "Lansquenet 2004 (bootleg of Shock Troopers - 2nd Squad)",
+      "driver": "lans2004",
+      "year": "1998",
+      "preview": {
+        "path": "work/previews/c8286d4c758f0df8f785a76598371ef5226c275ac65801839fae1a923d98f594.png",
+        "kind": "snap",
+        "origin": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/701bce96b276cabee65970b57d8aa00926f692bc/Named_Snaps/Lansquenet%202004%20%28bootleg%20of%20Shock%20Troopers%20-%202nd%20Squad%29.png",
+        "width": 304,
+        "height": 224
+      }
+    },
+    {
+      "source": "lastresort.zip",
+      "title": "Last Resort",
+      "driver": "lresort",
+      "year": "1992",
+      "preview": {
+        "path": "work/previews/2e85e65598360e068b0419364d0e6445fb40951d4409c0c0473ac715ca0ae7aa.png",
+        "kind": "snap",
+        "origin": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/701bce96b276cabee65970b57d8aa00926f692bc/Named_Snaps/Last%20Resort.png",
+        "width": 304,
+        "height": 224
+      }
+    },
+    {
+      "source": "leaguebowling.zip",
+      "title": "League Bowling (NGM-019 ~ NGH-019)",
+      "driver": "lbowling",
+      "year": "1990",
+      "preview": {
+        "path": "work/previews/2954e632d4170ec5fce13476ce198887bbc5e37734f464f84995cbde42c27444.png",
+        "kind": "snap",
+        "origin": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/701bce96b276cabee65970b57d8aa00926f692bc/Named_Snaps/League%20Bowling%20%28NGM-019%29%28NGH-019%29.png",
+        "width": 304,
+        "height": 224
+      }
+    },
+    {
+      "source": "legendofsuccessjoe.zip",
+      "title": "Legend of Success Joe / Ashita no Joe Densetsu",
+      "driver": "legendos",
+      "year": "1991",
+      "preview": {
+        "path": "work/previews/f2f2de606d683cad6c2690e7097ab0c1a02d1dd74f9f6009df1ab7a0b7259e60.png",
+        "kind": "snap",
+        "origin": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/701bce96b276cabee65970b57d8aa00926f692bc/Named_Snaps/Legend%20of%20Success%20Joe%20_%20Ashitano%20Joe%20Densetsu.png",
+        "width": 304,
+        "height": 224
+      }
+    },
+    {
+      "source": "magicaldrop2.zip",
+      "title": "Magical Drop II",
+      "driver": "magdrop2",
+      "year": "1996",
+      "preview": {
+        "path": "work/previews/9d83524f80c0a6bdd99c89a505352c4915e9bc14d6fb8e43258bf23978ccba77.png",
+        "kind": "snap",
+        "origin": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/701bce96b276cabee65970b57d8aa00926f692bc/Named_Snaps/Magical%20Drop%20II.png",
+        "width": 304,
+        "height": 224
+      }
+    },
+    {
+      "source": "magicaldrop3.zip",
+      "title": "Magical Drop III",
+      "driver": "magdrop3",
+      "year": "1997",
+      "preview": {
+        "path": "work/previews/a8637eb22ebfed599ff8205d4b6e2174d06851c30eac60753a4ca3e2fb9e34f0.png",
+        "kind": "snap",
+        "origin": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/701bce96b276cabee65970b57d8aa00926f692bc/Named_Snaps/Magical%20Drop%20III.png",
+        "width": 304,
+        "height": 224
+      }
+    },
+    {
+      "source": "magicianlord.zip",
+      "title": "Magician Lord (NGM-005)",
+      "driver": "maglord",
+      "year": "1990",
+      "preview": {
+        "path": "work/previews/298a64bc28a9c05068992c9690a0622de63b368f62242b68d34d3e0380a6ed1b.png",
+        "kind": "snap",
+        "origin": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/701bce96b276cabee65970b57d8aa00926f692bc/Named_Snaps/Magician%20Lord%20%28NGM-005%29.png",
+        "width": 320,
+        "height": 224
+      }
+    },
+    {
+      "source": "mahjongkyoretsuden.zip",
+      "title": "Mahjong Kyo Retsuden (NGM-004 ~ NGH-004)",
+      "driver": "mahretsu",
+      "year": "1990",
+      "preview": {
+        "path": "work/previews/8e6bd84e5c3f988c35f9d2936d7f0f1fdca857aed9ca4b83d256255318e2c52f.png",
+        "kind": "snap",
+        "origin": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/701bce96b276cabee65970b57d8aa00926f692bc/Named_Snaps/Mahjong%20Kyo%20Retsuden%20%28NGM-004%29%28NGH-004%29.png",
+        "width": 320,
+        "height": 224
+      }
+    },
+    {
+      "source": "marukosdeluxequiz.zip",
+      "title": "Chibi Marukochan Deluxe Quiz",
+      "driver": "marukodq",
+      "year": "1995",
+      "preview": {
+        "path": "work/previews/07560b7f6818bc249128965953ab8595a074dd5e7a60e425cccb09052ec7212d.png",
+        "kind": "snap",
+        "origin": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/701bce96b276cabee65970b57d8aa00926f692bc/Named_Snaps/Chibi%20Marukochan%20Deluxe%20Quiz.png",
+        "width": 320,
+        "height": 224
+      }
+    },
+    {
+      "source": "metalslug1.zip",
+      "title": "Metal Slug - Super Vehicle-001",
+      "driver": "mslug",
+      "year": "1996",
+      "preview": {
+        "path": "work/previews/725ec26c074eab9331058f54f9007d588ddb88725e36146d40b6669bec985a90.png",
+        "kind": "snap",
+        "origin": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/701bce96b276cabee65970b57d8aa00926f692bc/Named_Snaps/Metal%20Slug%20-%20Super%20Vehicle-001.png",
+        "width": 304,
+        "height": 224
+      }
+    },
+    {
+      "source": "metalslug2.zip",
+      "title": "Metal Slug 2 - Super Vehicle-001-II",
+      "driver": "mslug2",
+      "year": "1998",
+      "preview": {
+        "path": "work/previews/290d2bff6353d6c7d4d2f821f1c4ee118f8b6a1d0273a49dc23b408bd3558bc6.png",
+        "kind": "snap",
+        "origin": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/701bce96b276cabee65970b57d8aa00926f692bc/Named_Snaps/Metal%20Slug%202%20-%20Super%20Vehicle-001_II%20%28NGM-2410%20~%20NGH-2410%29.png",
+        "width": 304,
+        "height": 224
+      }
+    },
+    {
+      "source": "metalslug3.zip",
+      "title": "Metal Slug 3 (NGM-2560)",
+      "driver": "mslug3",
+      "year": "2000",
+      "preview": {
+        "path": "work/previews/2c50a874f922e374d89bd7e2ded3602f0a95a9637bc7e15060c02d253807af5a.png",
+        "kind": "snap",
+        "origin": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/701bce96b276cabee65970b57d8aa00926f692bc/Named_Snaps/Metal%20Slug%203%20%28NGM-2560%29.png",
+        "width": 304,
+        "height": 224
+      }
+    },
+    {
+      "source": "metalslug4.zip",
+      "title": "Metal Slug 4 (NGM-2630)",
+      "driver": "mslug4",
+      "year": "2002",
+      "preview": {
+        "path": "work/previews/bdeb1b343b4a8fe27c87ba61ac9fa349321288f9d851706cc09317fcd1f2f11e.png",
+        "kind": "snap",
+        "origin": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/701bce96b276cabee65970b57d8aa00926f692bc/Named_Snaps/Metal%20Slug%204%20%28NGM-2630%29.png",
+        "width": 304,
+        "height": 224
+      }
+    },
+    {
+      "source": "metalslug4plus.zip",
+      "title": "Metal Slug 4 Plus (bootleg)",
+      "driver": "ms4plus",
+      "year": "2002",
+      "preview": {
+        "path": "work/previews/6a4d7af7492636a596cc9c15a208f0ab76e8f59e89d216a689b74c070f5ddc2d.png",
+        "kind": "snap",
+        "origin": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/701bce96b276cabee65970b57d8aa00926f692bc/Named_Snaps/Metal%20Slug%204%20Plus%20%28bootleg%29.png",
+        "width": 304,
+        "height": 224
+      }
+    },
+    {
+      "source": "metalslug5.zip",
+      "title": "Metal Slug 5 (NGM-2680)",
+      "driver": "mslug5",
+      "year": "2003",
+      "preview": {
+        "path": "work/previews/b6f64f7b2eafba5f2b9402fe2e6d9d713e54859ec538fe28245fe8d74cc469c4.png",
+        "kind": "snap",
+        "origin": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/701bce96b276cabee65970b57d8aa00926f692bc/Named_Snaps/Metal%20Slug%205%20%28NGM-2680%29.png",
+        "width": 304,
+        "height": 224
+      }
+    },
+    {
+      "source": "metalslug5plus.zip",
+      "title": "Metal Slug 5 Plus (bootleg)",
+      "driver": "ms5plus",
+      "year": "2003",
+      "preview": {
+        "path": "work/previews/8543d7afbca8ea8624e0cee606b668540cd736a90b113d9fd458c084c63cfd84.png",
+        "kind": "snap",
+        "origin": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/701bce96b276cabee65970b57d8aa00926f692bc/Named_Snaps/Metal%20Slug%205%20Plus%20%28bootleg%29.png",
+        "width": 304,
+        "height": 224
+      }
+    },
+    {
+      "source": "metalslugx.zip",
+      "title": "Metal Slug X - Super Vehicle-001 (NGM-2500 ~ NGH-2500)",
+      "driver": "mslugx",
+      "year": "1999",
+      "preview": {
+        "path": "work/previews/3a9724dad05ae74ad93877c13ab2225143ed107e73f34222285bb65379b124df.png",
+        "kind": "snap",
+        "origin": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/701bce96b276cabee65970b57d8aa00926f692bc/Named_Snaps/Metal%20Slug%20X%20-%20Super%20Vehicle-001%20%28NGM-2500%29%28NGH-2500%29.png",
+        "width": 320,
+        "height": 224
+      }
+    },
+    {
+      "source": "minnasanookagesa.zip",
+      "title": "Minasan no Okagesamadesu! Dai Sugoroku Taikai (MOM-001 ~ MOH-001)",
+      "driver": "minasan",
+      "year": "1990",
+      "preview": {
+        "path": "work/previews/c002a61294b04f31a3cc7a0c276f107c2ef20e9b581fcb90a047c737aaff776b.png",
+        "kind": "snap",
+        "origin": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/701bce96b276cabee65970b57d8aa00926f692bc/Named_Snaps/Minasanno%20Okagesamadesu%21%20Daisugorokutaikai%20%28MOM-001%29%28MOH-001%29.png",
+        "width": 320,
+        "height": 224
+      }
+    },
+    {
+      "source": "moneyidolexchanger.zip",
+      "title": "Money Puzzle Exchanger / Money Idol Exchanger",
+      "driver": "miexchng",
+      "year": "1997",
+      "preview": {
+        "path": "work/previews/b609c83e40e66e5725c23d28eb75c49970ca35df188e585475b5180a42faa6ae.png",
+        "kind": "snap",
+        "origin": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/701bce96b276cabee65970b57d8aa00926f692bc/Named_Snaps/Money%20Puzzle%20Exchanger%20_%20Money%20Idol%20Exchanger.png",
+        "width": 304,
+        "height": 224
+      }
+    },
+    {
+      "source": "mutationnation.zip",
+      "title": "Mutation Nation (NGM-014 ~ NGH-014)",
+      "driver": "mutnat",
+      "year": "1992",
+      "preview": {
+        "path": "work/previews/fc83d3c63359d2f856ac5d47d55c01793b7efaea16704207a402948ac786faa2.png",
+        "kind": "snap",
+        "origin": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/701bce96b276cabee65970b57d8aa00926f692bc/Named_Snaps/Mutation%20Nation%20%28NGM-014%29%28NGH-014%29.png",
+        "width": 320,
+        "height": 224
+      }
+    },
+    {
+      "source": "nam1975.zip",
+      "title": "NAM-1975 (NGM-001 ~ NGH-001)",
+      "driver": "nam1975",
+      "year": "1990",
+      "preview": {
+        "path": "work/previews/ebdc6ca13634b8a9c575be4e1e7dc430c2032cba873d9a6a60a2b429ef1239cf.png",
+        "kind": "snap",
+        "origin": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/701bce96b276cabee65970b57d8aa00926f692bc/Named_Snaps/NAM-1975%20%28NGM-001%29%28NGH-001%29.png",
+        "width": 320,
+        "height": 224
+      }
+    },
+    {
+      "source": "neobomberman.zip",
+      "title": "Neo Bomberman",
+      "driver": "neobombe",
+      "year": "1997",
+      "preview": {
+        "path": "work/previews/b9a50387aa3ffedbaec5f865f7b9db2e44c22d34247c03fb2b2ac62fa7e70ae8.png",
+        "kind": "snap",
+        "origin": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/701bce96b276cabee65970b57d8aa00926f692bc/Named_Snaps/Neo%20Bomberman.png",
+        "width": 304,
+        "height": 224
+      }
+    },
+    {
+      "source": "neodriftout.zip",
+      "title": "Neo Drift Out - New Technology",
+      "driver": "neodrift",
+      "year": "1996",
+      "preview": {
+        "path": "work/previews/4f9c95bf5f338251915b69c34ee54694e0ffe7d838391ee662fd0d8c801e3245.png",
+        "kind": "snap",
+        "origin": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/701bce96b276cabee65970b57d8aa00926f692bc/Named_Snaps/Neo%20Drift%20Out%20-%20New%20Technology.png",
+        "width": 304,
+        "height": 224
+      }
+    },
+    {
+      "source": "neogeocup98.zip",
+      "title": "Neo-Geo Cup '98 - The Road to the Victory",
+      "driver": "neocup98",
+      "year": "1998",
+      "preview": {
+        "path": "work/previews/a478d3dec139674c8d34bfcecb95206d43bc19e1cc9ec1253abf3a93549ffa19.png",
+        "kind": "snap",
+        "origin": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/701bce96b276cabee65970b57d8aa00926f692bc/Named_Snaps/Neo-Geo%20Cup%20%2798%20-%20The%20Road%20to%20the%20Victory.png",
+        "width": 320,
+        "height": 224
+      }
+    },
+    {
+      "source": "neomr.do.zip",
+      "title": "Neo Mr. Do!",
+      "driver": "neomrdo",
+      "year": "1996",
+      "preview": {
+        "path": "work/previews/4bb12b47599c91a175493aec5a3fdda05a6bb83e316845ef4d8be8161e5f6485.png",
+        "kind": "snap",
+        "origin": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/701bce96b276cabee65970b57d8aa00926f692bc/Named_Snaps/Neo%20Mr.%20Do%21.png",
+        "width": 304,
+        "height": 224
+      }
+    },
+    {
+      "source": "neonopanepon.zip",
+      "title": "Neo No Panepon (HB, beta)",
+      "driver": "neonopon",
+      "year": "20??",
+      "preview": {
+        "path": "work/previews/7403cb2b1bd3b7c091845c056e1dd3091f7231956ff776e945e0313d359978ff.png",
+        "kind": "snap",
+        "origin": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/701bce96b276cabee65970b57d8aa00926f692bc/Named_Snaps/Neo%20No%20Panepon%20%28HB%2C%20beta%29.png",
+        "width": 304,
+        "height": 224
+      }
+    },
+    {
+      "source": "neopong.zip",
+      "title": "Neo Pong (HB, v1.1)",
+      "driver": "neopong",
+      "year": "2002",
+      "preview": {
+        "path": "work/previews/d8e6fa1dd7aa01d38916bc7182c4bfccf615b8da3465df4dd556cc2662b5d191.png",
+        "kind": "snap",
+        "origin": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/701bce96b276cabee65970b57d8aa00926f692bc/Named_Snaps/Neo%20Pong%20%28HB%2C%20v1.1%29.png",
+        "width": 304,
+        "height": 224
+      }
+    },
+    {
+      "source": "neoturfmasters.zip",
+      "title": "Neo Turf Masters / Big Tournament Golf",
+      "driver": "turfmast",
+      "year": "1996",
+      "preview": {
+        "path": "work/previews/b75a5aa26885a0297a0bbbbde5771fc4af58d58f57df6a3d375b773a128c0970.png",
+        "kind": "snap",
+        "origin": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/701bce96b276cabee65970b57d8aa00926f692bc/Named_Snaps/Neo%20Turf%20Masters%20_%20Big%20Tournament%20Golf.png",
+        "width": 304,
+        "height": 224
+      }
+    },
+    {
+      "source": "nightmareinthedark.zip",
+      "title": "Nightmare in the Dark",
+      "driver": "nitd",
+      "year": "2000",
+      "preview": {
+        "path": "work/previews/711ece087c5e87fd8f2faaa37c1618c2cbf1d4222309eee53c4e3a986348e136.png",
+        "kind": "snap",
+        "origin": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/701bce96b276cabee65970b57d8aa00926f692bc/Named_Snaps/Nightmare%20in%20the%20Dark.png",
+        "width": 304,
+        "height": 224
+      }
+    },
+    {
+      "source": "ninjacombat.zip",
+      "title": "Ninja Combat (NGM-009)",
+      "driver": "ncombat",
+      "year": "1990",
+      "preview": {
+        "path": "work/previews/b36b0195653759c0a3e018663c5a1a6b0eef1199af42738cc90370f112edd3b7.png",
+        "kind": "snap",
+        "origin": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/701bce96b276cabee65970b57d8aa00926f692bc/Named_Snaps/Ninja%20Combat%20%28NGM-009%29.png",
+        "width": 304,
+        "height": 224
+      }
+    },
+    {
+      "source": "ninjacommando.zip",
+      "title": "Ninja Commando",
+      "driver": "ncommand",
+      "year": "1992",
+      "preview": {
+        "path": "work/previews/fc9c2b3ea5e00f18405cd19cadb96b52461f05754b343736740f6c013600aadd.png",
+        "kind": "snap",
+        "origin": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/701bce96b276cabee65970b57d8aa00926f692bc/Named_Snaps/Ninja%20Commando.png",
+        "width": 304,
+        "height": 224
+      }
+    },
+    {
+      "source": "ninjamasters.zip",
+      "title": "Ninja Master's - Haoh-ninpo-cho",
+      "driver": "ninjamas",
+      "year": "1996",
+      "preview": {
+        "path": "work/previews/c62e4a1d1b15ec79e27cd456854f4b97a86629918089e3356496295c13c18e16.png",
+        "kind": "snap",
+        "origin": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/701bce96b276cabee65970b57d8aa00926f692bc/Named_Snaps/Ninja%20Master%27s%20-%20Haoh-ninpo-cho.png",
+        "width": 320,
+        "height": 224
+      }
+    },
+    {
+      "source": "overtop.zip",
+      "title": "Over Top",
+      "driver": "overtop",
+      "year": "1996",
+      "preview": {
+        "path": "work/previews/dd0f82d182994bdda943e3e485cdd03d9e0530c52433aefafefdec553ed1cd74.png",
+        "kind": "snap",
+        "origin": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/701bce96b276cabee65970b57d8aa00926f692bc/Named_Snaps/Over%20Top.png",
+        "width": 304,
+        "height": 224
+      }
+    },
+    {
+      "source": "panicbomber.zip",
+      "title": "Panic Bomber",
+      "driver": "panicbom",
+      "year": "1994",
+      "preview": {
+        "path": "work/previews/4624d2c7666ec57f05bb19a75577ff16cc7b952d8f9bee4a055c65c73b82e646.png",
+        "kind": "snap",
+        "origin": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/701bce96b276cabee65970b57d8aa00926f692bc/Named_Snaps/Panic%20Bomber.png",
+        "width": 304,
+        "height": 224
+      }
+    },
+    {
+      "source": "pleasuregoal.zip",
+      "title": "Pleasure Goal / Futsal - 5 on 5 Mini Soccer",
+      "driver": "pgoal",
+      "year": "1996",
+      "preview": {
+        "path": "work/previews/0ce8d7b16c98b811dc4f0f48dfbd228d926ecdd76957973ef79782e3fc65eee6.png",
+        "kind": "snap",
+        "origin": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/701bce96b276cabee65970b57d8aa00926f692bc/Named_Snaps/Pleasure%20Goal%20_%20Futsal%20-%205%20on%205%20Mini%20Soccer%20%28NGM-219%29.png",
+        "width": 304,
+        "height": 224
+      }
+    },
+    {
+      "source": "pochi&nyaa.zip",
+      "title": "Pochi and Nyaa (Ver 2.02)",
+      "driver": "pnyaa",
+      "year": "2003",
+      "preview": {
+        "path": "work/previews/b51c7f7771989180ce9df6fb57df084446ff76ef4f160648c91880febe3f2b6e.png",
+        "kind": "snap",
+        "origin": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/701bce96b276cabee65970b57d8aa00926f692bc/Named_Snaps/Pochi%20and%20Nyaa%20%28Ver%202.02%29.png",
+        "width": 304,
+        "height": 224
+      }
+    },
+    {
+      "source": "pokernight.zip",
+      "title": "Poker Night (HB)",
+      "driver": "poknight",
+      "year": "199?",
+      "preview": {
+        "path": "work/previews/526f5769e428c12e28a0f046a790cb725faf551008b41cea2176b893b625ada3.png",
+        "kind": "snap",
+        "origin": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/701bce96b276cabee65970b57d8aa00926f692bc/Named_Snaps/Poker%20Night%20%28HB%29.png",
+        "width": 304,
+        "height": 224
+      }
+    },
+    {
+      "source": "popnbounce.zip",
+      "title": "Pop 'n Bounce / Gapporin",
+      "driver": "popbounc",
+      "year": "1997",
+      "preview": {
+        "path": "work/previews/d77e210a1ad170c5df5912d4b29a7ce9fd80cb8a5a21e6cd1ceb518ef2d0a09d.png",
+        "kind": "snap",
+        "origin": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/701bce96b276cabee65970b57d8aa00926f692bc/Named_Snaps/Pop%20%27n%20Bounce%20_%20Gapporin.png",
+        "width": 304,
+        "height": 224
+      }
+    },
+    {
+      "source": "powerinstinctmatrimelee.zip",
+      "title": "Matrimelee / Shin Gouketsuji Ichizoku Toukon (NGM-2660 ~ NGH-2660)",
+      "driver": "matrim",
+      "year": "2003",
+      "preview": {
+        "path": "work/previews/c3b4abe9a48e1cd7b952dbbcb48543a405d292b43876b2ca326c92c159186f3e.png",
+        "kind": "snap",
+        "origin": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/701bce96b276cabee65970b57d8aa00926f692bc/Named_Snaps/Matrimelee%20_%20Shin%20Gouketsuji%20Ichizoku%20Toukon%20%28NGM-2660%20~%20NGH-2660%29.png",
+        "width": 320,
+        "height": 224
+      }
+    },
+    {
+      "source": "powerspikes2.zip",
+      "title": "Power Spikes II (NGM-068)",
+      "driver": "pspikes2",
+      "year": "1994",
+      "preview": {
+        "path": "work/previews/2942ab2109466765ae7143d086b70eeeafc61f13008044b90954d8e9ba56f6ab.png",
+        "kind": "snap",
+        "origin": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/701bce96b276cabee65970b57d8aa00926f692bc/Named_Snaps/Power%20Spikes%20II%20%28NGM-068%29.png",
+        "width": 320,
+        "height": 224
+      }
+    },
+    {
+      "source": "prehistoricisle2.zip",
+      "title": "Prehistoric Isle 2",
+      "driver": "preisle2",
+      "year": "1999",
+      "preview": {
+        "path": "work/previews/b39f0fff32d3f8edf49ca9bbc2670e96dbdd5e60e33ce0935d2255bc722b599b.png",
+        "kind": "snap",
+        "origin": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/701bce96b276cabee65970b57d8aa00926f692bc/Named_Snaps/Prehistoric%20Isle%202.png",
+        "width": 304,
+        "height": 224
+      }
+    },
+    {
+      "source": "pulstar.zip",
+      "title": "Pulstar",
+      "driver": "pulstar",
+      "year": "1995",
+      "preview": {
+        "path": "work/previews/130aac45db6a675ac11ef08a763babece8bb5a3f4e5bcd38081bbba1cf05798f.png",
+        "kind": "snap",
+        "origin": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/701bce96b276cabee65970b57d8aa00926f692bc/Named_Snaps/Pulstar.png",
+        "width": 320,
+        "height": 224
+      }
+    },
+    {
+      "source": "puzzlebobble1.zip",
+      "title": "Puzzle Bobble / Bust-A-Move (Neo-Geo) (set 1)",
+      "driver": "pbobblen",
+      "year": "1994",
+      "preview": {
+        "path": "work/previews/c5a599d6deb2fab96e82cb9f334266c3b84e71eab77821fb5b4eef279aede464.png",
+        "kind": "snap",
+        "origin": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/701bce96b276cabee65970b57d8aa00926f692bc/Named_Snaps/Puzzle%20Bobble%20_%20Bust-A-Move%20%28Neo-Geo%2C%20NGM-083%29.png",
+        "width": 320,
+        "height": 224
+      }
+    },
+    {
+      "source": "puzzlebobble2.zip",
+      "title": "Puzzle Bobble 2 / Bust-A-Move Again (Neo-Geo)",
+      "driver": "pbobbl2n",
+      "year": "1999",
+      "preview": {
+        "path": "work/previews/779141ea278d33bd1b7d04f1182ec8a4d7097d4982b2899c4812f471b5455dc5.png",
+        "kind": "snap",
+        "origin": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/701bce96b276cabee65970b57d8aa00926f692bc/Named_Snaps/Puzzle%20Bobble%202%20_%20Bust-A-Move%20Again%20%28Neo-Geo%29.png",
+        "width": 304,
+        "height": 224
+      }
+    },
+    {
+      "source": "puzzled.zip",
+      "title": "Puzzled / Joy Joy Kid (NGM-021 ~ NGH-021)",
+      "driver": "joyjoy",
+      "year": "1990",
+      "preview": {
+        "path": "work/previews/d1024c3a0d8fa865817270bf1465d82e0527fb3e95adef579800b83ac6845be0.png",
+        "kind": "snap",
+        "origin": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/701bce96b276cabee65970b57d8aa00926f692bc/Named_Snaps/Puzzled%20_%20Joy%20Joy%20Kid%20%28NGM-021%29%28NGH-021%29.png",
+        "width": 320,
+        "height": 224
+      }
+    },
+    {
+      "source": "puzzledepon.zip",
+      "title": "Puzzle De Pon!",
+      "driver": "puzzledp",
+      "year": "1995",
+      "preview": {
+        "path": "work/previews/6f44d76987162894b7fc3415dcad797aa91730f37b6e9e0c73bd9217e989dcb1.png",
+        "kind": "snap",
+        "origin": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/701bce96b276cabee65970b57d8aa00926f692bc/Named_Snaps/Puzzle%20De%20Pon%21.png",
+        "width": 304,
+        "height": 224
+      }
+    },
+    {
+      "source": "puzzledeponr.zip",
+      "title": "Puzzle De Pon! R!",
+      "driver": "puzzldpr",
+      "year": "1997",
+      "preview": {
+        "path": "work/previews/de7289d75c97abcd36049c8cc9f44e01af0446b18a1fea96bbcb669c3c1bde70.png",
+        "kind": "snap",
+        "origin": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/701bce96b276cabee65970b57d8aa00926f692bc/Named_Snaps/Puzzle%20De%20Pon%21%20R%21.png",
+        "width": 304,
+        "height": 224
+      }
+    },
+    {
+      "source": "quizdaisousasen1.zip",
+      "title": "Quiz Daisousa Sen - The Last Count Down (NGM-023 ~ NGH-023)",
+      "driver": "quizdais",
+      "year": "1991",
+      "preview": {
+        "path": "work/previews/920c0b9dec29dbad662ad7e0a94154d3021223c2f5401b16e5dc258d70fff85a.png",
+        "kind": "snap",
+        "origin": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/701bce96b276cabee65970b57d8aa00926f692bc/Named_Snaps/Quiz%20Daisousa%20Sen%20-%20The%20Last%20Count%20Down%20%28NGM-023%29%28NGH-023%29.png",
+        "width": 320,
+        "height": 224
+      }
+    },
+    {
+      "source": "quizdaisousasen2.zip",
+      "title": "Quiz Meitantei Neo & Geo - Quiz Daisousa Sen part 2 (NGM-042 ~ NGH-042)",
+      "driver": "quizdai2",
+      "year": "1992",
+      "preview": {
+        "path": "work/previews/2d563e0cec6143b962fb8e929a4115330792d34b31a73e0513d36243baae14e0.png",
+        "kind": "snap",
+        "origin": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/701bce96b276cabee65970b57d8aa00926f692bc/Named_Snaps/Quiz%20Meitantei%20Neo%20_%20Geo%20-%20Quiz%20Daisousa%20Sen%20part%202%20%28NGM-042%29%28NGH-042%29.png",
+        "width": 320,
+        "height": 224
+      }
+    },
+    {
+      "source": "quizkingoffighters.zip",
+      "title": "Quiz King of Fighters",
+      "driver": "quizkof",
+      "year": "1995",
+      "preview": {
+        "path": "work/previews/d1be743a1a597d5e35055bf05754ee8c0c4cf8b96430e68e635a10eb198fb709.png",
+        "kind": "snap",
+        "origin": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/701bce96b276cabee65970b57d8aa00926f692bc/Named_Snaps/Quiz%20King%20of%20Fighters%20%28SAM-080%29%28SAH-080%29.png",
+        "width": 320,
+        "height": 224
+      }
+    },
+    {
+      "source": "rageofthedragons.zip",
+      "title": "Rage of the Dragons (NGM-2640?)",
+      "driver": "rotd",
+      "year": "2002",
+      "preview": {
+        "path": "work/previews/bd04ef043160e6dd435ab4fa903e2cc5c48a60789a704eceaa7ec73a9d3019c0.png",
+        "kind": "snap",
+        "origin": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/701bce96b276cabee65970b57d8aa00926f692bc/Named_Snaps/Rage%20of%20the%20Dragons%20%28NGM-2640_%29.png",
+        "width": 320,
+        "height": 224
+      }
+    },
+    {
+      "source": "ragnagard.zip",
+      "title": "Ragnagard / Shin-Oh-Ken",
+      "driver": "ragnagrd",
+      "year": "1996",
+      "preview": {
+        "path": "work/previews/6b43c11c54e3ec1fb85bfadc3d417596da2eea6a34295dfde9c6c724abb43254.png",
+        "kind": "snap",
+        "origin": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/701bce96b276cabee65970b57d8aa00926f692bc/Named_Snaps/Ragnagard%20_%20Shin-Oh-Ken.png",
+        "width": 320,
+        "height": 224
+      }
+    },
+    {
+      "source": "realboutfatalfury1.zip",
+      "title": "Real Bout Fatal Fury / Real Bout Garou Densetsu",
+      "driver": "rbff1",
+      "year": "1995",
+      "preview": {
+        "path": "work/previews/26fc7bbfde9611e52c2e2d05dd990ccc87c8db5832d5b10107f7380d97fa4a22.png",
+        "kind": "snap",
+        "origin": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/701bce96b276cabee65970b57d8aa00926f692bc/Named_Snaps/Real%20Bout%20Fatal%20Fury%20_%20Real%20Bout%20Garou%20Densetsu%20%28NGM-095%29%28NGH-095%29.png",
+        "width": 320,
+        "height": 224
+      }
+    },
+    {
+      "source": "realboutfatalfury2.zip",
+      "title": "Real Bout Fatal Fury 2 - The Newcomers / Real Bout Garou Densetsu 2 - The Newcomers (set 1)",
+      "driver": "rbff2",
+      "year": "1998",
+      "preview": {
+        "path": "work/previews/e7be9776a0fe4d9f53cab5e8d05cd1ed79808fd1b46667d2207945338631b2dc.png",
+        "kind": "snap",
+        "origin": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/701bce96b276cabee65970b57d8aa00926f692bc/Named_Snaps/Real%20Bout%20Fatal%20Fury%202%20-%20The%20Newcomers%20_%20Real%20Bout%20Garou%20Densetsu%202%20-%20The%20Newcomers%20%28NGM-2400%29.png",
+        "width": 320,
+        "height": 224
+      }
+    },
+    {
+      "source": "realboutfatalfuryspecial.zip",
+      "title": "Real Bout Fatal Fury Special / Real Bout Garou Densetsu Special",
+      "driver": "rbffspec",
+      "year": "1996",
+      "preview": {
+        "path": "work/previews/786d914eda64d09448c5110f749fc5744af76a8b093fe404c1a3ebcacc7f9f22.png",
+        "kind": "snap",
+        "origin": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/701bce96b276cabee65970b57d8aa00926f692bc/Named_Snaps/Real%20Bout%20Fatal%20Fury%20Special%20_%20Real%20Bout%20Garou%20Densetsu%20Special.png",
+        "width": 320,
+        "height": 224
+      }
+    },
+    {
+      "source": "ridinghero.zip",
+      "title": "Riding Hero (NGM-006 ~ NGH-006)",
+      "driver": "ridhero",
+      "year": "1990",
+      "preview": {
+        "path": "work/previews/64cfdd38289e3160c92b0205da35d47a5dd733089d0d3a27ed9658415af3dcc3.png",
+        "kind": "snap",
+        "origin": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/701bce96b276cabee65970b57d8aa00926f692bc/Named_Snaps/Riding%20Hero%20%28NGM-006%29%28NGH-006%29.png",
+        "width": 320,
+        "height": 224
+      }
+    },
+    {
+      "source": "roboarmy.zip",
+      "title": "Robo Army",
+      "driver": "roboarmy",
+      "year": "1991",
+      "preview": {
+        "path": "work/previews/897368f380adcc19b2078ac5adf76f4d75f4d4943f8fc3f44c0748c2225c8333.png",
+        "kind": "snap",
+        "origin": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/701bce96b276cabee65970b57d8aa00926f692bc/Named_Snaps/Robo%20Army.png",
+        "width": 304,
+        "height": 224
+      }
+    },
+    {
+      "source": "samuraishodown1.zip",
+      "title": "Samurai Shodown / Samurai Spirits",
+      "driver": "samsho",
+      "year": "1993",
+      "preview": {
+        "path": "work/previews/7f0a5634265b633da37eccb56dc140d68f28dcd7f4702bc9ec182f81b1a4f41c.png",
+        "kind": "snap",
+        "origin": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/701bce96b276cabee65970b57d8aa00926f692bc/Named_Snaps/Samurai%20Shodown%20_%20Samurai%20Spirits%20%28NGM-045%29.png",
+        "width": 320,
+        "height": 224
+      }
+    },
+    {
+      "source": "samuraishodown2.zip",
+      "title": "Samurai Shodown II / Shin Samurai Spirits - Haohmaru jigokuhen",
+      "driver": "samsho2",
+      "year": "1994",
+      "preview": {
+        "path": "work/previews/6ed8bd56f8a8d613a3b8cb90d95af6e24377df4601c17c1370c41feb65d57f47.png",
+        "kind": "snap",
+        "origin": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/701bce96b276cabee65970b57d8aa00926f692bc/Named_Snaps/Samurai%20Shodown%20II%20_%20Shin%20Samurai%20Spirits%20-%20Haohmaru%20jigokuhen%20%28NGM-063%29%28NGH-063%29.png",
+        "width": 320,
+        "height": 224
+      }
+    },
+    {
+      "source": "samuraishodown3.zip",
+      "title": "Samurai Shodown III / Samurai Spirits - Zankurou Musouken",
+      "driver": "samsho3",
+      "year": "1995",
+      "preview": {
+        "path": "work/previews/634b338e424a9a8e3f8072c54478c88ea2e2269f7826a2e45038a693e4813172.png",
+        "kind": "snap",
+        "origin": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/701bce96b276cabee65970b57d8aa00926f692bc/Named_Snaps/Samurai%20Shodown%20III%20_%20Samurai%20Spirits%20-%20Zankurou%20Musouken%20%28NGM-087%29.png",
+        "width": 304,
+        "height": 224
+      }
+    },
+    {
+      "source": "samuraishodown4.zip",
+      "title": "Samurai Shodown IV - Amakusa's Revenge / Samurai Spirits - Amakusa Kourin",
+      "driver": "samsho4",
+      "year": "1996",
+      "preview": {
+        "path": "work/previews/1fc432553cc67cb2d8d78152618d3f6a479fccb9929c072e0a57141a90ef461d.png",
+        "kind": "snap",
+        "origin": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/701bce96b276cabee65970b57d8aa00926f692bc/Named_Snaps/Samurai%20Shodown%20IV%20-%20Amakusa%27s%20Revenge%20_%20Samurai%20Spirits%20-%20Amakusa%20Kourin%20%28NGM-222%29%28NGH-222%29.png",
+        "width": 320,
+        "height": 224
+      }
+    },
+    {
+      "source": "samuraishodown5.zip",
+      "title": "Samurai Shodown V / Samurai Spirits Zero (Fully Decrypted)",
+      "driver": "samsh5fd",
+      "year": "2003",
+      "preview": {
+        "path": "work/previews/fc87546bd9c24d0c0515f36d4394becd37e5ac9b570fba0a1e0e8f6a6e2b3ed7.png",
+        "kind": "snap",
+        "origin": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/701bce96b276cabee65970b57d8aa00926f692bc/Named_Snaps/Samurai%20Shodown%20V%20_%20Samurai%20Spirits%20Zero%20%28Fully%20Decrypted%29.png",
+        "width": 304,
+        "height": 224
+      }
+    },
+    {
+      "source": "samuraishodown5special.zip",
+      "title": "Samurai Shodown V Special / Samurai Spirits Zero Special (Fully Decrypted)",
+      "driver": "ss5spfd",
+      "year": "2004",
+      "preview": {
+        "path": "work/previews/c3e76926ee789f148511b876467682b7364461e0203414f3e9139b24a385485f.png",
+        "kind": "snap",
+        "origin": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/701bce96b276cabee65970b57d8aa00926f692bc/Named_Snaps/Samurai%20Shodown%20V%20Special%20_%20Samurai%20Spirits%20Zero%20Special%20%28Fully%20Decrypted%29.png",
+        "width": 304,
+        "height": 224
+      }
+    },
+    {
+      "source": "savagereign.zip",
+      "title": "Savage Reign / Fu'un Mokushiroku - Kakutou Sousei",
+      "driver": "savagere",
+      "year": "1995",
+      "preview": {
+        "path": "work/previews/ad4206076fd4f1888ecc2879b85e0e97e43dea4bc4c27223b4aa5f5353564fb9.png",
+        "kind": "snap",
+        "origin": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/701bce96b276cabee65970b57d8aa00926f692bc/Named_Snaps/Savage%20Reign%20_%20Fu%27un%20Mokushiroku%20-%20Kakutou%20Sousei.png",
+        "width": 304,
+        "height": 224
+      }
+    },
+    {
+      "source": "sengoku1.zip",
+      "title": "Sengoku / Sengoku Denshou (NGM-017 ~ NGH-017)",
+      "driver": "sengoku",
+      "year": "1991",
+      "preview": {
+        "path": "work/previews/0ef45e408d575e69529c17e3c8b1f46ff80a423487c6715b26fbaca9b77c71e9.png",
+        "kind": "snap",
+        "origin": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/701bce96b276cabee65970b57d8aa00926f692bc/Named_Snaps/Sengoku%20_%20Sengoku%20Denshou%20%28NGM-017%29%28NGH-017%29.png",
+        "width": 320,
+        "height": 224
+      }
+    },
+    {
+      "source": "sengoku2.zip",
+      "title": "Sengoku 2 / Sengoku Denshou 2",
+      "driver": "sengoku2",
+      "year": "1993",
+      "preview": {
+        "path": "work/previews/d74d74b1f2300270d5dafc8c5324e1379853a217fe99576606a7e67b04ea0546.png",
+        "kind": "snap",
+        "origin": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/701bce96b276cabee65970b57d8aa00926f692bc/Named_Snaps/Sengoku%202%20_%20Sengoku%20Denshou%202.png",
+        "width": 304,
+        "height": 224
+      }
+    },
+    {
+      "source": "sengoku3.zip",
+      "title": "Sengoku 3 / Sengoku Densho 2001 (set 1)",
+      "driver": "sengoku3",
+      "year": "2001",
+      "preview": {
+        "path": "work/previews/4f95df22e54d2d284481c83be7b7a19d4f6cb8115099a063cade7fb5acf91bdc.png",
+        "kind": "snap",
+        "origin": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/701bce96b276cabee65970b57d8aa00926f692bc/Named_Snaps/Sengoku%203%20_%20Sengoku%20Densho%202001%20%28set%201%29.png",
+        "width": 320,
+        "height": 224
+      }
+    },
+    {
+      "source": "shocktroopers1.zip",
+      "title": "Shock Troopers (set 1)",
+      "driver": "shocktro",
+      "year": "1997",
+      "preview": {
+        "path": "work/previews/07aab215d983f8b186a68020abcf138fe251cfbf7369cd901dda8546fb346e52.png",
+        "kind": "snap",
+        "origin": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/701bce96b276cabee65970b57d8aa00926f692bc/Named_Snaps/Shock%20Troopers%20%28set%201%29.png",
+        "width": 304,
+        "height": 224
+      }
+    },
+    {
+      "source": "shocktroopers2.zip",
+      "title": "Shock Troopers - 2nd Squad",
+      "driver": "shocktr2",
+      "year": "1998",
+      "preview": {
+        "path": "work/previews/faa12209b97a4db231d49d57cb22e9b6736b874f6188c902a0e8839690d7040f.png",
+        "kind": "snap",
+        "origin": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/701bce96b276cabee65970b57d8aa00926f692bc/Named_Snaps/Shock%20Troopers%20-%202nd%20Squad.png",
+        "width": 304,
+        "height": 224
+      }
+    },
+    {
+      "source": "snkvscapcom.zip",
+      "title": "SNK vs. Capcom - SVC Chaos (NGM-2690 ~ NGH-2690)",
+      "driver": "svc",
+      "year": "2003",
+      "preview": {
+        "path": "work/previews/c59afa1ee7d82dce6fd7a047355ad7015ee46c748041708060cefd415c0dc9f4.png",
+        "kind": "snap",
+        "origin": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/701bce96b276cabee65970b57d8aa00926f692bc/Named_Snaps/SNK%20vs.%20Capcom%20-%20SVC%20Chaos%20%28NGM-2690%29%28NGH-2690%29.png",
+        "width": 320,
+        "height": 224
+      }
+    },
+    {
+      "source": "snkvscapcomplus.zip",
+      "title": "SNK vs. Capcom - SVC Chaos Plus (bootleg set 1)",
+      "driver": "svcplus",
+      "year": "2003",
+      "preview": {
+        "path": "work/previews/d8ed818528766dd9884e2b651456f5672d511514ca9dc9f3347809cb4a9eebc5.png",
+        "kind": "snap",
+        "origin": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/701bce96b276cabee65970b57d8aa00926f692bc/Named_Snaps/SNK%20vs.%20Capcom%20-%20SVC%20Chaos%20Plus%20%28bootleg%20set%201%29.png",
+        "width": 304,
+        "height": 224
+      }
+    },
+    {
+      "source": "snkvscapcompluss2.zip",
+      "title": "SNK vs. Capcom - SVC Chaos Plus (bootleg set 2)",
+      "driver": "svcplusa",
+      "year": "2003",
+      "preview": {
+        "path": "work/previews/276235498bd27479b6fb486b59a3a34d5460db07fbbea25449eb6394d9170f73.png",
+        "kind": "snap",
+        "origin": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/701bce96b276cabee65970b57d8aa00926f692bc/Named_Snaps/SNK%20vs.%20Capcom%20-%20SVC%20Chaos%20Plus%20%28bootleg%20set%202%29.png",
+        "width": 304,
+        "height": 224
+      }
+    },
+    {
+      "source": "snkvscapcomsuperplus.zip",
+      "title": "SNK vs. Capcom - SVC Chaos Super Plus (bootleg)",
+      "driver": "svcsplus",
+      "year": "2003",
+      "preview": {
+        "path": "work/previews/841f14fb7e388f55724539d092d12e687ef1b36712f109780936458cc9140720.png",
+        "kind": "snap",
+        "origin": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/701bce96b276cabee65970b57d8aa00926f692bc/Named_Snaps/SNK%20vs.%20Capcom%20-%20SVC%20Chaos%20Super%20Plus%20%28bootleg%29.png",
+        "width": 304,
+        "height": 224
+      }
+    },
+    {
+      "source": "soccerbrawl.zip",
+      "title": "Soccer Brawl (NGM-031)",
+      "driver": "socbrawl",
+      "year": "1991",
+      "preview": {
+        "path": "work/previews/28c2f72d85b8ec89812ea7b5fa1196d29aa3a51a9479f5135297d86621252d17.png",
+        "kind": "snap",
+        "origin": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/701bce96b276cabee65970b57d8aa00926f692bc/Named_Snaps/Soccer%20Brawl%20%28NGM-031%29.png",
+        "width": 304,
+        "height": 224
+      }
+    },
+    {
+      "source": "sonicwings2.zip",
+      "title": "Aero Fighters 2 / Sonic Wings 2",
+      "driver": "sonicwi2",
+      "year": "1994",
+      "preview": {
+        "path": "work/previews/ee473b5a4961879457beb3073dab8d12ba7284b8870baf7f9bdff7deb01f4b02.png",
+        "kind": "snap",
+        "origin": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/701bce96b276cabee65970b57d8aa00926f692bc/Named_Snaps/Aero%20Fighters%202%20_%20Sonic%20Wings%202.png",
+        "width": 320,
+        "height": 224
+      }
+    },
+    {
+      "source": "sonicwings3.zip",
+      "title": "Aero Fighters 3 / Sonic Wings 3",
+      "driver": "sonicwi3",
+      "year": "1995",
+      "preview": {
+        "path": "work/previews/a13de7fbc7c9e2ddd8cfe49945cd2ce71e1d5a78e463a0090ba8709f0a68b7ca.png",
+        "kind": "snap",
+        "origin": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/701bce96b276cabee65970b57d8aa00926f692bc/Named_Snaps/Aero%20Fighters%203%20_%20Sonic%20Wings%203.png",
+        "width": 320,
+        "height": 224
+      }
+    },
+    {
+      "source": "spinmaster.zip",
+      "title": "Spin Master / Miracle Adventure",
+      "driver": "spinmast",
+      "year": "1993",
+      "preview": {
+        "path": "work/previews/a30f9ec42ccec208eafbf6c90160273127b0eb4cd47a673a3bc73d5c1d125bfa.png",
+        "kind": "snap",
+        "origin": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/701bce96b276cabee65970b57d8aa00926f692bc/Named_Snaps/Spin%20Master%20_%20Miracle%20Adventure.png",
+        "width": 304,
+        "height": 224
+      }
+    },
+    {
+      "source": "stakeswinner1.zip",
+      "title": "Stakes Winner / Stakes Winner - GI Kinzen Seiha e no Michi",
+      "driver": "stakwin",
+      "year": "1995",
+      "preview": {
+        "path": "work/previews/731d0c1620b068385ce9c1c4bf10f36b8f8a3d9b13dca8717f30cc149950286b.png",
+        "kind": "snap",
+        "origin": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/701bce96b276cabee65970b57d8aa00926f692bc/Named_Snaps/Stakes%20Winner%20_%20Stakes%20Winner%20-%20GI%20Kinzen%20Seiha%20e%20no%20Michi.png",
+        "width": 320,
+        "height": 224
+      }
+    },
+    {
+      "source": "stakeswinner2.zip",
+      "title": "Stakes Winner 2",
+      "driver": "stakwin2",
+      "year": "1996",
+      "preview": {
+        "path": "work/previews/04a3241d45c666e4fa8b11255f6e6fa741d2680b55b666abf400a7db1ce4eb47.png",
+        "kind": "snap",
+        "origin": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/701bce96b276cabee65970b57d8aa00926f692bc/Named_Snaps/Stakes%20Winner%202.png",
+        "width": 320,
+        "height": 224
+      }
+    },
+    {
+      "source": "streethoop.zip",
+      "title": "Street Hoop / Street Slam / Dunk Dream (DEM-004 ~ DEH-004)",
+      "driver": "strhoop",
+      "year": "1994",
+      "preview": {
+        "path": "work/previews/8ef384882a68695f9376768af925374d1757c94bec62dff0fb54e760452dceb4.png",
+        "kind": "snap",
+        "origin": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/701bce96b276cabee65970b57d8aa00926f692bc/Named_Snaps/Street%20Hoop%20_%20Street%20Slam%20_%20Dunk%20Dream%20%28DEM-004%20~%20DEH-004%29.png",
+        "width": 304,
+        "height": 224
+      }
+    },
+    {
+      "source": "strikers1945plus.zip",
+      "title": "Strikers 1945 Plus",
+      "driver": "s1945p",
+      "year": "1999",
+      "preview": {
+        "path": "work/previews/4698a7ae8b87a56feaed8c702e95ca1a483365cb2348039f4466f5390028d823.png",
+        "kind": "snap",
+        "origin": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/701bce96b276cabee65970b57d8aa00926f692bc/Named_Snaps/Strikers%201945%20Plus.png",
+        "width": 320,
+        "height": 224
+      }
+    },
+    {
+      "source": "superdodgeball.zip",
+      "title": "Super Dodge Ball / Kunio no Nekketsu Toukyuu Densetsu",
+      "driver": "sdodgeb",
+      "year": "1996",
+      "preview": {
+        "path": "work/previews/d80480a93497546d5fe30c24c0a84f2b284b3340eac1ccd96d0079d5e4849e13.png",
+        "kind": "snap",
+        "origin": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/701bce96b276cabee65970b57d8aa00926f692bc/Named_Snaps/Super%20Dodge%20Ball%20_%20Kunio%20no%20Nekketsu%20Toukyuu%20Densetsu.png",
+        "width": 304,
+        "height": 224
+      }
+    },
+    {
+      "source": "supersidekicks1.zip",
+      "title": "Super Sidekicks / Tokuten Ou",
+      "driver": "ssideki",
+      "year": "1992",
+      "preview": {
+        "path": "work/previews/fac1e48a5ec702f9d2504706d1cd2f96c79c476a3879b1777c8a12826984e185.png",
+        "kind": "snap",
+        "origin": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/701bce96b276cabee65970b57d8aa00926f692bc/Named_Snaps/Super%20Sidekicks%20_%20Tokuten%20Ou.png",
+        "width": 304,
+        "height": 224
+      }
+    },
+    {
+      "source": "supersidekicks2.zip",
+      "title": "Super Sidekicks 2 - The World Championship / Tokuten Ou 2 - Real Fight Football",
+      "driver": "ssideki2",
+      "year": "1994",
+      "preview": {
+        "path": "work/previews/7484c6c1697e0da2b892592d0c6cc7ddd5130ef6bf54fbeb6691be894015e28a.png",
+        "kind": "snap",
+        "origin": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/701bce96b276cabee65970b57d8aa00926f692bc/Named_Snaps/Super%20Sidekicks%202%20-%20The%20World%20Championship%20_%20Tokuten%20Ou%202%20-%20real%20fight%20football%20%28NGM-061%29%28NGH-061%29.png",
+        "width": 320,
+        "height": 224
+      }
+    },
+    {
+      "source": "supersidekicks3.zip",
+      "title": "Super Sidekicks 3 - The Next Glory / Tokuten Ou 3 - eikoue no michi",
+      "driver": "ssideki3",
+      "year": "1995",
+      "preview": {
+        "path": "work/previews/53a5db4e09ca5c429698a7d248f840526cf417b5945ef8085fc1d1ff52b75d6e.png",
+        "kind": "snap",
+        "origin": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/701bce96b276cabee65970b57d8aa00926f692bc/Named_Snaps/Super%20Sidekicks%203%20-%20The%20Next%20Glory%20_%20Tokuten%20Ou%203%20-%20eikou%20e%20no%20michi.png",
+        "width": 320,
+        "height": 224
+      }
+    },
+    {
+      "source": "syouginotatsujin.zip",
+      "title": "Shougi no Tatsujin - Master of Shougi",
+      "driver": "moshougi",
+      "year": "1995",
+      "preview": {
+        "path": "work/previews/3c5f864a1f0e7590e6c3979035fc05b6f4babd648165450fc38f2d48d62bfe4b.png",
+        "kind": "snap",
+        "origin": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/701bce96b276cabee65970b57d8aa00926f692bc/Named_Snaps/Shougi%20no%20Tatsujin%20-%20Master%20of%20Shougi.png",
+        "width": 304,
+        "height": 224
+      }
+    },
+    {
+      "source": "tecmoworldsoccer96.zip",
+      "title": "Tecmo World Soccer '96",
+      "driver": "tws96",
+      "year": "1996",
+      "preview": {
+        "path": "work/previews/b8e0ceb2e7a6549c5e49682d2c19d41949ac50e9197038031f75ec4f24c02240.png",
+        "kind": "snap",
+        "origin": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/701bce96b276cabee65970b57d8aa00926f692bc/Named_Snaps/Tecmo%20World%20Soccer%20%2796.png",
+        "width": 304,
+        "height": 224
+      }
+    },
+    {
+      "source": "thelastblade1.zip",
+      "title": "Last Blade / Bakumatsu Roman - Gekka no Kenshi, The (set 1)",
+      "driver": "lastblad",
+      "year": "1997",
+      "preview": {
+        "path": "work/previews/85a8d2821fa25d5668957d852fa4cd2b6c3005b500a32bc35d6c95fdfa0b89d5.png",
+        "kind": "snap",
+        "origin": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/701bce96b276cabee65970b57d8aa00926f692bc/Named_Snaps/The%20Last%20Blade%20_%20Bakumatsu%20Roman%20-%20Gekka%20no%20Kenshi%20%28NGM-2340%29.png",
+        "width": 320,
+        "height": 224
+      }
+    },
+    {
+      "source": "thelastblade2.zip",
+      "title": "Last Blade 2 / Bakumatsu Roman - Dai Ni Maku Gekka no Kenshi, The",
+      "driver": "lastbld2",
+      "year": "1998",
+      "preview": {
+        "path": "work/previews/5259e5b2201fce9f813275e1b6c5d19dce2fbdc0d23c8d1c17d97610786d0015.png",
+        "kind": "snap",
+        "origin": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/701bce96b276cabee65970b57d8aa00926f692bc/Named_Snaps/The%20Last%20Blade%202%20_%20Bakumatsu%20Roman%20-%20Dai%20Ni%20Maku%20Gekka%20no%20Kenshi%20%28NGM-2430%29%28NGH-2430%29.png",
+        "width": 320,
+        "height": 224
+      }
+    },
+    {
+      "source": "thesuperspy.zip",
+      "title": "The Super Spy (NGM-011 ~ NGH-011)",
+      "driver": "superspy",
+      "year": "1990",
+      "preview": {
+        "path": "work/previews/6dcf1f5c2059c13b2d7f8830aff0df1fc80e61f4f45d4f8cc4a329baa63ac19c.png",
+        "kind": "snap",
+        "origin": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/701bce96b276cabee65970b57d8aa00926f692bc/Named_Snaps/The%20Super%20Spy%20%28NGM-011%29%28NGH-011%29.png",
+        "width": 320,
+        "height": 224
+      }
+    },
+    {
+      "source": "theultimate2.zip",
+      "title": "Ultimate 11 - The SNK Football Championship / Tokuten Ou - Honoo no Libero, The",
+      "driver": "ssideki4",
+      "year": "1996",
+      "preview": {
+        "path": "work/previews/15606d33359d8f3779577821415aa6e6257e06d5d96ab1926140eae1832f651c.png",
+        "kind": "snap",
+        "origin": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/701bce96b276cabee65970b57d8aa00926f692bc/Named_Snaps/The%20Ultimate%2011%20-%20The%20SNK%20Football%20Championship%20_%20Tokuten%20Ou%20-%20Honoo%20no%20Libero.png",
+        "width": 320,
+        "height": 224
+      }
+    },
+    {
+      "source": "thrashrally.zip",
+      "title": "Thrash Rally (ALM-003 ~ ALH-003)",
+      "driver": "trally",
+      "year": "1991",
+      "preview": {
+        "path": "work/previews/7ee8fa7a7f9f0da868aad8a30c856c100e5a1ad0d1ca34e097c24eb0949901a2.png",
+        "kind": "snap",
+        "origin": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/701bce96b276cabee65970b57d8aa00926f692bc/Named_Snaps/Thrash%20Rally%20%28ALM-003%29%28ALH-003%29.png",
+        "width": 320,
+        "height": 224
+      }
+    },
+    {
+      "source": "tophunter.zip",
+      "title": "Top Hunter - Roddy and Cathy",
+      "driver": "tophuntr",
+      "year": "1994",
+      "preview": {
+        "path": "work/previews/b121516293cd40ae34c62116dfdda4345c88727fb9e934301a028d76275d4222.png",
+        "kind": "snap",
+        "origin": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/701bce96b276cabee65970b57d8aa00926f692bc/Named_Snaps/Top%20Hunter%20-%20Roddy%20_%20Cathy%20%28NGM-046%29.png",
+        "width": 320,
+        "height": 224
+      }
+    },
+    {
+      "source": "topplayersgolf.zip",
+      "title": "Top Player's Golf (NGM-003 ~ NGH-003)",
+      "driver": "tpgolf",
+      "year": "1990",
+      "preview": {
+        "path": "work/previews/678aa8014c5ca89f68963e78a45d633b1456169d33e36124c7afc7711dcb4916.png",
+        "kind": "snap",
+        "origin": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/701bce96b276cabee65970b57d8aa00926f692bc/Named_Snaps/Top%20Player%27s%20Golf%20%28NGM-003%29%28NGH-003%29.png",
+        "width": 320,
+        "height": 224
+      }
+    },
+    {
+      "source": "twinklestarsprites.zip",
+      "title": "Twinkle Star Sprites",
+      "driver": "twinspri",
+      "year": "1996",
+      "preview": {
+        "path": "work/previews/41536e40ede9d365bf4982d95136a962e7ab348ede0d5b3d6bad15846baef735.png",
+        "kind": "snap",
+        "origin": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/701bce96b276cabee65970b57d8aa00926f692bc/Named_Snaps/Twinkle%20Star%20Sprites.png",
+        "width": 304,
+        "height": 224
+      }
+    },
+    {
+      "source": "viewpoint.zip",
+      "title": "Viewpoint",
+      "driver": "viewpoin",
+      "year": "1992",
+      "preview": {
+        "path": "work/previews/9bfa42c73e49157519c3cfe32110d0622468fb8ebad7480fe8ffba61e1cb0826.png",
+        "kind": "snap",
+        "origin": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/701bce96b276cabee65970b57d8aa00926f692bc/Named_Snaps/Viewpoint.png",
+        "width": 304,
+        "height": 224
+      }
+    },
+    {
+      "source": "voltagefightergowcaizer.zip",
+      "title": "Voltage Fighter - Gowcaizer / Choujin Gakuen Gowcaizer",
+      "driver": "gowcaizr",
+      "year": "1995",
+      "preview": {
+        "path": "work/previews/cebd9be1637df6f7f2db44ac7d0855eccdbabaf1b69a4a955871297ef69262c1.png",
+        "kind": "snap",
+        "origin": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/701bce96b276cabee65970b57d8aa00926f692bc/Named_Snaps/Voltage%20Fighter%20-%20Gowcaizer%20_%20Choujin%20Gakuen%20Gowcaizer.png",
+        "width": 304,
+        "height": 224
+      }
+    },
+    {
+      "source": "wakuwaku7.zip",
+      "title": "Waku Waku 7",
+      "driver": "wakuwak7",
+      "year": "1996",
+      "preview": {
+        "path": "work/previews/d766d3f391fd7e88e949d7cae6bbdafe63ef5fbade05eb7008e9d958d4294f79.png",
+        "kind": "snap",
+        "origin": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/701bce96b276cabee65970b57d8aa00926f692bc/Named_Snaps/Waku%20Waku%207.png",
+        "width": 304,
+        "height": 224
+      }
+    },
+    {
+      "source": "windjammers.zip",
+      "title": "Windjammers / Flying Power Disc",
+      "driver": "wjammers",
+      "year": "1994",
+      "preview": {
+        "path": "work/previews/3420f3ca3edda1e4beac5099d134810976c0cee40d33f33ed6995a97d5274d0b.png",
+        "kind": "snap",
+        "origin": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/701bce96b276cabee65970b57d8aa00926f692bc/Named_Snaps/Windjammers%20_%20Flying%20Power%20Disc.png",
+        "width": 304,
+        "height": 224
+      }
+    },
+    {
+      "source": "worldheroes1.zip",
+      "title": "World Heroes (ALH-005)",
+      "driver": "wh1h",
+      "year": "1992",
+      "preview": {
+        "path": "work/previews/3757b19836e531b781f923adaa8221f7756958e3c4c95a6211bc8c792d564cbc.png",
+        "kind": "snap",
+        "origin": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/701bce96b276cabee65970b57d8aa00926f692bc/Named_Snaps/World%20Heroes%20%28ALH-005%29.png",
+        "width": 320,
+        "height": 224
+      }
+    },
+    {
+      "source": "worldheroes2.zip",
+      "title": "World Heroes 2",
+      "driver": "wh2",
+      "year": "1993",
+      "preview": {
+        "path": "work/previews/a13ba18f5ae3e4ccad047787e8afa4a46ae1abbce1cebf945158d34f087d654e.png",
+        "kind": "snap",
+        "origin": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/701bce96b276cabee65970b57d8aa00926f692bc/Named_Snaps/World%20Heroes%202%20%28ALM-006%29%28ALH-006%29.png",
+        "width": 320,
+        "height": 224
+      }
+    },
+    {
+      "source": "worldheroes2jet.zip",
+      "title": "World Heroes 2 Jet",
+      "driver": "wh2j",
+      "year": "1994",
+      "preview": {
+        "path": "work/previews/a9f98f032db0420eac4ac6685a73e72508f43cbff9f8c5a1f1dca71949eacd32.png",
+        "kind": "snap",
+        "origin": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/701bce96b276cabee65970b57d8aa00926f692bc/Named_Snaps/World%20Heroes%202%20Jet%20%28ADM-007%29%28ADH-007%29.png",
+        "width": 320,
+        "height": 224
+      }
+    },
+    {
+      "source": "worldheroesperfect.zip",
+      "title": "World Heroes Perfect",
+      "driver": "whp",
+      "year": "1995",
+      "preview": {
+        "path": "work/previews/f2811e9db89e69e6027356f134831ee6c96756dc9ebcafab2c19352560c76491.png",
+        "kind": "snap",
+        "origin": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/701bce96b276cabee65970b57d8aa00926f692bc/Named_Snaps/World%20Heroes%20Perfect.png",
+        "width": 320,
+        "height": 224
+      }
+    },
+    {
+      "source": "zedblade.zip",
+      "title": "Zed Blade / Operation Ragnarok",
+      "driver": "zedblade",
+      "year": "1994",
+      "preview": {
+        "path": "work/previews/ef8899a30906cdfcf429ce2b787725c88205857bb8a31cc5772b5bc41083f2ce.png",
+        "kind": "snap",
+        "origin": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/701bce96b276cabee65970b57d8aa00926f692bc/Named_Snaps/Zed%20Blade%20_%20Operation%20Ragnarok.png",
+        "width": 304,
+        "height": 224
+      }
+    },
+    {
+      "source": "zintrick.zip",
+      "title": "Zintrick / Oshidashi Zentrix (bootleg of CD version)",
+      "driver": "zintrckb",
+      "year": "1996",
+      "preview": {
+        "path": "work/previews/ca06cf49bb30a42c2c220192b64463edf2efeabac67eb63ae790ea42132cd9db.png",
+        "kind": "snap",
+        "origin": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/701bce96b276cabee65970b57d8aa00926f692bc/Named_Snaps/Zintrick%20_%20Oshidashi%20Zentrix%20%28hack%20_%20bootleg%29.png",
+        "width": 304,
+        "height": 224
+      }
+    },
+    {
+      "source": "zupapa.zip",
+      "title": "Zupapa!",
+      "driver": "zupapa",
+      "year": "2001",
+      "preview": {
+        "path": "work/previews/804338f33f7ada1049d487593b05a069904feed95c13d24487febbc97c26e516.png",
+        "kind": "snap",
+        "origin": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/701bce96b276cabee65970b57d8aa00926f692bc/Named_Snaps/Zupapa%21.png",
+        "width": 304,
+        "height": 224
+      }
+    }
   ]
 }

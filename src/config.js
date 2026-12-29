@@ -81,6 +81,23 @@ export function validate(config) {
     packIds.add(entry.id);
   }
 
+  if (packs.catalog !== undefined) {
+    requireValue(Array.isArray(packs.catalog), "packs.catalog", "an array of discovered games");
+    const sources = new Set();
+    for (const entry of packs.catalog) {
+      requireValue(object(entry) && /^[^/\\]+\.zip$/i.test(entry.source) && !sources.has(entry.source)
+        && text(entry.title) && (entry.driver === "" || identifier(entry.driver)) && typeof entry.year === "string",
+        "packs.catalog", "unique source archives with display metadata");
+      sources.add(entry.source);
+      const art = entry.preview;
+      requireValue(art === undefined || (object(art) && pathIs(art.path, "work/previews/")
+        && /^work\/previews\/[a-f0-9]{64}\.png$/.test(art.path)
+        && enumOf(art.kind, ["snap", "title", "box", "capture"])
+        && between(art.width, 1, 8192) && between(art.height, 1, 8192)),
+        `packs.catalog.${entry.source}.preview`, "verified local image path, dimensions and type");
+    }
+  }
+
   requireValue(mapOf(controls.actions, value => between(value, 0, 15))
     && Object.keys(controls.actions).length > 0
     && new Set(Object.values(controls.actions)).size === Object.keys(controls.actions).length,

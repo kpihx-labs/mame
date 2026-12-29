@@ -20,15 +20,33 @@ supply. The preparation tool opens archives read-only. The original source
 inventory is also documented in the [read-only project asset mirror](https://drive.google.com/open?id=12ll1Es5NX6x6Afm0Crcc9KxFCB1x9lBE).
 
 ```sh
-python3 scripts/fetch_runtime.py && python3 scripts/prepare_packs.py
+python3 scripts/fetch_runtime.py && python3 scripts/prepare_packs.py --previews
 ```
 
 The cache command downloads the emulator, WASM cores and upstream ROM
 metadata. It checks the byte count and SHA-256 of every download against
 [config/fetch.json](config/fetch.json). Runtime playback uses the local origin.
 For deployment with your own static host, serve `index.html`, `src/`,
-`config/`, `vendor/emulatorjs/` and authorized `work/packs/` over HTTPS.
+`config/`, `vendor/emulatorjs/`, `work/previews/` and authorized `work/packs/` over HTTPS.
 Keep your source archives private.
+
+## Library previews
+
+Run `python3 scripts/prepare_previews.py` to add or refresh artwork for existing
+packs. The resolver expands driver shortnames through the pinned FBNeo and
+MAME DATs, then checks the corresponding Libretro snapshot, title-screen and
+box-art indexes. It verifies upstream image blobs against the pinned tree
+and stores the originals in gitignored `work/previews/`. Existing local
+gameplay captures are used when upstream art is unavailable. Use `--offline`
+to rebuild with cached art and local captures.
+
+The generated `config/packs.json` catalog retains discovered games even
+when they have no compatible pack. Chromium verified **65/65 runnable**
+and **181/181 discovered** titles with real arcade previews. The
+[launcher screenshot](work/proofs/launcher-preview.png) and
+[mobile screenshot](work/proofs/launcher-preview-mobile.png) are local.
+[Libretro FBNeo thumbnails](https://github.com/libretro-thumbnails/FBNeo_-_Arcade_Games),
+[Libretro MAME thumbnails](https://github.com/libretro-thumbnails/MAME).
 
 ## Playing
 
@@ -56,6 +74,7 @@ contains JSON configuration. Save-state binaries remain in the browser.
 | [i18n.json](config/i18n.json) | Language catalogues and fallback order |
 | [prepare.json](config/prepare.json) | Input locations, pinned DAT profiles, firmware requirements and preferred variants |
 | [fetch.json](config/fetch.json) | Locked upstream runtime and metadata files |
+| [previews.json](config/previews.json) | Pinned artwork sources and explicit archive-to-driver aliases |
 | [proofs.json](config/proofs.json) | Flagship inputs and browser capture settings |
 
 ## Reproduce the audit

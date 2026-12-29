@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "providers": [
+    {
+      "id": "fbneo",
+      "repository": "libretro-thumbnails/FBNeo_-_Arcade_Games",
+      "revision": "701bce96b276cabee65970b57d8aa00926f692bc"
+    },
+    {
+      "id": "mame",
+      "repository": "libretro-thumbnails/MAME",
+      "revision": "98a416763471b2325914712aec42b9fe7cf5d37b"
+    }
+  ],
+  "aliases": {
+    "alphamission2.zip": "alpham2",
+    "artoffighting1.zip": "aof",
+    "bakatonosmahjong.zip": "bakatono",
+    "columns.zip": "columnsn",
+    "cthd2003.zip": "cthd2003",
+    "cthd2003s2.zip": "cthd2k3a",
+    "cthd2003superplus.zip": "ct2k3sp",
+    "fatalfury1.zip": "fatfury1",
+    "jonasindiana.zip": "ltorb",
+    "jyanshindensetsu.zip": "janshin",
+    "kingofgladiator.zip": "kog",
+    "kingofthemonsters1.zip": "kotm",
+    "kingofthemonsters2.zip": "kotm2",
+    "kof10thextraplus.zip": "kf10thep",
+    "kof10thunique.zip": "kf2k5uni",
+    "kof2001plus.zip": "kf2k1pls",
+    "kof2001pluss2.zip": "kf2k1pla",
+    "kof2002magicplus.zip": "kf2k2mp",
+    "kof2002magicplus2.zip": "kf2k2mp2",
+    "kof2002plus.zip": "kf2k2pls",
+    "kof2002pluss2.zip": "kf2k2pla",
+    "kof2002pluss3.zip": "kf2k2plb",
+    "kof2004hero.zip": "kf2k3pl",
+    "kof2004ultraplus.zip": "kf2k3upl",
+    "lansquenet2004.zip": "lans2004",
+    "magicaldrop2.zip": "magdrop2",
+    "metalslug1.zip": "mslug",
+    "metalslug4plus.zip": "ms4plus",
+    "metalslug5plus.zip": "ms5plus",
+    "minnasanookagesa.zip": "minasan",
+    "pochi&nyaa.zip": "pnyaa",
+    "powerspikes2.zip": "pspikes2",
+    "puzzledeponr.zip": "puzzldpr",
+    "quizdaisousasen1.zip": "quizdais",
+    "quizdaisousasen2.zip": "quizdai2",
+    "sengoku1.zip": "sengoku",
+    "snkvscapcom.zip": "svc",
+    "snkvscapcomplus.zip": "svcplus",
+    "snkvscapcompluss2.zip": "svcplusa",
+    "snkvscapcomsuperplus.zip": "svcsplus",
+    "stakeswinner1.zip": "stakwin",
+    "supersidekicks1.zip": "ssideki",
+    "syouginotatsujin.zip": "moshougi"
+  }
+}

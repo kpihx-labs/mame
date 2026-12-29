@@ -12,6 +12,8 @@ import mmap
 from pathlib import Path
 import re
 import struct
+import subprocess
+import sys
 import tempfile
 import xml.etree.ElementTree as ET
 import zipfile
@@ -390,7 +392,10 @@ def match_drivers(drivers, own, pool, preferred):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--inventory-only", action="store_true", help="Report verified matches without writing pack ZIPs or config")
+    parser.add_argument("--previews", action="store_true", help="Resolve and cache arcade artwork after the pack build")
     args = parser.parse_args()
+    if args.inventory_only and args.previews:
+        parser.error("--previews requires a manifest build")
     settings = json.loads((CONFIG / "prepare.json").read_text())
     if settings.get("schemaVersion") != 1:
         raise ValueError("prepare.json: unsupported schemaVersion")
@@ -496,9 +501,16 @@ def main():
     report["firmwareSources"] = [sources[p][1] for p in inputs if p.name in firmware_archives]
     json_write(report_dir / "compatibility.json", report)
     if not args.inventory_only:
-        json_write(CONFIG / "packs.json", manifest)
+        manifest_path = CONFIG / "packs.json"
+        if manifest_path.is_file():
+            previous = json.loads(manifest_path.read_text())
+            current_sources = {item["source"] for item in report["sources"]}
+            manifest["catalog"] = [row for row in previous.get("catalog", []) if row["source"] in current_sources]
+        json_write(manifest_path, manifest)
     for key, info in report["profiles"].items():
         print(key, info["counts"], "missing firmware:", ", ".join(info["firmware"]["missing"]))
+    if args.previews:
+        subprocess.run([sys.executable, "-B", str(ROOT / "scripts" / "prepare_previews.py")], check=True)
 
 
 if __name__ == "__main__":

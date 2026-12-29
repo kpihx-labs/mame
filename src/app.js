@@ -13,7 +13,7 @@ const storage = {
 const settingsKey = "arcade-settings-v1";
 
 let base, config, t, language, selected, session, frame, launchController, noticeTimer;
-let groups = new Map(), dependencies = new Map(), listButtons = [];
+let groups = new Map(), catalog = new Map(), dependencies = new Map(), listButtons = [];
 let paused = false, autoPaused = false, captureKey = null, cacheAbsent = false;
 const active = new Map();
 
@@ -46,11 +46,48 @@ function announce(message) {
 }
 
 function idle(title, message, setup = false) {
+  ui["selection-preview"].hidden = true;
   ui.idle.hidden = false;
   ui.screen.hidden = true;
   text("idle-title", title);
   text("idle-message", message);
   ui.setup.hidden = !setup;
+}
+
+function previewTile(entry, selected = false) {
+  const tile = make("div");
+  tile.className = "art-tile";
+  const art = entry.preview;
+  if (!art) return tile;
+  const image = make("img");
+  image.alt = selected ? t(`preview.${art.kind}`) : "";
+  image.loading = selected ? "eager" : "lazy";
+  image.decoding = "async";
+  image.width = art.width;
+  image.height = art.height;
+  tile.dataset.kind = art.kind;
+  tile.dataset.pixelated = art.kind === "snap" || art.kind === "title";
+  image.onload = () => tile.classList.add("loaded");
+  image.onerror = () => {
+    image.remove();
+    tile.classList.remove("loaded");
+    if (selected && tile.isConnected && !ui["selection-preview"].hidden) {
+      text("preview-kind", t("preview.unavailable"));
+    }
+  };
+  image.src = endpoint(art.path);
+  tile.append(image);
+  return tile;
+}
+
+function showPreview(entry, message = "", setup = false) {
+  ui.idle.hidden = true;
+  ui.screen.hidden = true;
+  ui["selection-preview"].hidden = false;
+  ui["preview-media"].replaceChildren(previewTile(entry, true));
+  text("preview-kind", t(entry.preview ? `preview.${entry.preview.kind}` : "preview.unavailable"));
+  text("preview-detail", message);
+  ui["preview-setup"].hidden = !setup;
 }
 
 function activePack() {
@@ -84,22 +121,27 @@ function renderLanguage() {
 function renderLibrary() {
   const query = ui.search.value.trim().toLocaleLowerCase(language);
   const mode = ui.filter.value;
-  const rows = [...groups.values()].filter(packs => {
+  const rows = [...catalog.values()].filter(entry => {
+    const packs = groups.get(entry.source) ?? [];
     const ready = packs.some(playable);
     if ((mode === "ready" && !ready) || (mode === "blocked" && ready)) return false;
-    return packs.some(({title, source, driver, year}) =>
+    return [entry, ...packs].some(({title, source, driver, year}) =>
       `${title} ${source} ${driver} ${year}`.toLocaleLowerCase(language).includes(query));
   });
   const activeElement = document.activeElement;
   const focused = listButtons.includes(activeElement) ? activeElement.dataset.source : null;
-  listButtons = rows.map(packs => {
-    const pack = packs[0];
+  listButtons = rows.map(entry => {
     const button = make("button");
     button.type = "button";
-    button.dataset.source = pack.source;
-    button.setAttribute("aria-pressed", pack.source === selected);
-    button.append(make("span", pack.title), make("small", pack.year));
-    button.onclick = () => select(pack.source);
+    button.dataset.source = entry.source;
+    button.setAttribute("aria-pressed", entry.source === selected);
+    button.title = entry.title;
+    const ready = groups.get(entry.source)?.some(playable);
+    const metadata = make("small", [entry.year, t(ready ? "library.ready" : "library.blocked")].filter(Boolean).join(" · "));
+    metadata.className = "tile-meta";
+    metadata.dataset.ready = Boolean(ready);
+    button.append(previewTile(entry), make("span", entry.title), metadata);
+    button.onclick = () => select(entry.source);
     return button;
   });
   ui.games.replaceChildren(...listButtons.map(button => {
@@ -109,7 +151,7 @@ function renderLibrary() {
   }));
   if (focused) listButtons.find(button => button.dataset.source === focused)?.focus();
   text("count", t("library.count", {count: rows.length}));
-  ui["no-results"].hidden = Boolean(rows.length) || !groups.size;
+  ui["no-results"].hidden = Boolean(rows.length) || !catalog.size;
 }
 
 function select(source, profile) {
@@ -120,6 +162,7 @@ function select(source, profile) {
     const preferred = profile ?? packs.find(playable)?.profile ?? packs[0].profile;
     populate(ui.core, packs.map(pack => [pack.profile, config.core.profiles[pack.profile].label]), preferred);
   }
+  if (!packs) ui.core.replaceChildren();
   renderSelection();
   for (const button of listButtons) button.setAttribute("aria-pressed", button.dataset.source === selected);
 }
@@ -127,8 +170,10 @@ function select(source, profile) {
 function renderSelection() {
   const pack = activePack();
   const firmware = pack && dependency(pack);
-  text("selected", pack?.title ?? t("player.idle"));
-  text("metadata", pack ? [pack.year, pack.driver, config.core.profiles[pack.profile].label].filter(Boolean).join(" · ") : "");
+  const entry = catalog.get(selected);
+  text("selected", entry?.title ?? t("player.idle"));
+  text("metadata", [pack?.year || entry?.year, pack?.driver || entry?.driver,
+    pack ? config.core.profiles[pack.profile].label : ""].filter(Boolean).join(" · "));
   ui["core-control"].hidden = !pack;
   ui["bios-control"].hidden = !firmware?.options.length;
   if (firmware) populate(ui.bios, firmware.options.map(choice => [choice.id, choice.label]), ui.bios.value);
@@ -142,14 +187,21 @@ function renderSelection() {
   ui.fullscreen.hidden = config.display.fullscreen === false || !session?.ready;
   ui["state-controls"].hidden = !(session?.ready && config.rules.allowSaveStates && runtime()?.supportsSave());
   if (session) return;
-  if (!groups.size || cacheAbsent) {
+  if (!entry) {
     idle(t("bootstrap.missing"), t("bootstrap.hint"), true);
     status("empty");
+  } else if (!groups.size || cacheAbsent) {
+    showPreview(entry, t("bootstrap.missing"), true);
+    status("empty");
+  } else if (!pack) {
+    showPreview(entry, t("preview.catalogOnly"));
+    status("catalog-only");
   } else if (firmware?.status !== "ready") {
-    idle(t("player.firmware"), t("player.firmwareHint", {files: firmware.missing.join(", ")}));
-    status("blocked", firmware.missing.join(", "));
+    const missing = firmware.missing.join(", ");
+    showPreview(entry, t("player.firmwareHint", {files: missing}));
+    status("blocked", missing);
   } else {
-    idle(pack.title, "");
+    showPreview(entry);
     status("idle");
   }
 }
@@ -595,6 +647,11 @@ async function init() {
     if (!groups.has(pack.source)) groups.set(pack.source, []);
     groups.get(pack.source).push(pack);
   }
+  const displayEntries = new Map((config.packs.catalog ?? []).map(entry => [entry.source, entry]));
+  for (const [source, packs] of groups) {
+    if (!displayEntries.has(source)) displayEntries.set(source, packs.find(playable) ?? packs[0]);
+  }
+  catalog = new Map([...displayEntries].sort((a, b) => a[1].title.localeCompare(b[1].title)));
   if (groups.size) {
     // All generated ZIPs take this path family, including the firmware. A
     // checkout with a tracked manifest but no prepared content is common.
@@ -622,7 +679,8 @@ async function init() {
   t = translator(i18n, language);
   bindEvents();
   const requested = config.packs.packs.find(pack => pack.id === params.get("pack"));
-  select(requested?.source ?? groups.keys().next().value, requested?.profile);
+  const firstPlayable = [...catalog.keys()].find(source => groups.get(source)?.some(playable));
+  select(requested?.source ?? firstPlayable ?? catalog.keys().next().value, requested?.profile);
   renderLanguage();
   if (invalid) announce(t("settings.invalid", {error: invalid}));
   requestAnimationFrame(gamepads);
