@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "engine": "emulatorjs-fbneo-wasm",
+  "timing": {
+    "fixedStepHz": 60,
+    "maxFrameSkip": 3
+  },
+  "save": {
+    "backend": "browser-storage",
+    "autosave": false,
+    "slots": 4
+  },
+  "bootstrap": {
+    "requiredPaths": ["assets/roms"],
+    "allowMissingPacks": false
+  }
+}

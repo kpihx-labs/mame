@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "canvas": {
+    "aspectRatio": "auto",
+    "scaleMode": "integer-preferred",
+    "filter": "nearest",
+    "fullscreen": { "enabled": true, "onStart": false }
+  },
+  "overlay": {
+    "touchControls": "auto",
+    "showHud": true,
+    "focusRing": true
+  },
+  "theme": {
+    "id": "neutral-dark",
+    "tokens": {}
+  }
+}

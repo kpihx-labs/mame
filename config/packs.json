@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "root": "assets/roms",
+  "discovery": {
+    "extension": ".zip",
+    "recursive": false,
+    "sort": "lexicographic",
+    "verify": {
+      "algorithm": "sha256",
+      "onMissing": "fail-fast",
+      "onChecksumMismatch": "warn"
+    }
+  },
+  "dependencies": [],
+  "packs": []
+}

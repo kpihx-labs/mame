@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "canonicalLanguage": "en",
+  "fallbackChain": ["en"],
+  "catalogs": {
+    "en": {
+      "app.title": "Arcade Harness",
+      "bootstrap.missing": "Assets are missing. See README.md for the read-only Gdrive bootstrap procedure.",
+      "controls.toggle": "Toggle controls overlay",
+      "display.fullscreen": "Toggle fullscreen",
+      "state.paused": "Paused"
+    }
+  }
+}
