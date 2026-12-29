@@ -1,16 +1,2212 @@
 {
   "schemaVersion": 1,
-  "root": "assets/roms",
-  "discovery": {
-    "extension": ".zip",
-    "recursive": false,
-    "sort": "lexicographic",
-    "verify": {
-      "algorithm": "sha256",
-      "onMissing": "fail-fast",
-      "onChecksumMismatch": "warn"
+  "root": "work/packs",
+  "dependencies": [
+    {
+      "id": "fbneo",
+      "status": "missing-firmware",
+      "missing": [
+        "sfix.sfix",
+        "sm1.sm1",
+        "sp-s3.sp1"
+      ],
+      "options": [
+        {
+          "id": "mvs",
+          "label": "Europe MVS",
+          "member": "sp-s2.sp1",
+          "settings": {}
+        }
+      ],
+      "path": "work/packs/fbneo/de7a00a1e7f2bb073aaaf2bb/neogeo.zip",
+      "sha256": "05383bf0ea421f836c7a5ff65accc36d2965a39d52e645a62593e318af8d179c",
+      "bytes": 35576
+    },
+    {
+      "id": "mame2003plus",
+      "status": "ready",
+      "missing": [],
+      "options": [
+        {
+          "id": "mvs",
+          "label": "Europe MVS",
+          "member": "sp-s2.sp1",
+          "settings": {
+            "mame2003-plus_neogeo_bios": "euro"
+          }
+        }
+      ],
+      "path": "work/packs/mame2003plus/776715b5a12a06da7f1a56a7/neogeo.zip",
+      "sha256": "5f205011d7ba3d31f791c8ae86470ada8bb38d91357ae7b933cb5ebdcd097418",
+      "bytes": 67613
     }
-  },
-  "dependencies": [],
-  "packs": []
+  ],
+  "packs": [
+    {
+      "id": "fbneo--aggressorsofdarkkombat",
+      "driver": "aodk",
+      "title": "Aggressors of Dark Kombat / Tsuukai GANGAN Koushinkyoku (ADM-008 ~ ADH-008)",
+      "source": "aggressorsofdarkkombat.zip",
+      "profile": "fbneo",
+      "dependency": "fbneo",
+      "year": "1994",
+      "parent": "",
+      "video": {
+        "width": 304,
+        "height": 224,
+        "aspectx": 4,
+        "aspecty": 3
+      },
+      "path": "work/packs/fbneo/d5a6e01c003e664cad1e292b/aodk.zip",
+      "sha256": "257e283bc4553cc3e34bb4f627837f8f82241e8c8722e23af203db525323b4d2",
+      "bytes": 10804640
+    },
+    {
+      "id": "fbneo--artoffighting2",
+      "driver": "aof2",
+      "title": "Art of Fighting 2 / Ryuuko no Ken 2 (NGM-056)",
+      "source": "artoffighting2.zip",
+      "profile": "fbneo",
+      "dependency": "fbneo",
+      "year": "1994",
+      "parent": "",
+      "video": {
+        "width": 304,
+        "height": 224,
+        "aspectx": 4,
+        "aspecty": 3
+      },
+      "path": "work/packs/fbneo/fe846b4b17668b4dd2dbd507/aof2.zip",
+      "sha256": "c5c36b92dc6a7df1d9ce79022f3267229904fd2eead95531f05c00bc72d26dcf",
+      "bytes": 13051327
+    },
+    {
+      "id": "fbneo--artoffighting3",
+      "driver": "aof3",
+      "title": "Art of Fighting 3 - The Path of the Warrior / Art of Fighting - Ryuuko no Ken Gaiden",
+      "source": "artoffighting3.zip",
+      "profile": "fbneo",
+      "dependency": "fbneo",
+      "year": "1996",
+      "parent": "",
+      "video": {
+        "width": 304,
+        "height": 224,
+        "aspectx": 4,
+        "aspecty": 3
+      },
+      "path": "work/packs/fbneo/01fe0b8ca6aa22a14e75cdc3/aof3.zip",
+      "sha256": "f4ccdd266a16b878f36899deb640d81d8ec1672b128181037a27a590cd66325b",
+      "bytes": 18536951
+    },
+    {
+      "id": "fbneo--blazingstar",
+      "driver": "blazstar",
+      "title": "Blazing Star",
+      "source": "blazingstar.zip",
+      "profile": "fbneo",
+      "dependency": "fbneo",
+      "year": "1998",
+      "parent": "",
+      "video": {
+        "width": 304,
+        "height": 224,
+        "aspectx": 4,
+        "aspecty": 3
+      },
+      "path": "work/packs/fbneo/bbbd53ad7928289cd7a0745b/blazstar.zip",
+      "sha256": "b1a707fcc771f862c9e683bfd05fe87dadeebfb427657b19f287a7417e0a19bf",
+      "bytes": 22948940
+    },
+    {
+      "id": "fbneo--breakers",
+      "driver": "breakers",
+      "title": "Breakers",
+      "source": "breakers.zip",
+      "profile": "fbneo",
+      "dependency": "fbneo",
+      "year": "1996",
+      "parent": "",
+      "video": {
+        "width": 320,
+        "height": 224,
+        "aspectx": 4,
+        "aspecty": 3
+      },
+      "path": "work/packs/fbneo/10c8a2865e2eb657a9d0cb3e/breakers.zip",
+      "sha256": "0128fc8186edab09ec1e2ef8714e608695fd0fc0f8ef43b045ac332640a4d585",
+      "bytes": 14671541
+    },
+    {
+      "id": "fbneo--doubledragon",
+      "driver": "doubledr",
+      "title": "Double Dragon (Neo-Geo)",
+      "source": "doubledragon.zip",
+      "profile": "fbneo",
+      "dependency": "fbneo",
+      "year": "1995",
+      "parent": "",
+      "video": {
+        "width": 320,
+        "height": 224,
+        "aspectx": 4,
+        "aspecty": 3
+      },
+      "path": "work/packs/fbneo/b1feda2831159e03b62775e5/doubledr.zip",
+      "sha256": "de2465b6ec660ff2f11224fa5e4b18eff8930eaf83b353dd5466caea4c89d5b3",
+      "bytes": 10164999
+    },
+    {
+      "id": "fbneo--fatalfury3",
+      "driver": "fatfury3",
+      "title": "Fatal Fury 3 - Road to the Final Victory / Garou Densetsu 3 - Haruka-naru Tatakai (NGM-069 ~ NGH-069)",
+      "source": "fatalfury3.zip",
+      "profile": "fbneo",
+      "dependency": "fbneo",
+      "year": "1995",
+      "parent": "",
+      "video": {
+        "width": 320,
+        "height": 224,
+        "aspectx": 4,
+        "aspecty": 3
+      },
+      "path": "work/packs/fbneo/1aedb514fd85570664f98878/fatfury3.zip",
+      "sha256": "83c505cf4617235950595947ac3f1b20c87a6bdb668f345f979cc80a166ab9c4",
+      "bytes": 20540531
+    },
+    {
+      "id": "fbneo--fatalfuryspecial",
+      "driver": "fatfursp",
+      "title": "Fatal Fury Special / Garou Densetsu Special (NGM-058 ~ NGH-058, set 1)",
+      "source": "fatalfuryspecial.zip",
+      "profile": "fbneo",
+      "dependency": "fbneo",
+      "year": "1993",
+      "parent": "",
+      "video": {
+        "width": 320,
+        "height": 224,
+        "aspectx": 4,
+        "aspecty": 3
+      },
+      "path": "work/packs/fbneo/49624a4dc565a634c3a4b752/fatfursp.zip",
+      "sha256": "ec783ca1df824cf7148c914c4cf0cfe9f748f9faa6acadc0855af4478ac4a652",
+      "bytes": 11851829
+    },
+    {
+      "id": "fbneo--galaxyfight",
+      "driver": "galaxyfg",
+      "title": "Galaxy Fight - Universal Warriors",
+      "source": "galaxyfight.zip",
+      "profile": "fbneo",
+      "dependency": "fbneo",
+      "year": "1995",
+      "parent": "",
+      "video": {
+        "width": 304,
+        "height": 224,
+        "aspectx": 4,
+        "aspecty": 3
+      },
+      "path": "work/packs/fbneo/9e021b33704711bb5841c9ad/galaxyfg.zip",
+      "sha256": "bf6511f5d30992777848f3237500448e48c1907b9c529bfb21e157c2504764d5",
+      "bytes": 11427929
+    },
+    {
+      "id": "fbneo--kabukiklash",
+      "driver": "kabukikl",
+      "title": "Far East of Eden - Kabuki Klash / Tengai Makyou - Shin Den",
+      "source": "kabukiklash.zip",
+      "profile": "fbneo",
+      "dependency": "fbneo",
+      "year": "1995",
+      "parent": "",
+      "video": {
+        "width": 320,
+        "height": 224,
+        "aspectx": 4,
+        "aspecty": 3
+      },
+      "path": "work/packs/fbneo/d4eacb9a8f50ceff3165de92/kabukikl.zip",
+      "sha256": "10479acf2878919de67f286c76d8c3f3c6f6db453d385e48b1be1feb4ed08953",
+      "bytes": 12893910
+    },
+    {
+      "id": "fbneo--kof94",
+      "driver": "kof94",
+      "title": "The King of Fighters '94 (NGM-055 ~ NGH-055)",
+      "source": "kof94.zip",
+      "profile": "fbneo",
+      "dependency": "fbneo",
+      "year": "1994",
+      "parent": "",
+      "video": {
+        "width": 304,
+        "height": 224,
+        "aspectx": 4,
+        "aspecty": 3
+      },
+      "path": "work/packs/fbneo/3ffdddd50005dd64208f67f3/kof94.zip",
+      "sha256": "80c49092b0aa29e9909e56dfe469a92d726573504d16af83f3a8573744b12b33",
+      "bytes": 13609859
+    },
+    {
+      "id": "fbneo--kof95",
+      "driver": "kof95a",
+      "title": "The King of Fighters '95 (NGM-084, alt board)",
+      "source": "kof95.zip",
+      "profile": "fbneo",
+      "dependency": "fbneo",
+      "year": "1995",
+      "parent": "kof95",
+      "video": {
+        "width": 304,
+        "height": 224,
+        "aspectx": 4,
+        "aspecty": 3
+      },
+      "path": "work/packs/fbneo/52545c9c57bb01aca7ea0d09/kof95a.zip",
+      "sha256": "9364c16513a9fb3cdf68900481762d53dee8c7132fc1aa36d0be44b76e32547d",
+      "bytes": 17234946
+    },
+    {
+      "id": "fbneo--kof96",
+      "driver": "kof96",
+      "title": "The King of Fighters '96 (NGM-214)",
+      "source": "kof96.zip",
+      "profile": "fbneo",
+      "dependency": "fbneo",
+      "year": "1996",
+      "parent": "",
+      "video": {
+        "width": 304,
+        "height": 224,
+        "aspectx": 4,
+        "aspecty": 3
+      },
+      "path": "work/packs/fbneo/9500ef358ec13928f2abed94/kof96.zip",
+      "sha256": "61d02d245a5984a344374ad5310075392273dba6b8b6581f035fa644c95e8cc6",
+      "bytes": 25130446
+    },
+    {
+      "id": "fbneo--kof96bootleg",
+      "driver": "kof96",
+      "title": "The King of Fighters '96 (NGM-214)",
+      "source": "kof96bootleg.zip",
+      "profile": "fbneo",
+      "dependency": "fbneo",
+      "year": "1996",
+      "parent": "",
+      "video": {
+        "width": 304,
+        "height": 224,
+        "aspectx": 4,
+        "aspecty": 3
+      },
+      "path": "work/packs/fbneo/9500ef358ec13928f2abed94/kof96.zip",
+      "sha256": "61d02d245a5984a344374ad5310075392273dba6b8b6581f035fa644c95e8cc6",
+      "bytes": 25130446
+    },
+    {
+      "id": "fbneo--kof97",
+      "driver": "kof97",
+      "title": "The King of Fighters '97 (NGM-2320)",
+      "source": "kof97.zip",
+      "profile": "fbneo",
+      "dependency": "fbneo",
+      "year": "1997",
+      "parent": "",
+      "video": {
+        "width": 304,
+        "height": 224,
+        "aspectx": 4,
+        "aspecty": 3
+      },
+      "path": "work/packs/fbneo/cee70794c0d7b61a4a3f50f9/kof97.zip",
+      "sha256": "6365a8fc161cde4b98616f2b6b977f63a5a01cc21a5df776b2e249d799a202fa",
+      "bytes": 30806868
+    },
+    {
+      "id": "fbneo--kof97plus",
+      "driver": "kof97pls",
+      "title": "The King of Fighters '97 Plus (bootleg)",
+      "source": "kof97plus.zip",
+      "profile": "fbneo",
+      "dependency": "fbneo",
+      "year": "1997",
+      "parent": "kof97",
+      "video": {
+        "width": 304,
+        "height": 224,
+        "aspectx": 4,
+        "aspecty": 3
+      },
+      "path": "work/packs/fbneo/8ee2541e8fcba9368455adbc/kof97pls.zip",
+      "sha256": "8ae567fccb275591e6348cd9e3cfa160903870133df40dea57b24702ce494309",
+      "bytes": 30809907
+    },
+    {
+      "id": "fbneo--kof97pluss2",
+      "driver": "kof97",
+      "title": "The King of Fighters '97 (NGM-2320)",
+      "source": "kof97pluss2.zip",
+      "profile": "fbneo",
+      "dependency": "fbneo",
+      "year": "1997",
+      "parent": "",
+      "video": {
+        "width": 304,
+        "height": 224,
+        "aspectx": 4,
+        "aspecty": 3
+      },
+      "path": "work/packs/fbneo/cee70794c0d7b61a4a3f50f9/kof97.zip",
+      "sha256": "6365a8fc161cde4b98616f2b6b977f63a5a01cc21a5df776b2e249d799a202fa",
+      "bytes": 30806868
+    },
+    {
+      "id": "fbneo--kof98",
+      "driver": "kof98h",
+      "title": "The King of Fighters '98 - The Slugfest / King of Fighters '98 - Dream Match Never Ends (NGH-2420)",
+      "source": "kof98.zip",
+      "profile": "fbneo",
+      "dependency": "fbneo",
+      "year": "1998",
+      "parent": "kof98",
+      "video": {
+        "width": 304,
+        "height": 224,
+        "aspectx": 4,
+        "aspecty": 3
+      },
+      "path": "work/packs/fbneo/2b34cb93982ac7e913bde8ee/kof98h.zip",
+      "sha256": "a59cd3b106c3c6c12199d4085f170b57759bbf19d4127500227cf8b404be2e0f",
+      "bytes": 43255426
+    },
+    {
+      "id": "fbneo--kof99",
+      "driver": "kof99fd",
+      "title": "The King of Fighters '99 - Millennium Battle (Fully Decrypted)",
+      "source": "kof99.zip",
+      "profile": "fbneo",
+      "dependency": "fbneo",
+      "year": "1999",
+      "parent": "kof99",
+      "video": {
+        "width": 304,
+        "height": 224,
+        "aspectx": 4,
+        "aspecty": 3
+      },
+      "path": "work/packs/fbneo/1d166a3e3d696507fa768b59/kof99fd.zip",
+      "sha256": "cab84bb8d3357aae79e8a45f396b0cc8906a4872f4ad68ead67704ccef9baca9",
+      "bytes": 38356333
+    },
+    {
+      "id": "fbneo--magicaldrop3",
+      "driver": "magdrop3",
+      "title": "Magical Drop III",
+      "source": "magicaldrop3.zip",
+      "profile": "fbneo",
+      "dependency": "fbneo",
+      "year": "1997",
+      "parent": "",
+      "video": {
+        "width": 304,
+        "height": 224,
+        "aspectx": 4,
+        "aspecty": 3
+      },
+      "path": "work/packs/fbneo/847c5ae7cd2ad931f5ca29c0/magdrop3.zip",
+      "sha256": "0ce0ca4ea242484b91b1ddb712b12eaaf8e1cba0cdff8a6aa0705e8c5e299d22",
+      "bytes": 9262695
+    },
+    {
+      "id": "fbneo--metalslug1",
+      "driver": "mslug",
+      "title": "Metal Slug - Super Vehicle-001",
+      "source": "metalslug1.zip",
+      "profile": "fbneo",
+      "dependency": "fbneo",
+      "year": "1996",
+      "parent": "",
+      "video": {
+        "width": 304,
+        "height": 224,
+        "aspectx": 4,
+        "aspecty": 3
+      },
+      "path": "work/packs/fbneo/5c355bc8c49ae9437c29f7c9/mslug.zip",
+      "sha256": "fd85009fcb24b29f8c418ff14bca8d02a215746335b31110a2013302a53d939f",
+      "bytes": 13855573
+    },
+    {
+      "id": "fbneo--metalslug2",
+      "driver": "mslug2",
+      "title": "Metal Slug 2 - Super Vehicle-001/II (NGM-2410 ~ NGH-2410)",
+      "source": "metalslug2.zip",
+      "profile": "fbneo",
+      "dependency": "fbneo",
+      "year": "1998",
+      "parent": "",
+      "video": {
+        "width": 304,
+        "height": 224,
+        "aspectx": 4,
+        "aspecty": 3
+      },
+      "path": "work/packs/fbneo/e209d5dad0c1fa05706ec1c8/mslug2.zip",
+      "sha256": "8f0e667f72477a1cf2332eef36a00e4ca0637509cb243799e4a0f44d7f0cf937",
+      "bytes": 18635951
+    },
+    {
+      "id": "fbneo--neobomberman",
+      "driver": "neobombe",
+      "title": "Neo Bomberman",
+      "source": "neobomberman.zip",
+      "profile": "fbneo",
+      "dependency": "fbneo",
+      "year": "1997",
+      "parent": "",
+      "video": {
+        "width": 304,
+        "height": 224,
+        "aspectx": 4,
+        "aspecty": 3
+      },
+      "path": "work/packs/fbneo/40f74fae746a832e7a3b6547/neobombe.zip",
+      "sha256": "098594556e8e327469979eedea75f30fc41705e1f3d141d6a15ab63258965560",
+      "bytes": 6555759
+    },
+    {
+      "id": "fbneo--neodriftout",
+      "driver": "neodrift",
+      "title": "Neo Drift Out - New Technology",
+      "source": "neodriftout.zip",
+      "profile": "fbneo",
+      "dependency": "fbneo",
+      "year": "1996",
+      "parent": "",
+      "video": {
+        "width": 304,
+        "height": 224,
+        "aspectx": 4,
+        "aspecty": 3
+      },
+      "path": "work/packs/fbneo/da67d97bab19f5afafac5998/neodrift.zip",
+      "sha256": "e443a6bf42c35c045539849fcf893f3ea3e85aa9db92b295077102e9ca0b48d4",
+      "bytes": 8980878
+    },
+    {
+      "id": "fbneo--neoturfmasters",
+      "driver": "turfmast",
+      "title": "Neo Turf Masters / Big Tournament Golf",
+      "source": "neoturfmasters.zip",
+      "profile": "fbneo",
+      "dependency": "fbneo",
+      "year": "1996",
+      "parent": "",
+      "video": {
+        "width": 304,
+        "height": 224,
+        "aspectx": 4,
+        "aspecty": 3
+      },
+      "path": "work/packs/fbneo/357eeee0c86d37e3e6169df8/turfmast.zip",
+      "sha256": "7322e878a8626fd96085a230b1f6e5df9a5e7862191c8ad8433e55d8859086bd",
+      "bytes": 9870368
+    },
+    {
+      "id": "fbneo--ninjamasters",
+      "driver": "ninjamas",
+      "title": "Ninja Master's - Haoh-ninpo-cho",
+      "source": "ninjamasters.zip",
+      "profile": "fbneo",
+      "dependency": "fbneo",
+      "year": "1996",
+      "parent": "",
+      "video": {
+        "width": 320,
+        "height": 224,
+        "aspectx": 4,
+        "aspecty": 3
+      },
+      "path": "work/packs/fbneo/fded568663635ef01e7c2bfc/ninjamas.zip",
+      "sha256": "2c6e84b6ae7202252cb85abee7ea6d01e3275e851be28a376686eb9f5f67f390",
+      "bytes": 19469855
+    },
+    {
+      "id": "fbneo--overtop",
+      "driver": "overtop",
+      "title": "Over Top",
+      "source": "overtop.zip",
+      "profile": "fbneo",
+      "dependency": "fbneo",
+      "year": "1996",
+      "parent": "",
+      "video": {
+        "width": 304,
+        "height": 224,
+        "aspectx": 4,
+        "aspecty": 3
+      },
+      "path": "work/packs/fbneo/2ba7ceba04eb3cb177521a2a/overtop.zip",
+      "sha256": "85a0b8373131387857709021f10756fa61ceaa35443df708b4f47340a7d791a4",
+      "bytes": 13022958
+    },
+    {
+      "id": "fbneo--puzzlebobble2",
+      "driver": "pbobbl2n",
+      "title": "Puzzle Bobble 2 / Bust-A-Move Again (Neo-Geo)",
+      "source": "puzzlebobble2.zip",
+      "profile": "fbneo",
+      "dependency": "fbneo",
+      "year": "1999",
+      "parent": "",
+      "video": {
+        "width": 304,
+        "height": 224,
+        "aspectx": 4,
+        "aspecty": 3
+      },
+      "path": "work/packs/fbneo/2279c1b1fa8e42d4ff936531/pbobbl2n.zip",
+      "sha256": "83fec57d1b8af708f5ee70757dbdd1870b4c2c8b6e3bbca87a6854649ac490e7",
+      "bytes": 8871987
+    },
+    {
+      "id": "fbneo--ragnagard",
+      "driver": "ragnagrd",
+      "title": "Ragnagard / Shin-Oh-Ken",
+      "source": "ragnagard.zip",
+      "profile": "fbneo",
+      "dependency": "fbneo",
+      "year": "1996",
+      "parent": "",
+      "video": {
+        "width": 320,
+        "height": 224,
+        "aspectx": 4,
+        "aspecty": 3
+      },
+      "path": "work/packs/fbneo/c187ebc9ec5e7150ebf7afb8/ragnagrd.zip",
+      "sha256": "c6ed360f7e36c8ace649a07e521454afcb5dbbe833d360a7383bc0ca8030faad",
+      "bytes": 24181654
+    },
+    {
+      "id": "fbneo--realboutfatalfury1",
+      "driver": "rbff1",
+      "title": "Real Bout Fatal Fury / Real Bout Garou Densetsu (NGM-095 ~ NGH-095)",
+      "source": "realboutfatalfury1.zip",
+      "profile": "fbneo",
+      "dependency": "fbneo",
+      "year": "1995",
+      "parent": "",
+      "video": {
+        "width": 320,
+        "height": 224,
+        "aspectx": 4,
+        "aspecty": 3
+      },
+      "path": "work/packs/fbneo/021a9b8b8c5651be9bf07ed7/rbff1.zip",
+      "sha256": "0f66b1a9c8f350687fd8756b19ba3cf2c9724bf7b6d71a8396d3d065b2b08fc5",
+      "bytes": 25484580
+    },
+    {
+      "id": "fbneo--realboutfatalfuryspecial",
+      "driver": "rbffspec",
+      "title": "Real Bout Fatal Fury Special / Real Bout Garou Densetsu Special",
+      "source": "realboutfatalfuryspecial.zip",
+      "profile": "fbneo",
+      "dependency": "fbneo",
+      "year": "1996",
+      "parent": "",
+      "video": {
+        "width": 320,
+        "height": 224,
+        "aspectx": 4,
+        "aspecty": 3
+      },
+      "path": "work/packs/fbneo/8383b5573c9d61efcf0857ba/rbffspec.zip",
+      "sha256": "eea04792343b830e585912dca0f5381b6b1dacb742ae8c729e60fe729950d62e",
+      "bytes": 26418377
+    },
+    {
+      "id": "fbneo--samuraishodown1",
+      "driver": "samshoa",
+      "title": "Samurai Shodown / Samurai Spirits (NGM-045, alt board)",
+      "source": "samuraishodown1.zip",
+      "profile": "fbneo",
+      "dependency": "fbneo",
+      "year": "1993",
+      "parent": "samsho",
+      "video": {
+        "width": 320,
+        "height": 224,
+        "aspectx": 4,
+        "aspecty": 3
+      },
+      "path": "work/packs/fbneo/1218074a3a55dcdaa73ccb8d/samshoa.zip",
+      "sha256": "50295869e4037a01c48e96b91529b50c06aac535271aa302140f8dc7051ea0c9",
+      "bytes": 8804445
+    },
+    {
+      "id": "fbneo--samuraishodown2",
+      "driver": "samsho2",
+      "title": "Samurai Shodown II / Shin Samurai Spirits - Haohmaru Jigokuhen (NGM-063 ~ NGH-063)",
+      "source": "samuraishodown2.zip",
+      "profile": "fbneo",
+      "dependency": "fbneo",
+      "year": "1994",
+      "parent": "",
+      "video": {
+        "width": 320,
+        "height": 224,
+        "aspectx": 4,
+        "aspecty": 3
+      },
+      "path": "work/packs/fbneo/c3ab5e04416f7214fb8ae4ff/samsho2.zip",
+      "sha256": "dec1f26918d412752214f06a6c2f9a68dab5b78d57782761dc6d2d6020271870",
+      "bytes": 15259760
+    },
+    {
+      "id": "fbneo--samuraishodown4",
+      "driver": "samsho4",
+      "title": "Samurai Shodown IV - Amakusa's Revenge / Samurai Spirits - Amakusa Kourin (NGM-222 ~ NGH-222)",
+      "source": "samuraishodown4.zip",
+      "profile": "fbneo",
+      "dependency": "fbneo",
+      "year": "1996",
+      "parent": "",
+      "video": {
+        "width": 320,
+        "height": 224,
+        "aspectx": 4,
+        "aspecty": 3
+      },
+      "path": "work/packs/fbneo/fe877e3d190e73eb72bb9115/samsho4.zip",
+      "sha256": "44e756cf4d631c8704a54d831f3a07fb1dd901cf6106e41a7d65154e08b37002",
+      "bytes": 24263691
+    },
+    {
+      "id": "fbneo--shocktroopers1",
+      "driver": "shocktroa",
+      "title": "Shock Troopers (set 2)",
+      "source": "shocktroopers1.zip",
+      "profile": "fbneo",
+      "dependency": "fbneo",
+      "year": "1997",
+      "parent": "shocktro",
+      "video": {
+        "width": 304,
+        "height": 224,
+        "aspectx": 4,
+        "aspecty": 3
+      },
+      "path": "work/packs/fbneo/5389b03dee7dcc5374ca2129/shocktroa.zip",
+      "sha256": "d1663ba526cf8d87be9f803894d3558c156a01a171f046f982dbb1b5b5636b61",
+      "bytes": 21017893
+    },
+    {
+      "id": "fbneo--shocktroopers2",
+      "driver": "shocktr2",
+      "title": "Shock Troopers - 2nd Squad",
+      "source": "shocktroopers2.zip",
+      "profile": "fbneo",
+      "dependency": "fbneo",
+      "year": "1998",
+      "parent": "",
+      "video": {
+        "width": 304,
+        "height": 224,
+        "aspectx": 4,
+        "aspecty": 3
+      },
+      "path": "work/packs/fbneo/c942067914048cf7b20dabc6/shocktr2.zip",
+      "sha256": "4a8d489aa575e6f63bdbf22f70862efe9d9c1759b108cd6b526b0f270962f473",
+      "bytes": 30750912
+    },
+    {
+      "id": "fbneo--stakeswinner2",
+      "driver": "stakwin2",
+      "title": "Stakes Winner 2",
+      "source": "stakeswinner2.zip",
+      "profile": "fbneo",
+      "dependency": "fbneo",
+      "year": "1996",
+      "parent": "",
+      "video": {
+        "width": 320,
+        "height": 224,
+        "aspectx": 4,
+        "aspecty": 3
+      },
+      "path": "work/packs/fbneo/522856cfbc3b90c809394596/stakwin2.zip",
+      "sha256": "3ef9b306507655dd2e7f0a174df198f2a33579a65d953280d797e5d0ed1cd950",
+      "bytes": 11497629
+    },
+    {
+      "id": "fbneo--superdodgeball",
+      "driver": "sdodgeb",
+      "title": "Super Dodge Ball / Kunio no Nekketsu Toukyuu Densetsu",
+      "source": "superdodgeball.zip",
+      "profile": "fbneo",
+      "dependency": "fbneo",
+      "year": "1996",
+      "parent": "",
+      "video": {
+        "width": 304,
+        "height": 224,
+        "aspectx": 4,
+        "aspecty": 3
+      },
+      "path": "work/packs/fbneo/269d26ae1a6136f5faf6c00d/sdodgeb.zip",
+      "sha256": "f3e4d541effcce55d5832371a567b886a63e75527db900872888eb4a2a4cd31c",
+      "bytes": 7773336
+    },
+    {
+      "id": "fbneo--supersidekicks2",
+      "driver": "ssideki2",
+      "title": "Super Sidekicks 2 - The World Championship / Tokuten Ou 2 - Real Fight Football (NGM-061 ~ NGH-061)",
+      "source": "supersidekicks2.zip",
+      "profile": "fbneo",
+      "dependency": "fbneo",
+      "year": "1994",
+      "parent": "",
+      "video": {
+        "width": 320,
+        "height": 224,
+        "aspectx": 4,
+        "aspecty": 3
+      },
+      "path": "work/packs/fbneo/2f9446f6b1c44787ec94149c/ssideki2.zip",
+      "sha256": "1636bb09281766c73374c8f5154d396d0d5c33bcfa81f00c40c45657b7414d87",
+      "bytes": 7274881
+    },
+    {
+      "id": "fbneo--supersidekicks3",
+      "driver": "ssideki3",
+      "title": "Super Sidekicks 3 - The Next Glory / Tokuten Ou 3 - Eikou e no Chousen",
+      "source": "supersidekicks3.zip",
+      "profile": "fbneo",
+      "dependency": "fbneo",
+      "year": "1995",
+      "parent": "",
+      "video": {
+        "width": 320,
+        "height": 224,
+        "aspectx": 4,
+        "aspecty": 3
+      },
+      "path": "work/packs/fbneo/ba2eeb4635fac1925f5446f0/ssideki3.zip",
+      "sha256": "9025fd3a3785fa3e9d773b13be45b67fa3d6af4948014fcdb75ca96764045518",
+      "bytes": 10508466
+    },
+    {
+      "id": "fbneo--thelastblade2",
+      "driver": "lastbld2",
+      "title": "The Last Blade 2 / Bakumatsu Roman - Dai Ni Maku Gekka no Kenshi (NGM-2430 ~ NGH-2430)",
+      "source": "thelastblade2.zip",
+      "profile": "fbneo",
+      "dependency": "fbneo",
+      "year": "1998",
+      "parent": "",
+      "video": {
+        "width": 320,
+        "height": 224,
+        "aspectx": 4,
+        "aspecty": 3
+      },
+      "path": "work/packs/fbneo/adbf366ae5ff75b5d080cffc/lastbld2.zip",
+      "sha256": "05da2eba7a1c93c86768809495d75a6827d3c674c3776b646aaf93ad4b6a8e72",
+      "bytes": 34829241
+    },
+    {
+      "id": "fbneo--theultimate2",
+      "driver": "ssideki4",
+      "title": "The Ultimate 11 - The SNK Football Championship / Tokuten Ou - Honoo no Libero",
+      "source": "theultimate2.zip",
+      "profile": "fbneo",
+      "dependency": "fbneo",
+      "year": "1996",
+      "parent": "",
+      "video": {
+        "width": 320,
+        "height": 224,
+        "aspectx": 4,
+        "aspecty": 3
+      },
+      "path": "work/packs/fbneo/6960123980f3ed0653c657b2/ssideki4.zip",
+      "sha256": "231d2ee8427672d02ba13a44bd80bb0966094e388baec79897982039e03be5da",
+      "bytes": 14649149
+    },
+    {
+      "id": "fbneo--tophunter",
+      "driver": "tophuntr",
+      "title": "Top Hunter - Roddy & Cathy (NGM-046)",
+      "source": "tophunter.zip",
+      "profile": "fbneo",
+      "dependency": "fbneo",
+      "year": "1994",
+      "parent": "",
+      "video": {
+        "width": 320,
+        "height": 224,
+        "aspectx": 4,
+        "aspecty": 3
+      },
+      "path": "work/packs/fbneo/1374f91018a21739b44121c0/tophuntr.zip",
+      "sha256": "dd9a2b43a6c2acd51cb8c742ba63500bc394f7c89bc8d376e3ff771e2a43027c",
+      "bytes": 7349670
+    },
+    {
+      "id": "fbneo--twinklestarsprites",
+      "driver": "twinspri",
+      "title": "Twinkle Star Sprites",
+      "source": "twinklestarsprites.zip",
+      "profile": "fbneo",
+      "dependency": "fbneo",
+      "year": "1996",
+      "parent": "",
+      "video": {
+        "width": 304,
+        "height": 224,
+        "aspectx": 4,
+        "aspecty": 3
+      },
+      "path": "work/packs/fbneo/7c1ceee557588d2f96e87ecb/twinspri.zip",
+      "sha256": "2456766ee95a91080aa826070a03209ba896699d086fb154cd7df8edc15e8c03",
+      "bytes": 9574206
+    },
+    {
+      "id": "fbneo--wakuwaku7",
+      "driver": "wakuwak7",
+      "title": "Waku Waku 7",
+      "source": "wakuwaku7.zip",
+      "profile": "fbneo",
+      "dependency": "fbneo",
+      "year": "1996",
+      "parent": "",
+      "video": {
+        "width": 304,
+        "height": 224,
+        "aspectx": 4,
+        "aspecty": 3
+      },
+      "path": "work/packs/fbneo/323f2315f28a4d0a5e0fd7e6/wakuwak7.zip",
+      "sha256": "eb998d178bbfdb27f4dbf6e6d236ab5ab4bedd2b70f84ff2622bee61f8b7d732",
+      "bytes": 14953554
+    },
+    {
+      "id": "fbneo--worldheroes2",
+      "driver": "wh2",
+      "title": "World Heroes 2 (ALM-006 ~ ALH-006)",
+      "source": "worldheroes2.zip",
+      "profile": "fbneo",
+      "dependency": "fbneo",
+      "year": "1993",
+      "parent": "",
+      "video": {
+        "width": 304,
+        "height": 224,
+        "aspectx": 4,
+        "aspecty": 3
+      },
+      "path": "work/packs/fbneo/a10fd59f06a0d572880c295d/wh2.zip",
+      "sha256": "27ecbcabd5670cead89609a076d48d3d0d52552e724eaf55b4378d25f55a4f45",
+      "bytes": 9601756
+    },
+    {
+      "id": "fbneo--worldheroes2jet",
+      "driver": "wh2j",
+      "title": "World Heroes 2 Jet (ADM-007 ~ ADH-007)",
+      "source": "worldheroes2jet.zip",
+      "profile": "fbneo",
+      "dependency": "fbneo",
+      "year": "1994",
+      "parent": "",
+      "video": {
+        "width": 304,
+        "height": 224,
+        "aspectx": 4,
+        "aspecty": 3
+      },
+      "path": "work/packs/fbneo/b36708be010f1b22e2151313/wh2j.zip",
+      "sha256": "db8f090f2d8f4401d9a8c9b6914cfbf1d9236e556f0005cc018144201f7d8a5b",
+      "bytes": 11626144
+    },
+    {
+      "id": "fbneo--worldheroesperfect",
+      "driver": "whp",
+      "title": "World Heroes Perfect",
+      "source": "worldheroesperfect.zip",
+      "profile": "fbneo",
+      "dependency": "fbneo",
+      "year": "1995",
+      "parent": "",
+      "video": {
+        "width": 320,
+        "height": 224,
+        "aspectx": 4,
+        "aspecty": 3
+      },
+      "path": "work/packs/fbneo/c55c3f0842db4a1275ae4da2/whp.zip",
+      "sha256": "f4da3f7f2b889b10571e9608007a547841a278a7fd9fd888cc852d15d6c90fa5",
+      "bytes": 15957079
+    },
+    {
+      "id": "fbneo--zedblade",
+      "driver": "zedblade",
+      "title": "Zed Blade / Operation Ragnarok",
+      "source": "zedblade.zip",
+      "profile": "fbneo",
+      "dependency": "fbneo",
+      "year": "1994",
+      "parent": "",
+      "video": {
+        "width": 304,
+        "height": 224,
+        "aspectx": 4,
+        "aspecty": 3
+      },
+      "path": "work/packs/fbneo/cdf44e2bbc5c41f287dc9284/zedblade.zip",
+      "sha256": "ad69f6f014dd748df5a820b938407b8184f091090538348824bd9cd3bc4fd369",
+      "bytes": 5406257
+    },
+    {
+      "id": "mame2003plus--aggressorsofdarkkombat",
+      "driver": "aodk",
+      "title": "Aggressors of Dark Kombat / Tsuukai GANGAN Koushinkyoku",
+      "source": "aggressorsofdarkkombat.zip",
+      "profile": "mame2003plus",
+      "dependency": "mame2003plus",
+      "year": "1994",
+      "parent": "",
+      "video": {
+        "width": 304,
+        "height": 224,
+        "aspectx": 4,
+        "aspecty": 3
+      },
+      "path": "work/packs/mame2003plus/4c1a50e5b05fe23614c04ca4/aodk.zip",
+      "sha256": "428e2948f545ac9c732cfaf8dde757bb843203b9ea16bdb55d92da81bcc6e71c",
+      "bytes": 10804666
+    },
+    {
+      "id": "mame2003plus--artoffighting2",
+      "driver": "aof2",
+      "title": "Art of Fighting 2 / Ryuuko no Ken 2",
+      "source": "artoffighting2.zip",
+      "profile": "mame2003plus",
+      "dependency": "mame2003plus",
+      "year": "1994",
+      "parent": "",
+      "video": {
+        "width": 304,
+        "height": 224,
+        "aspectx": 4,
+        "aspecty": 3
+      },
+      "path": "work/packs/mame2003plus/a939efe96b9e3eafb631d8a1/aof2.zip",
+      "sha256": "ac3dd2c8084ba44cb1e72c25739998bba02fc09a28520ea79b5638ce4e257b38",
+      "bytes": 13051355
+    },
+    {
+      "id": "mame2003plus--artoffighting3",
+      "driver": "aof3",
+      "title": "Art of Fighting 3 - The Path of the Warrior / Art of Fighting - Ryuuko no Ken Gaiden",
+      "source": "artoffighting3.zip",
+      "profile": "mame2003plus",
+      "dependency": "mame2003plus",
+      "year": "1996",
+      "parent": "",
+      "video": {
+        "width": 304,
+        "height": 224,
+        "aspectx": 4,
+        "aspecty": 3
+      },
+      "path": "work/packs/mame2003plus/db4f815d7af04e8eec234573/aof3.zip",
+      "sha256": "70f6b23f517d2e913f1dd8161777280ad2c0c5f72dd6af9e5aab16a7a3fc1c1a",
+      "bytes": 18537023
+    },
+    {
+      "id": "mame2003plus--blazingstar",
+      "driver": "blazstar",
+      "title": "Blazing Star",
+      "source": "blazingstar.zip",
+      "profile": "mame2003plus",
+      "dependency": "mame2003plus",
+      "year": "1998",
+      "parent": "",
+      "video": {
+        "width": 320,
+        "height": 224,
+        "aspectx": 4,
+        "aspecty": 3
+      },
+      "path": "work/packs/mame2003plus/71bd3c308664ece453084ccb/blazstar.zip",
+      "sha256": "6d704bd870da9cf02a3788c3554a06f33b64604986c930a71ea7dbb7b6e2ab44",
+      "bytes": 22953329
+    },
+    {
+      "id": "mame2003plus--breakers",
+      "driver": "breakers",
+      "title": "Breakers",
+      "source": "breakers.zip",
+      "profile": "mame2003plus",
+      "dependency": "mame2003plus",
+      "year": "1996",
+      "parent": "",
+      "video": {
+        "width": 320,
+        "height": 224,
+        "aspectx": 4,
+        "aspecty": 3
+      },
+      "path": "work/packs/mame2003plus/289c56e91fefd6b8c0fc0ea7/breakers.zip",
+      "sha256": "14e14df57a1bd07eef862e5e3d1b1f70dffcccfdf233a6e0651f1748e6011a9b",
+      "bytes": 14671559
+    },
+    {
+      "id": "mame2003plus--breakersrevenge",
+      "driver": "breakrev",
+      "title": "Breakers Revenge",
+      "source": "breakersrevenge.zip",
+      "profile": "mame2003plus",
+      "dependency": "mame2003plus",
+      "year": "1998",
+      "parent": "breakers",
+      "video": {
+        "width": 320,
+        "height": 224,
+        "aspectx": 4,
+        "aspecty": 3
+      },
+      "path": "work/packs/mame2003plus/2a3887e488fc900e220e0578/breakrev.zip",
+      "sha256": "c97b8275ea8e12cd1758a5d7a2b237ebe7b8c041403c0a68b9351fdf0dd2e8df",
+      "bytes": 16811645
+    },
+    {
+      "id": "mame2003plus--doubledragon",
+      "driver": "doubledr",
+      "title": "Double Dragon (Neo-Geo)",
+      "source": "doubledragon.zip",
+      "profile": "mame2003plus",
+      "dependency": "mame2003plus",
+      "year": "1995",
+      "parent": "",
+      "video": {
+        "width": 320,
+        "height": 224,
+        "aspectx": 4,
+        "aspecty": 3
+      },
+      "path": "work/packs/mame2003plus/397ee5803d9b60a57a06100a/doubledr.zip",
+      "sha256": "393cf044090c44f0ef337141a6d343b8cc56f2c8d3115ad27b60a61b773bc845",
+      "bytes": 10165025
+    },
+    {
+      "id": "mame2003plus--fatalfury3",
+      "driver": "fatfury3",
+      "title": "Fatal Fury 3 - Road to the Final Victory / Garou Densetsu 3 - Haruka-naru Tatakai",
+      "source": "fatalfury3.zip",
+      "profile": "mame2003plus",
+      "dependency": "mame2003plus",
+      "year": "1995",
+      "parent": "",
+      "video": {
+        "width": 320,
+        "height": 224,
+        "aspectx": 4,
+        "aspecty": 3
+      },
+      "path": "work/packs/mame2003plus/76c6d074f1d00caeb9e005ce/fatfury3.zip",
+      "sha256": "43df13ce88d8be0794a752f9108a326a69acdb95ec25256ac01be72a2b0e4406",
+      "bytes": 20540553
+    },
+    {
+      "id": "mame2003plus--fatalfuryspecial",
+      "driver": "fatfursp",
+      "title": "Fatal Fury Special / Garou Densetsu Special (set 1)",
+      "source": "fatalfuryspecial.zip",
+      "profile": "mame2003plus",
+      "dependency": "mame2003plus",
+      "year": "1993",
+      "parent": "",
+      "video": {
+        "width": 320,
+        "height": 224,
+        "aspectx": 4,
+        "aspecty": 3
+      },
+      "path": "work/packs/mame2003plus/669ec8d30e1b6a2bce04de3f/fatfursp.zip",
+      "sha256": "070064ec96182e688ed2a41cd40d6b000bcdd19046c9e63b0888bda888dddec2",
+      "bytes": 11851853
+    },
+    {
+      "id": "mame2003plus--galaxyfight",
+      "driver": "galaxyfg",
+      "title": "Galaxy Fight - Universal Warriors",
+      "source": "galaxyfight.zip",
+      "profile": "mame2003plus",
+      "dependency": "mame2003plus",
+      "year": "1995",
+      "parent": "",
+      "video": {
+        "width": 304,
+        "height": 224,
+        "aspectx": 4,
+        "aspecty": 3
+      },
+      "path": "work/packs/mame2003plus/3c81736d4dc8ed9aff3cab7a/galaxyfg.zip",
+      "sha256": "54fe9abc15fc46185b98bfe261d310504e1e812808d600c83051b174c20ef4fc",
+      "bytes": 11427957
+    },
+    {
+      "id": "mame2003plus--kabukiklash",
+      "driver": "kabukikl",
+      "title": "Far East of Eden - Kabuki Klash / Tengai Makyou - Shin Den",
+      "source": "kabukiklash.zip",
+      "profile": "mame2003plus",
+      "dependency": "mame2003plus",
+      "year": "1995",
+      "parent": "",
+      "video": {
+        "width": 320,
+        "height": 224,
+        "aspectx": 4,
+        "aspecty": 3
+      },
+      "path": "work/packs/mame2003plus/9edbdfb781e4936101aab5d7/kabukikl.zip",
+      "sha256": "2203f7a5f3b33d9a8a526793dd63f60d99016ebd3cdd288288b831b91a4014ea",
+      "bytes": 12894359
+    },
+    {
+      "id": "mame2003plus--kizunaencounter",
+      "driver": "kizuna",
+      "title": "Kizuna Encounter - Super Tag Battle / Fu'un Super Tag Battle",
+      "source": "kizunaencounter.zip",
+      "profile": "mame2003plus",
+      "dependency": "mame2003plus",
+      "year": "1996",
+      "parent": "",
+      "video": {
+        "width": 304,
+        "height": 224,
+        "aspectx": 4,
+        "aspecty": 3
+      },
+      "path": "work/packs/mame2003plus/5a3d8c61e855c3d026aa301f/kizuna.zip",
+      "sha256": "7d2d8d5517d48b9e496b99e08da3864bb5b5367c8854aece8340f33f63468c9f",
+      "bytes": 17716947
+    },
+    {
+      "id": "mame2003plus--kof94",
+      "driver": "kof94",
+      "title": "The King of Fighters '94",
+      "source": "kof94.zip",
+      "profile": "mame2003plus",
+      "dependency": "mame2003plus",
+      "year": "1994",
+      "parent": "",
+      "video": {
+        "width": 304,
+        "height": 224,
+        "aspectx": 4,
+        "aspecty": 3
+      },
+      "path": "work/packs/mame2003plus/6c4547ab58d1fc0b17ecc5a1/kof94.zip",
+      "sha256": "5f8a888aac9cfaf7550cae084f19b5d41e9da692739577a233f19aa22f030fb7",
+      "bytes": 13609887
+    },
+    {
+      "id": "mame2003plus--kof95",
+      "driver": "kof95",
+      "title": "The King of Fighters '95 (set 1)",
+      "source": "kof95.zip",
+      "profile": "mame2003plus",
+      "dependency": "mame2003plus",
+      "year": "1995",
+      "parent": "",
+      "video": {
+        "width": 304,
+        "height": 224,
+        "aspectx": 4,
+        "aspecty": 3
+      },
+      "path": "work/packs/mame2003plus/5a81ac860c238fa387aabe86/kof95.zip",
+      "sha256": "0f576d7a22b2ccfd49b77d0ca5d1d4021796b1ff2bffb9b63922d0c91294694e",
+      "bytes": 17236202
+    },
+    {
+      "id": "mame2003plus--kof96",
+      "driver": "kof96",
+      "title": "The King of Fighters '96 (set 1)",
+      "source": "kof96.zip",
+      "profile": "mame2003plus",
+      "dependency": "mame2003plus",
+      "year": "1996",
+      "parent": "",
+      "video": {
+        "width": 304,
+        "height": 224,
+        "aspectx": 4,
+        "aspecty": 3
+      },
+      "path": "work/packs/mame2003plus/081b59cb48f6991420afcf57/kof96.zip",
+      "sha256": "2c18ca9d05ded749854e5d653acdace0067ca69e1d1249af3fc6e90c86af6377",
+      "bytes": 25130474
+    },
+    {
+      "id": "mame2003plus--kof96bootleg",
+      "driver": "kof96",
+      "title": "The King of Fighters '96 (set 1)",
+      "source": "kof96bootleg.zip",
+      "profile": "mame2003plus",
+      "dependency": "mame2003plus",
+      "year": "1996",
+      "parent": "",
+      "video": {
+        "width": 304,
+        "height": 224,
+        "aspectx": 4,
+        "aspecty": 3
+      },
+      "path": "work/packs/mame2003plus/081b59cb48f6991420afcf57/kof96.zip",
+      "sha256": "2c18ca9d05ded749854e5d653acdace0067ca69e1d1249af3fc6e90c86af6377",
+      "bytes": 25130474
+    },
+    {
+      "id": "mame2003plus--kof97",
+      "driver": "kof97",
+      "title": "The King of Fighters '97 (set 1)",
+      "source": "kof97.zip",
+      "profile": "mame2003plus",
+      "dependency": "mame2003plus",
+      "year": "1997",
+      "parent": "",
+      "video": {
+        "width": 304,
+        "height": 224,
+        "aspectx": 4,
+        "aspecty": 3
+      },
+      "path": "work/packs/mame2003plus/23fc6ff265f875aac1c47fc0/kof97.zip",
+      "sha256": "99fe4ec0320bd4bf52299b17b82017eeea496db72715700073287afe6296f559",
+      "bytes": 30806892
+    },
+    {
+      "id": "mame2003plus--kof97plus",
+      "driver": "kof97pls",
+      "title": "The King of Fighters '97 Plus (bootleg)",
+      "source": "kof97plus.zip",
+      "profile": "mame2003plus",
+      "dependency": "mame2003plus",
+      "year": "1997",
+      "parent": "kof97",
+      "video": {
+        "width": 304,
+        "height": 224,
+        "aspectx": 4,
+        "aspecty": 3
+      },
+      "path": "work/packs/mame2003plus/1f958a44179ec3bd76995acf/kof97pls.zip",
+      "sha256": "a2d2bbe6456bc223076fd1aa109119bef5877b55d52843b0f32743d53011d95e",
+      "bytes": 30809921
+    },
+    {
+      "id": "mame2003plus--kof97pluss2",
+      "driver": "kof97",
+      "title": "The King of Fighters '97 (set 1)",
+      "source": "kof97pluss2.zip",
+      "profile": "mame2003plus",
+      "dependency": "mame2003plus",
+      "year": "1997",
+      "parent": "",
+      "video": {
+        "width": 304,
+        "height": 224,
+        "aspectx": 4,
+        "aspecty": 3
+      },
+      "path": "work/packs/mame2003plus/23fc6ff265f875aac1c47fc0/kof97.zip",
+      "sha256": "99fe4ec0320bd4bf52299b17b82017eeea496db72715700073287afe6296f559",
+      "bytes": 30806892
+    },
+    {
+      "id": "mame2003plus--kof98",
+      "driver": "kof98n",
+      "title": "The King of Fighters '98 - The Slugfest - King of Fighters '98 / Dream Match Never Ends (Decrypted)",
+      "source": "kof98.zip",
+      "profile": "mame2003plus",
+      "dependency": "mame2003plus",
+      "year": "1998",
+      "parent": "kof98",
+      "video": {
+        "width": 304,
+        "height": 224,
+        "aspectx": 4,
+        "aspecty": 3
+      },
+      "path": "work/packs/mame2003plus/11f390626ecf702ce78a00fc/kof98n.zip",
+      "sha256": "eeef37916d15ce7b59b45dcdc2ad46a03aea9b4d27e4226048836a6ae66f492f",
+      "bytes": 43255452
+    },
+    {
+      "id": "mame2003plus--magicaldrop3",
+      "driver": "magdrop3",
+      "title": "Magical Drop III",
+      "source": "magicaldrop3.zip",
+      "profile": "mame2003plus",
+      "dependency": "mame2003plus",
+      "year": "1997",
+      "parent": "",
+      "video": {
+        "width": 304,
+        "height": 224,
+        "aspectx": 4,
+        "aspecty": 3
+      },
+      "path": "work/packs/mame2003plus/2403f2d0adf41763ad6a7109/magdrop3.zip",
+      "sha256": "c50bc780d796a331df37f3da4b089d5344e6429823a67b32707da928715c8b7e",
+      "bytes": 9267924
+    },
+    {
+      "id": "mame2003plus--marukosdeluxequiz",
+      "driver": "marukodq",
+      "title": "Chibi Marukochan Deluxe Quiz",
+      "source": "marukosdeluxequiz.zip",
+      "profile": "mame2003plus",
+      "dependency": "mame2003plus",
+      "year": "1995",
+      "parent": "",
+      "video": {
+        "width": 304,
+        "height": 224,
+        "aspectx": 4,
+        "aspecty": 3
+      },
+      "path": "work/packs/mame2003plus/a8a9133e114e1914233ce74a/marukodq.zip",
+      "sha256": "f0316d1d50d298450416eb6fcfab32255f472542e81f22533dd0329fe6042a49",
+      "bytes": 4811806
+    },
+    {
+      "id": "mame2003plus--metalslug1",
+      "driver": "mslug",
+      "title": "Metal Slug - Super Vehicle-001",
+      "source": "metalslug1.zip",
+      "profile": "mame2003plus",
+      "dependency": "mame2003plus",
+      "year": "1996",
+      "parent": "",
+      "video": {
+        "width": 304,
+        "height": 224,
+        "aspectx": 4,
+        "aspecty": 3
+      },
+      "path": "work/packs/mame2003plus/dbb8f4acf52f0ef747a07f8c/mslug.zip",
+      "sha256": "6a9027841b222c3474b3fc05d29d30f54568914d5bad3c41356abaef15d404c5",
+      "bytes": 13857470
+    },
+    {
+      "id": "mame2003plus--metalslug2",
+      "driver": "mslug2",
+      "title": "Metal Slug 2 - Super Vehicle-001-II",
+      "source": "metalslug2.zip",
+      "profile": "mame2003plus",
+      "dependency": "mame2003plus",
+      "year": "1998",
+      "parent": "",
+      "video": {
+        "width": 304,
+        "height": 224,
+        "aspectx": 4,
+        "aspecty": 3
+      },
+      "path": "work/packs/mame2003plus/7b024f8524c4603cdd8cc079/mslug2.zip",
+      "sha256": "854f5cd163365ebf02f3d50c1368cb9fb3a18804391385a9216031800394bddb",
+      "bytes": 18635969
+    },
+    {
+      "id": "mame2003plus--moneyidolexchanger",
+      "driver": "miexchng",
+      "title": "Money Puzzle Exchanger / Money Idol Exchanger",
+      "source": "moneyidolexchanger.zip",
+      "profile": "mame2003plus",
+      "dependency": "mame2003plus",
+      "year": "1997",
+      "parent": "",
+      "video": {
+        "width": 304,
+        "height": 224,
+        "aspectx": 4,
+        "aspecty": 3
+      },
+      "path": "work/packs/mame2003plus/eaac1bfb0c1b4f9a6e2e3a69/miexchng.zip",
+      "sha256": "a0a28fb7b19a50bbc05e9f9042dcc23084c805aebf78aea7d44bd23d7d9de4e4",
+      "bytes": 5658881
+    },
+    {
+      "id": "mame2003plus--neobomberman",
+      "driver": "neobombe",
+      "title": "Neo Bomberman",
+      "source": "neobomberman.zip",
+      "profile": "mame2003plus",
+      "dependency": "mame2003plus",
+      "year": "1997",
+      "parent": "",
+      "video": {
+        "width": 304,
+        "height": 224,
+        "aspectx": 4,
+        "aspecty": 3
+      },
+      "path": "work/packs/mame2003plus/2441c7708f373925507e6801/neobombe.zip",
+      "sha256": "01c4ee682fbb9ff42582997e36c34818841fb2b81b9e61801e9fec949a7cea5f",
+      "bytes": 6556922
+    },
+    {
+      "id": "mame2003plus--neodriftout",
+      "driver": "neodrift",
+      "title": "Neo Drift Out - New Technology",
+      "source": "neodriftout.zip",
+      "profile": "mame2003plus",
+      "dependency": "mame2003plus",
+      "year": "1996",
+      "parent": "",
+      "video": {
+        "width": 304,
+        "height": 224,
+        "aspectx": 4,
+        "aspecty": 3
+      },
+      "path": "work/packs/mame2003plus/40d5da87345d15631ab54cf4/neodrift.zip",
+      "sha256": "0644f82809708c3fe06a632dd5b1d068b74c14ff8b04c62f1b4fecd6b8daa44e",
+      "bytes": 8982657
+    },
+    {
+      "id": "mame2003plus--neogeocup98",
+      "driver": "neocup98",
+      "title": "Neo-Geo Cup '98 - The Road to the Victory",
+      "source": "neogeocup98.zip",
+      "profile": "mame2003plus",
+      "dependency": "mame2003plus",
+      "year": "1998",
+      "parent": "",
+      "video": {
+        "width": 320,
+        "height": 224,
+        "aspectx": 4,
+        "aspecty": 3
+      },
+      "path": "work/packs/mame2003plus/84126420b96de3fca5e7e7df/neocup98.zip",
+      "sha256": "6160e3c2d51e3c3a4c97581c1b5fb708ae93bd0d92830cc136bd50e9805f0981",
+      "bytes": 10701997
+    },
+    {
+      "id": "mame2003plus--neoturfmasters",
+      "driver": "turfmast",
+      "title": "Neo Turf Masters / Big Tournament Golf",
+      "source": "neoturfmasters.zip",
+      "profile": "mame2003plus",
+      "dependency": "mame2003plus",
+      "year": "1996",
+      "parent": "",
+      "video": {
+        "width": 304,
+        "height": 224,
+        "aspectx": 4,
+        "aspecty": 3
+      },
+      "path": "work/packs/mame2003plus/2990336fe76c51d5e7bc9840/turfmast.zip",
+      "sha256": "905965819f43bff59e77a04377cd620bf6390a38fc8833928ef0fccc44ba71f5",
+      "bytes": 9872226
+    },
+    {
+      "id": "mame2003plus--ninjamasters",
+      "driver": "ninjamas",
+      "title": "Ninja Master's - Haoh-ninpo-cho",
+      "source": "ninjamasters.zip",
+      "profile": "mame2003plus",
+      "dependency": "mame2003plus",
+      "year": "1996",
+      "parent": "",
+      "video": {
+        "width": 320,
+        "height": 224,
+        "aspectx": 4,
+        "aspecty": 3
+      },
+      "path": "work/packs/mame2003plus/2b9afa98036c25d735c37c75/ninjamas.zip",
+      "sha256": "ab62bda7983fcf82b94ea5ff57763b7c322cfad4accbfab8e2d96266f18cc1db",
+      "bytes": 19470371
+    },
+    {
+      "id": "mame2003plus--overtop",
+      "driver": "overtop",
+      "title": "Over Top",
+      "source": "overtop.zip",
+      "profile": "mame2003plus",
+      "dependency": "mame2003plus",
+      "year": "1996",
+      "parent": "",
+      "video": {
+        "width": 304,
+        "height": 224,
+        "aspectx": 4,
+        "aspecty": 3
+      },
+      "path": "work/packs/mame2003plus/df9866ef87ce3849b577edaa/overtop.zip",
+      "sha256": "be4aada403ba9a9e31106405d6d6204b0f5a25acec8023ef8f35d0316f781a40",
+      "bytes": 13022978
+    },
+    {
+      "id": "mame2003plus--pleasuregoal",
+      "driver": "pgoal",
+      "title": "Pleasure Goal / Futsal - 5 on 5 Mini Soccer",
+      "source": "pleasuregoal.zip",
+      "profile": "mame2003plus",
+      "dependency": "mame2003plus",
+      "year": "1996",
+      "parent": "",
+      "video": {
+        "width": 304,
+        "height": 224,
+        "aspectx": 4,
+        "aspecty": 3
+      },
+      "path": "work/packs/mame2003plus/60833d3cfdf0af31945f66c4/pgoal.zip",
+      "sha256": "4ddf5e931e090a77141919df13ef634d6fa642981ba20b62624cb1c2642acf02",
+      "bytes": 7740578
+    },
+    {
+      "id": "mame2003plus--pulstar",
+      "driver": "pulstar",
+      "title": "Pulstar",
+      "source": "pulstar.zip",
+      "profile": "mame2003plus",
+      "dependency": "mame2003plus",
+      "year": "1995",
+      "parent": "",
+      "video": {
+        "width": 320,
+        "height": 224,
+        "aspectx": 4,
+        "aspecty": 3
+      },
+      "path": "work/packs/mame2003plus/70e693a16d3766d279e68647/pulstar.zip",
+      "sha256": "0b59b1203145774fd236269691b55af904360da45f240fb3bec516002e0cb711",
+      "bytes": 19934052
+    },
+    {
+      "id": "mame2003plus--puzzlebobble1",
+      "driver": "pbobblen",
+      "title": "Puzzle Bobble / Bust-A-Move (Neo-Geo) (set 1)",
+      "source": "puzzlebobble1.zip",
+      "profile": "mame2003plus",
+      "dependency": "mame2003plus",
+      "year": "1994",
+      "parent": "",
+      "video": {
+        "width": 320,
+        "height": 224,
+        "aspectx": 4,
+        "aspecty": 3
+      },
+      "path": "work/packs/mame2003plus/50127b07c08d50b4d37b7a89/pbobblen.zip",
+      "sha256": "6d13cf9e10596b1d52b167d03ca6e5e02d466acd5d004ec3548ad064379e91d8",
+      "bytes": 1458281
+    },
+    {
+      "id": "mame2003plus--puzzlebobble2",
+      "driver": "pbobbl2n",
+      "title": "Puzzle Bobble 2 / Bust-A-Move Again (Neo-Geo)",
+      "source": "puzzlebobble2.zip",
+      "profile": "mame2003plus",
+      "dependency": "mame2003plus",
+      "year": "1999",
+      "parent": "",
+      "video": {
+        "width": 304,
+        "height": 224,
+        "aspectx": 4,
+        "aspecty": 3
+      },
+      "path": "work/packs/mame2003plus/eff5de8f5ca40d8f74e98ac7/pbobbl2n.zip",
+      "sha256": "c6b1bb8645fe45e1eb78a14804f900e706ab4f5068605bb4d09cbb6347c8c231",
+      "bytes": 8872005
+    },
+    {
+      "id": "mame2003plus--quizkingoffighters",
+      "driver": "quizkof",
+      "title": "Quiz King of Fighters",
+      "source": "quizkingoffighters.zip",
+      "profile": "mame2003plus",
+      "dependency": "mame2003plus",
+      "year": "1995",
+      "parent": "",
+      "video": {
+        "width": 304,
+        "height": 224,
+        "aspectx": 4,
+        "aspecty": 3
+      },
+      "path": "work/packs/mame2003plus/0842e9427acb21167bc2451b/quizkof.zip",
+      "sha256": "9f6db8301a62da7e2e401fc328361811cc685a4b2b06466c79ee7bd51e80c811",
+      "bytes": 9112813
+    },
+    {
+      "id": "mame2003plus--ragnagard",
+      "driver": "ragnagrd",
+      "title": "Ragnagard / Shin-Oh-Ken",
+      "source": "ragnagard.zip",
+      "profile": "mame2003plus",
+      "dependency": "mame2003plus",
+      "year": "1996",
+      "parent": "",
+      "video": {
+        "width": 320,
+        "height": 224,
+        "aspectx": 4,
+        "aspecty": 3
+      },
+      "path": "work/packs/mame2003plus/7bbaa5cf09a087fe0326f7ec/ragnagrd.zip",
+      "sha256": "c2a411762961d67d43f30924b342e9b48692013a99100e79f138c17c9652a1d7",
+      "bytes": 24183726
+    },
+    {
+      "id": "mame2003plus--realboutfatalfury1",
+      "driver": "rbff1",
+      "title": "Real Bout Fatal Fury / Real Bout Garou Densetsu",
+      "source": "realboutfatalfury1.zip",
+      "profile": "mame2003plus",
+      "dependency": "mame2003plus",
+      "year": "1995",
+      "parent": "",
+      "video": {
+        "width": 320,
+        "height": 224,
+        "aspectx": 4,
+        "aspecty": 3
+      },
+      "path": "work/packs/mame2003plus/67e2d7f37f1b2535514a0fb8/rbff1.zip",
+      "sha256": "859b005aadae5b75d890d47fab6eeb2551bead325c70c15e7566dc69c4d3ca97",
+      "bytes": 25484608
+    },
+    {
+      "id": "mame2003plus--realboutfatalfury2",
+      "driver": "rbff2",
+      "title": "Real Bout Fatal Fury 2 - The Newcomers / Real Bout Garou Densetsu 2 - The Newcomers (set 1)",
+      "source": "realboutfatalfury2.zip",
+      "profile": "mame2003plus",
+      "dependency": "mame2003plus",
+      "year": "1998",
+      "parent": "",
+      "video": {
+        "width": 320,
+        "height": 224,
+        "aspectx": 4,
+        "aspecty": 3
+      },
+      "path": "work/packs/mame2003plus/8f1c7ef2bceece2f66bc2b18/rbff2.zip",
+      "sha256": "5b0d2ce1502e28c76f0827468969c57c9d3eb439ebc8f3328b5d8886ec57986e",
+      "bytes": 33035025
+    },
+    {
+      "id": "mame2003plus--realboutfatalfuryspecial",
+      "driver": "rbffspec",
+      "title": "Real Bout Fatal Fury Special / Real Bout Garou Densetsu Special",
+      "source": "realboutfatalfuryspecial.zip",
+      "profile": "mame2003plus",
+      "dependency": "mame2003plus",
+      "year": "1996",
+      "parent": "",
+      "video": {
+        "width": 320,
+        "height": 224,
+        "aspectx": 4,
+        "aspecty": 3
+      },
+      "path": "work/packs/mame2003plus/9dd74bd7bf155d12535eb4b8/rbffspec.zip",
+      "sha256": "1c3e31aa7688d0952f26716a9a7f10c8cc42988ef3718b0f3c20cc8ce645d671",
+      "bytes": 26423439
+    },
+    {
+      "id": "mame2003plus--samuraishodown1",
+      "driver": "samsho",
+      "title": "Samurai Shodown / Samurai Spirits",
+      "source": "samuraishodown1.zip",
+      "profile": "mame2003plus",
+      "dependency": "mame2003plus",
+      "year": "1993",
+      "parent": "",
+      "video": {
+        "width": 320,
+        "height": 224,
+        "aspectx": 4,
+        "aspecty": 3
+      },
+      "path": "work/packs/mame2003plus/9204ecb9401f903c6515397c/samsho.zip",
+      "sha256": "bd084bb80afbf02b94ed6bcc2c3388f2064604098d16baada172a8364e360d1e",
+      "bytes": 8804461
+    },
+    {
+      "id": "mame2003plus--samuraishodown2",
+      "driver": "samsho2",
+      "title": "Samurai Shodown II / Shin Samurai Spirits - Haohmaru jigokuhen",
+      "source": "samuraishodown2.zip",
+      "profile": "mame2003plus",
+      "dependency": "mame2003plus",
+      "year": "1994",
+      "parent": "",
+      "video": {
+        "width": 320,
+        "height": 224,
+        "aspectx": 4,
+        "aspecty": 3
+      },
+      "path": "work/packs/mame2003plus/2771d060a4afa93284dcfa19/samsho2.zip",
+      "sha256": "81249be226e0d10fc5d59ba889fc698c02ff4661044b8a0b348aaf5e7d692b7b",
+      "bytes": 15259790
+    },
+    {
+      "id": "mame2003plus--samuraishodown3",
+      "driver": "samsho3",
+      "title": "Samurai Shodown III / Samurai Spirits - Zankurou Musouken",
+      "source": "samuraishodown3.zip",
+      "profile": "mame2003plus",
+      "dependency": "mame2003plus",
+      "year": "1995",
+      "parent": "",
+      "video": {
+        "width": 304,
+        "height": 224,
+        "aspectx": 4,
+        "aspecty": 3
+      },
+      "path": "work/packs/mame2003plus/c511a4fbce19d3a469bf676b/samsho3.zip",
+      "sha256": "25f32058e15e83f6d3120d4a9009a04b380d35688ebe0ceb23f07e29d4a9b72b",
+      "bytes": 18844301
+    },
+    {
+      "id": "mame2003plus--samuraishodown4",
+      "driver": "samsho4",
+      "title": "Samurai Shodown IV - Amakusa's Revenge / Samurai Spirits - Amakusa Kourin",
+      "source": "samuraishodown4.zip",
+      "profile": "mame2003plus",
+      "dependency": "mame2003plus",
+      "year": "1996",
+      "parent": "",
+      "video": {
+        "width": 320,
+        "height": 224,
+        "aspectx": 4,
+        "aspecty": 3
+      },
+      "path": "work/packs/mame2003plus/0ea9832818d8276ad5cb2d65/samsho4.zip",
+      "sha256": "3e9c31326dbfee96385f50cf19c80eaef0d33078e48d2ebb06141f511079f900",
+      "bytes": 24267878
+    },
+    {
+      "id": "mame2003plus--sengoku2",
+      "driver": "sengoku2",
+      "title": "Sengoku 2 / Sengoku Denshou 2",
+      "source": "sengoku2.zip",
+      "profile": "mame2003plus",
+      "dependency": "mame2003plus",
+      "year": "1993",
+      "parent": "",
+      "video": {
+        "width": 304,
+        "height": 224,
+        "aspectx": 4,
+        "aspecty": 3
+      },
+      "path": "work/packs/mame2003plus/d3304d1d55e0696134abaa03/sengoku2.zip",
+      "sha256": "87b827e537d9e547e1259f151ada62ad95e32a4b31b33e610f39e61333e7b070",
+      "bytes": 7017552
+    },
+    {
+      "id": "mame2003plus--shocktroopers1",
+      "driver": "shocktro",
+      "title": "Shock Troopers (set 1)",
+      "source": "shocktroopers1.zip",
+      "profile": "mame2003plus",
+      "dependency": "mame2003plus",
+      "year": "1997",
+      "parent": "",
+      "video": {
+        "width": 304,
+        "height": 224,
+        "aspectx": 4,
+        "aspecty": 3
+      },
+      "path": "work/packs/mame2003plus/c76f653c82a36ecef798c8f6/shocktro.zip",
+      "sha256": "9d49d1cb382189fda50716e70bf541c132155cd00ef047d19a52eab524fbbba8",
+      "bytes": 21018734
+    },
+    {
+      "id": "mame2003plus--shocktroopers2",
+      "driver": "shocktr2",
+      "title": "Shock Troopers - 2nd Squad",
+      "source": "shocktroopers2.zip",
+      "profile": "mame2003plus",
+      "dependency": "mame2003plus",
+      "year": "1998",
+      "parent": "",
+      "video": {
+        "width": 304,
+        "height": 224,
+        "aspectx": 4,
+        "aspecty": 3
+      },
+      "path": "work/packs/mame2003plus/31ea9bbb727914208cd01604/shocktr2.zip",
+      "sha256": "762d54ec161e0cb99d489f66b6891010c1baa5edd6ade6a8ca690a75fe7e47c5",
+      "bytes": 30750936
+    },
+    {
+      "id": "mame2003plus--sonicwings2",
+      "driver": "sonicwi2",
+      "title": "Aero Fighters 2 / Sonic Wings 2",
+      "source": "sonicwings2.zip",
+      "profile": "mame2003plus",
+      "dependency": "mame2003plus",
+      "year": "1994",
+      "parent": "",
+      "video": {
+        "width": 320,
+        "height": 224,
+        "aspectx": 4,
+        "aspecty": 3
+      },
+      "path": "work/packs/mame2003plus/56cc856abc13a0cdeff99d82/sonicwi2.zip",
+      "sha256": "14a695fc54c4b09861f13a44d5d3b33cb2424a44254288216d8d9dbab141ea23",
+      "bytes": 5894098
+    },
+    {
+      "id": "mame2003plus--sonicwings3",
+      "driver": "sonicwi3",
+      "title": "Aero Fighters 3 / Sonic Wings 3",
+      "source": "sonicwings3.zip",
+      "profile": "mame2003plus",
+      "dependency": "mame2003plus",
+      "year": "1995",
+      "parent": "",
+      "video": {
+        "width": 320,
+        "height": 224,
+        "aspectx": 4,
+        "aspecty": 3
+      },
+      "path": "work/packs/mame2003plus/77dfc2ed66a2302a2fff0f14/sonicwi3.zip",
+      "sha256": "ae015dbff34df49bf3bd5755499a56d458b708f2969a14235b7ef1ab193515e7",
+      "bytes": 9869703
+    },
+    {
+      "id": "mame2003plus--stakeswinner2",
+      "driver": "stakwin2",
+      "title": "Stakes Winner 2",
+      "source": "stakeswinner2.zip",
+      "profile": "mame2003plus",
+      "dependency": "mame2003plus",
+      "year": "1996",
+      "parent": "",
+      "video": {
+        "width": 320,
+        "height": 224,
+        "aspectx": 4,
+        "aspecty": 3
+      },
+      "path": "work/packs/mame2003plus/a11ea39e948eb368945d359d/stakwin2.zip",
+      "sha256": "09a8dceab7336fc20b7d387cbec04de1ee378353721196126e3f509f6529dac5",
+      "bytes": 11497647
+    },
+    {
+      "id": "mame2003plus--superdodgeball",
+      "driver": "sdodgeb",
+      "title": "Super Dodge Ball / Kunio no Nekketsu Toukyuu Densetsu",
+      "source": "superdodgeball.zip",
+      "profile": "mame2003plus",
+      "dependency": "mame2003plus",
+      "year": "1996",
+      "parent": "",
+      "video": {
+        "width": 304,
+        "height": 224,
+        "aspectx": 4,
+        "aspecty": 3
+      },
+      "path": "work/packs/mame2003plus/23c2e65e86b11ad3f20d4f3e/sdodgeb.zip",
+      "sha256": "4c516ecbe1e2c12340c65dda64113b70ee190d927d628da01fe4ccb7ef94afa5",
+      "bytes": 7773419
+    },
+    {
+      "id": "mame2003plus--supersidekicks2",
+      "driver": "ssideki2",
+      "title": "Super Sidekicks 2 - The World Championship / Tokuten Ou 2 - Real Fight Football",
+      "source": "supersidekicks2.zip",
+      "profile": "mame2003plus",
+      "dependency": "mame2003plus",
+      "year": "1994",
+      "parent": "",
+      "video": {
+        "width": 320,
+        "height": 224,
+        "aspectx": 4,
+        "aspecty": 3
+      },
+      "path": "work/packs/mame2003plus/80e791a746d98ef4b9547068/ssideki2.zip",
+      "sha256": "d59a6c328f4db1004f9d07b40fe0ff9e28a835bf5df61ff4746fb44cb4051c58",
+      "bytes": 7274875
+    },
+    {
+      "id": "mame2003plus--supersidekicks3",
+      "driver": "ssideki3",
+      "title": "Super Sidekicks 3 - The Next Glory / Tokuten Ou 3 - eikoue no michi",
+      "source": "supersidekicks3.zip",
+      "profile": "mame2003plus",
+      "dependency": "mame2003plus",
+      "year": "1995",
+      "parent": "",
+      "video": {
+        "width": 320,
+        "height": 224,
+        "aspectx": 4,
+        "aspecty": 3
+      },
+      "path": "work/packs/mame2003plus/186096b1c4fd4a6be67b2180/ssideki3.zip",
+      "sha256": "a16823f398bb7291e40246de4e2a6f0d56e13526d598ccc00ab3b30c210819c0",
+      "bytes": 10508490
+    },
+    {
+      "id": "mame2003plus--tecmoworldsoccer96",
+      "driver": "tws96",
+      "title": "Tecmo World Soccer '96",
+      "source": "tecmoworldsoccer96.zip",
+      "profile": "mame2003plus",
+      "dependency": "mame2003plus",
+      "year": "1996",
+      "parent": "",
+      "video": {
+        "width": 304,
+        "height": 224,
+        "aspectx": 4,
+        "aspecty": 3
+      },
+      "path": "work/packs/mame2003plus/06a47eb025a5f589dcf24fa6/tws96.zip",
+      "sha256": "ea79ec8c93e9fd0c3cc64f9ec02fcea030a68cd2ef4f7f9860c2a5c78ce1edac",
+      "bytes": 6524988
+    },
+    {
+      "id": "mame2003plus--thelastblade1",
+      "driver": "lastblad",
+      "title": "Last Blade / Bakumatsu Roman - Gekka no Kenshi, The (set 1)",
+      "source": "thelastblade1.zip",
+      "profile": "mame2003plus",
+      "dependency": "mame2003plus",
+      "year": "1997",
+      "parent": "",
+      "video": {
+        "width": 320,
+        "height": 224,
+        "aspectx": 4,
+        "aspecty": 3
+      },
+      "path": "work/packs/mame2003plus/f86ba424a53d7825def67037/lastblad.zip",
+      "sha256": "e2bd3d1ed60c883f325b575f61ee4ca9c96a70aa19965cbb095432db3d830cff",
+      "bytes": 28213840
+    },
+    {
+      "id": "mame2003plus--thelastblade2",
+      "driver": "lastbld2",
+      "title": "Last Blade 2 / Bakumatsu Roman - Dai Ni Maku Gekka no Kenshi, The",
+      "source": "thelastblade2.zip",
+      "profile": "mame2003plus",
+      "dependency": "mame2003plus",
+      "year": "1998",
+      "parent": "",
+      "video": {
+        "width": 320,
+        "height": 224,
+        "aspectx": 4,
+        "aspecty": 3
+      },
+      "path": "work/packs/mame2003plus/0ed3451b38df82dae388f594/lastbld2.zip",
+      "sha256": "df77fbef22e763b01d78c7c516d257e4d5697ee28f766c4c40643d2a401a9e28",
+      "bytes": 34829263
+    },
+    {
+      "id": "mame2003plus--theultimate2",
+      "driver": "ssideki4",
+      "title": "Ultimate 11 - The SNK Football Championship / Tokuten Ou - Honoo no Libero, The",
+      "source": "theultimate2.zip",
+      "profile": "mame2003plus",
+      "dependency": "mame2003plus",
+      "year": "1996",
+      "parent": "",
+      "video": {
+        "width": 320,
+        "height": 224,
+        "aspectx": 4,
+        "aspecty": 3
+      },
+      "path": "work/packs/mame2003plus/0d5fb3e20dc952283ba4a69f/ssideki4.zip",
+      "sha256": "41ff9dbce2adf916b19adbf6aa11f6bd4d793ede5392529f8af66ce862f92333",
+      "bytes": 14649759
+    },
+    {
+      "id": "mame2003plus--tophunter",
+      "driver": "tophuntr",
+      "title": "Top Hunter - Roddy and Cathy",
+      "source": "tophunter.zip",
+      "profile": "mame2003plus",
+      "dependency": "mame2003plus",
+      "year": "1994",
+      "parent": "",
+      "video": {
+        "width": 320,
+        "height": 224,
+        "aspectx": 4,
+        "aspecty": 3
+      },
+      "path": "work/packs/mame2003plus/53d8c3029d59eac27c243f3f/tophuntr.zip",
+      "sha256": "008e5c2e85e9e9af9da155c4370844eea59e64d5b7a1e8488955ddd512f8628b",
+      "bytes": 7349700
+    },
+    {
+      "id": "mame2003plus--twinklestarsprites",
+      "driver": "twinspri",
+      "title": "Twinkle Star Sprites",
+      "source": "twinklestarsprites.zip",
+      "profile": "mame2003plus",
+      "dependency": "mame2003plus",
+      "year": "1996",
+      "parent": "",
+      "video": {
+        "width": 304,
+        "height": 224,
+        "aspectx": 4,
+        "aspecty": 3
+      },
+      "path": "work/packs/mame2003plus/09774f26d525d71f7ce3dd72/twinspri.zip",
+      "sha256": "b077e206497dd2794f61aec3471b16df8e7b0709548a173c094295662bff5f4f",
+      "bytes": 9574131
+    },
+    {
+      "id": "mame2003plus--voltagefightergowcaizer",
+      "driver": "gowcaizr",
+      "title": "Voltage Fighter - Gowcaizer / Choujin Gakuen Gowcaizer",
+      "source": "voltagefightergowcaizer.zip",
+      "profile": "mame2003plus",
+      "dependency": "mame2003plus",
+      "year": "1995",
+      "parent": "",
+      "video": {
+        "width": 304,
+        "height": 224,
+        "aspectx": 4,
+        "aspecty": 3
+      },
+      "path": "work/packs/mame2003plus/088fe9149baae7238cea545a/gowcaizr.zip",
+      "sha256": "1379f362d54621b44a3a9023ba7281365e05dfc8e9e419ae3ce51f604a56b3f1",
+      "bytes": 13364810
+    },
+    {
+      "id": "mame2003plus--wakuwaku7",
+      "driver": "wakuwak7",
+      "title": "Waku Waku 7",
+      "source": "wakuwaku7.zip",
+      "profile": "mame2003plus",
+      "dependency": "mame2003plus",
+      "year": "1996",
+      "parent": "",
+      "video": {
+        "width": 304,
+        "height": 224,
+        "aspectx": 4,
+        "aspecty": 3
+      },
+      "path": "work/packs/mame2003plus/77cc11de3c4208c68f47d170/wakuwak7.zip",
+      "sha256": "3d67e193f4f26656733be9d98106db5ba59ee11a0a2872f1565202ecb61da2cc",
+      "bytes": 14958167
+    },
+    {
+      "id": "mame2003plus--worldheroes2",
+      "driver": "wh2",
+      "title": "World Heroes 2",
+      "source": "worldheroes2.zip",
+      "profile": "mame2003plus",
+      "dependency": "mame2003plus",
+      "year": "1993",
+      "parent": "",
+      "video": {
+        "width": 304,
+        "height": 224,
+        "aspectx": 4,
+        "aspecty": 3
+      },
+      "path": "work/packs/mame2003plus/45817c81a9095d643d1b04c5/wh2.zip",
+      "sha256": "70fb98ec86b3c4fefcffa74e91abb45264b21a863c6c8b474594c54b8f697927",
+      "bytes": 9601778
+    },
+    {
+      "id": "mame2003plus--worldheroes2jet",
+      "driver": "wh2j",
+      "title": "World Heroes 2 Jet",
+      "source": "worldheroes2jet.zip",
+      "profile": "mame2003plus",
+      "dependency": "mame2003plus",
+      "year": "1994",
+      "parent": "",
+      "video": {
+        "width": 304,
+        "height": 224,
+        "aspectx": 4,
+        "aspecty": 3
+      },
+      "path": "work/packs/mame2003plus/5273baf858ddc1d87607b341/wh2j.zip",
+      "sha256": "9685ab3d85c270869e4c585fbc20b51fab329dcb5cb6f606b5b02c06d50b80ac",
+      "bytes": 11626170
+    },
+    {
+      "id": "mame2003plus--worldheroesperfect",
+      "driver": "whp",
+      "title": "World Heroes Perfect",
+      "source": "worldheroesperfect.zip",
+      "profile": "mame2003plus",
+      "dependency": "mame2003plus",
+      "year": "1995",
+      "parent": "",
+      "video": {
+        "width": 320,
+        "height": 224,
+        "aspectx": 4,
+        "aspecty": 3
+      },
+      "path": "work/packs/mame2003plus/4c0f5d0ceb1bf686164ea5ef/whp.zip",
+      "sha256": "065922daa24a735562b605e899944fe3cdb8a788a4a27e931ec458824c547b8a",
+      "bytes": 15958189
+    },
+    {
+      "id": "mame2003plus--zedblade",
+      "driver": "zedblade",
+      "title": "Zed Blade / Operation Ragnarok",
+      "source": "zedblade.zip",
+      "profile": "mame2003plus",
+      "dependency": "mame2003plus",
+      "year": "1994",
+      "parent": "",
+      "video": {
+        "width": 304,
+        "height": 224,
+        "aspectx": 4,
+        "aspecty": 3
+      },
+      "path": "work/packs/mame2003plus/be4324171eabc6301c53b9ae/zedblade.zip",
+      "sha256": "b8f96ca506d2a6edc6915100984581882c89f89a00b6edb9fd9ebfbf12095879",
+      "bytes": 5406277
+    }
+  ]
 }

@@ -1,0 +1,98 @@
+// The only integration point for the pinned EmulatorJS runtime.
+let emulator;
+let runtimeLoaded;
+
+function loadRuntime(dataPath) {
+  if (runtimeLoaded) return runtimeLoaded;
+  runtimeLoaded = new Promise((resolve, reject) => {
+    const css = document.createElement("link");
+    css.rel = "stylesheet";
+    css.href = new URL("emulator.min.css", dataPath);
+    document.head.append(css);
+    const script = document.createElement("script");
+    script.src = new URL("emulator.min.js", dataPath);
+    script.onload = resolve;
+    script.onerror = () => reject(new Error("bootstrap.vendor"));
+    document.head.append(script);
+  });
+  return runtimeLoaded;
+}
+
+function asset(name, body) {
+  return new File([body], name, {type: "application/zip"});
+}
+
+window.arcadeRuntime = {
+  async boot(session, callbacks) {
+    const {core, profile, pack, bios, biosName, settings, dataPath, audit, filter, color, rom} = session;
+    document.documentElement.dataset.filter = filter;
+    window.EJS_DEBUG_XX = audit;
+    await loadRuntime(dataPath);
+    if (typeof window.EmulatorJS !== "function") throw new Error("bootstrap.vendor");
+
+    // Supply the already-verified ZIP as a File so the core sees its canonical
+    // shortname. Firmware travels through the same file object path.
+    const options = {
+      dataPath: dataPath.href,
+      system: profile.core,
+      gameUrl: asset(`${pack.driver}.zip`, rom),
+      gameName: pack.title,
+      startOnLoad: false,
+      noAutoFocus: true,
+      volume: audit ? 0 : core.volume,
+      color,
+      disableDatabases: true,
+      disableLocalStorage: true,
+      forceLegacyCores: true,
+      threads: false,
+      cacheLimit: 0,
+      controlScheme: profile.controlScheme,
+      defaultControllers: {0: {}, 1: {}, 2: {}, 3: {}},
+      defaultOptions: settings,
+      shaders: {...window.EJS_SHADERS}
+    };
+
+    class Runtime extends window.EmulatorJS {
+      async downloadBios() {
+        // The pinned BIOS loader treats File as a URL in its caching path.
+        // Write the already verified archive where the arcade core looks for it.
+        if (bios) this.gameManager.FS.writeFile("/" + biosName, new Uint8Array(bios));
+      }
+
+      startGameError(message) {
+        callbacks.error(message);
+        return super.startGameError(message);
+      }
+
+      checkForUpdates() {
+        // The runtime and core are pinned and checked by the bootstrap script.
+      }
+    }
+
+    emulator = new Runtime("#game", options);
+    const settled = new Promise(resolve => emulator.on("start", resolve));
+    emulator.startButtonClicked(emulator.elements.parent.querySelector(".ejs_start_button"));
+    await settled;
+    callbacks.ready();
+  },
+
+  input(player, index, active) {
+    if (emulator?.started) emulator.gameManager.simulateInput(player, index, Number(active));
+  },
+
+  setPaused(paused) {
+    if (emulator?.started) {
+      if (paused) emulator.pause();
+      else emulator.play();
+    }
+  },
+
+  supportsSave() {
+    return Boolean(emulator?.started && emulator.gameManager.supportsStates());
+  },
+
+  frameCount() { return emulator?.started ? emulator.gameManager.getFrameNum() : 0; },
+  getState() { return emulator.gameManager.getState(); },
+  loadState(state) { emulator.gameManager.loadState(state); },
+  setFilter(filter) { document.documentElement.dataset.filter = filter; }
+};

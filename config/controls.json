@@ -1,27 +1,47 @@
 {
   "schemaVersion": 1,
+  "actions": {
+    "up": 4, "down": 5, "left": 6, "right": 7,
+    "coin": 2, "start": 3,
+    "primary": 8, "secondary": 0, "tertiary": 9, "quaternary": 1
+  },
   "players": [
     {
       "index": 0,
       "keyboard": {
-        "up": "ArrowUp",
-        "down": "ArrowDown",
-        "left": "ArrowLeft",
-        "right": "ArrowRight",
-        "start": "Enter",
-        "select": "ShiftRight",
-        "primary": "KeyZ",
-        "secondary": "KeyX",
-        "tertiary": "KeyC"
+        "up": "ArrowUp", "down": "ArrowDown", "left": "ArrowLeft", "right": "ArrowRight",
+        "coin": "Digit5", "start": "Enter",
+        "primary": "KeyZ", "secondary": "KeyX", "tertiary": "KeyC", "quaternary": "KeyV"
       },
       "gamepad": {
-        "deadzone": 0.2,
-        "axisMap": { "x": 0, "y": 1 },
-        "buttonMap": { "start": 9, "select": 8, "primary": 2, "secondary": 3, "tertiary": 1 }
+        "index": 0, "deadzone": 0.24,
+        "axes": {
+          "up": [1, -1], "down": [1, 1], "left": [0, -1], "right": [0, 1]
+        },
+        "buttons": {
+          "up": 12, "down": 13, "left": 14, "right": 15, "coin": 8, "start": 9,
+          "primary": 0, "secondary": 1, "tertiary": 2, "quaternary": 3
+        }
+      }
+    },
+    {
+      "index": 1,
+      "keyboard": {
+        "up": "KeyI", "down": "KeyK", "left": "KeyJ", "right": "KeyL",
+        "coin": "Digit6", "start": "Digit2",
+        "primary": "KeyA", "secondary": "KeyS", "tertiary": "KeyD", "quaternary": "KeyF"
       },
-      "chords": []
+      "gamepad": {
+        "index": 1, "deadzone": 0.24,
+        "axes": {
+          "up": [1, -1], "down": [1, 1], "left": [0, -1], "right": [0, 1]
+        },
+        "buttons": {
+          "up": 12, "down": 13, "left": 14, "right": 15, "coin": 8, "start": 9,
+          "primary": 0, "secondary": 1, "tertiary": 2, "quaternary": 3
+        }
+      }
     }
   ],
-  "presets": {},
-  "conflictPolicy": "fail-fast"
+  "touchGroups": [["up", "left", "down", "right"], ["coin", "start"], ["primary", "secondary", "tertiary", "quaternary"]]
 }

@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; frame-src 'self'; img-src 'self' data:; connect-src 'self'">
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="src/style.css">
+  <title>Arcade</title>
+  <script type="module" src="src/app.js"></script>
+</head>
+<body>
+  <header class="masthead">
+    <div class="brand">
+      <span class="mark" aria-hidden="true"><i></i><i></i><i></i></span>
+      <div><h1 data-text="app.title"></h1><p data-text="app.subtitle"></p></div>
+    </div>
+    <div class="masthead-actions">
+      <select id="language" hidden></select>
+      <button id="settings-open" data-text="settings.title" class="quiet" type="button"></button>
+    </div>
+  </header>
+  <main>
+    <section class="player card" aria-labelledby="selected">
+      <header class="player-heading">
+        <div class="truncated"><h2 id="selected"></h2><p id="metadata"></p></div>
+        <div id="play-actions">
+          <button id="stop" type="button" class="quiet" data-text="player.stop" hidden></button>
+          <button id="play" type="button" class="accent" hidden></button>
+        </div>
+      </header>
+      <div id="stage" class="stage">
+        <div id="screen" class="screen" hidden></div>
+        <div id="idle" class="idle">
+          <span class="idle-display" aria-hidden="true"><i></i><i></i><i></i></span>
+          <h3 id="idle-title"></h3>
+          <p id="idle-message"></p>
+          <a id="setup" href="README.md" data-text="bootstrap.docs" hidden></a>
+        </div>
+      </div>
+      <div class="deck">
+        <div class="session-controls">
+          <label><span data-text="settings.display"></span><select id="display"></select></label>
+          <label id="core-control" hidden><span data-text="settings.core"></span><select id="core"></select></label>
+          <label id="bios-control" hidden><span data-text="settings.bios"></span><select id="bios"></select></label>
+        </div>
+        <div class="session-controls right">
+          <button id="pause" data-text="player.pause" hidden type="button"></button>
+          <button id="fullscreen" data-text="player.fullscreen" hidden type="button"></button>
+        </div>
+      </div>
+      <div class="deck utility" id="state-controls" hidden>
+        <div class="session-controls">
+          <select id="slot"></select>
+          <button id="save" data-text="save.save" type="button"></button>
+          <button id="load" data-text="save.load" type="button"></button>
+        </div>
+        <p id="state-status" role="status"></p>
+      </div>
+      <div class="touch" id="touch" hidden></div>
+    </section>
+
+    <aside class="library card" aria-labelledby="library-title">
+      <header><h2 id="library-title" data-text="library.title"></h2><p id="count" role="status"></p></header>
+      <div class="filters">
+        <input id="search" type="search" autocomplete="off">
+        <select id="filter"></select>
+      </div>
+      <ul id="games" class="games"></ul>
+      <p id="no-results" data-text="library.noResults" hidden></p>
+    </aside>
+  </main>
+  <dialog id="settings">
+    <form method="dialog" class="dialog-heading">
+      <h2 data-text="settings.title"></h2>
+      <button class="accent" data-text="settings.close"></button>
+    </form>
+    <p id="pad-status" role="status"></p>
+    <div id="bindings"></div>
+    <p id="settings-status" role="status"></p>
+    <div class="dialog-footer">
+      <button id="import" data-text="settings.import" type="button"></button>
+      <button id="export" data-text="settings.export" type="button"></button>
+      <button id="reset" data-text="settings.reset" type="button"></button>
+      <input id="import-file" type="file" accept=".json,application/json" hidden>
+    </div>
+  </dialog>
+  <p id="notice" role="status" hidden></p>
+  <noscript>JavaScript is required to load the arcade.</noscript>
+</body>
+</html>

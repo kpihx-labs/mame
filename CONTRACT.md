@@ -1,34 +1,22 @@
-# Runtime Contract — mame
+# Runtime contract
 
-## Content neutrality
-
-- The harness owns no game titles, driver names, ROM filenames, BIOS labels,
-  or content strings in code. All content identity arrives from JSON pack
-  manifests referencing immutable files inside `assets/`.
-- `assets/`, `work/`, and `target/` are never tracked. A clone without assets
-  must still build, validate config, and launch the shell with an explicit
-  "bootstrap assets" diagnostic.
-
-## Browser runtime
-
-- Browser-first WebAssembly execution (EmulatorJS / FBNeo WASM) is the single
-  supported runtime path. Neo Geo is handled as a content/driver subset of the
-  same core; no separate native install or Windows executable is required.
-- Rendering, input, audio, saves, and overlays stay inside the browser or
-  static web origin; no host service, account, telemetry, or CDN is required.
-- Browser-side save state is isolated per origin and never mutates `assets/`.
-
-## JSON configuration
-
-- Every domain in `config/` is a versioned JSON document validated before use:
-  `core`, `packs`, `controls`, `display`, `rules`, `i18n`.
-- Invalid schema versions, duplicate bindings, missing required fields, or
-  unresolved pack references fail fast with actionable errors before launch.
-- Unknown optional fields are ignored for forward compatibility; no behaviour
-  is hardcoded outside these documents.
-
-## Visual research gate
-
-- Any UI, canvas, overlay, typography, or theme change requires prior visual
-  research (capture and inspect screenshots / references, record findings in
-  `research/visual-notes.md`) and post-change visual verification.
+- The static browser runtime runs a pinned EmulatorJS core from the same
+  origin. The application uses JSON manifests for content identity, display,
+  input and runtime settings.
+- Validation runs before a launch. The selected cartridge and firmware ZIPs
+  are checked against the manifest and loaded into the isolated WASM
+  filesystem. Saves remain in origin-local IndexedDB.
+- The preparer reads `assets/` and optional local inputs in
+  `work/supplementary/`. It writes derived packs under `work/packs/` and
+  publishes JSON only after the scan. Cartridge archives remain immutable.
+- Driver selection distinguishes cartridge signatures from firmware, and
+  checks canonical CRC32 and chip size. Where official SHA-1 is available it
+  checks that signature too. Local archive identity, selected variant,
+  transformations and chip provenance are recorded in the compatibility
+  report.
+- `assets/`, `work/`, `target/`, `vendor/` and `refs/` remain out of Git.
+  The shell provides a bootstrap diagnostic when no locally prepared files
+  are available.
+- UI changes require visual research and recorded observations before
+  implementation, followed by desktop and narrow browser verification. See
+  [VISUAL_RESEARCH.md](VISUAL_RESEARCH.md).

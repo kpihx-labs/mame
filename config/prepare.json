@@ -1,0 +1,107 @@
+{
+  "schemaVersion": 1,
+  "source": "assets/roms",
+  "output": "work/packs",
+  "supplementary": "work/supplementary",
+  "report": "research",
+  "sha1Source": "vendor/mame-neogeo.cpp",
+  "firmwareArchives": [
+    "neogeo.zip",
+    "uni-bios 1.3.zip"
+  ],
+  "profiles": [
+    {
+      "id": "fbneo",
+      "firmware": "neogeo",
+      "dat": "vendor/fbneo-neogeo.dat",
+      "firmwareExtra": [
+        {
+          "name": "000-lo.lo",
+          "size": 131072,
+          "crc": "5a86cff2",
+          "sha1": "5992277debadeb64d1c1c64b0a92d9293eaf7e4a"
+        }
+      ],
+      "firmwareRequired": [
+        "000-lo.lo",
+        "sfix.sfix",
+        "sm1.sm1",
+        "sp-s3.sp1"
+      ],
+      "firmwareOptions": [
+        {
+          "id": "mvs-default",
+          "label": "Asia/Europe MVS \u00b7 ver. 6",
+          "member": "sp-s3.sp1",
+          "settings": {}
+        },
+        {
+          "id": "mvs",
+          "label": "Europe MVS",
+          "member": "sp-s2.sp1",
+          "settings": {}
+        },
+        {
+          "id": "universe13",
+          "label": "Universe BIOS 1.3",
+          "member": "uni-bios_1_3.rom",
+          "settings": {
+            "fbneo-neogeo-mode": "UNIBIOS"
+          }
+        }
+      ],
+      "preferred": {
+        "metalslug1.zip": "mslug",
+        "metalslug2.zip": "mslug2",
+        "metalslugx.zip": "mslugx",
+        "metalslug3.zip": "mslug3fd",
+        "metalslug4.zip": "mslug4",
+        "metalslug5.zip": "mslug5",
+        "kof98.zip": "kof98h",
+        "kof2002.zip": "kof2002",
+        "blazingstar.zip": "blazstar",
+        "shocktroopers1.zip": "shocktro"
+      }
+    },
+    {
+      "id": "mame2003plus",
+      "firmware": "neogeo",
+      "dat": "vendor/mame2003-plus.xml",
+      "firmwareRequired": [
+        "mamelo.lo",
+        "mame.sm1",
+        "sfix.sfx"
+      ],
+      "firmwareOptions": [
+        {
+          "id": "mvs",
+          "label": "Europe MVS",
+          "member": "sp-s2.sp1",
+          "settings": {
+            "mame2003-plus_neogeo_bios": "euro"
+          }
+        },
+        {
+          "id": "universe13",
+          "label": "Universe BIOS 1.3",
+          "member": "uni-bios_1_3.rom",
+          "settings": {
+            "mame2003-plus_neogeo_bios": "unibios13"
+          }
+        }
+      ],
+      "preferred": {
+        "metalslug1.zip": "mslug",
+        "metalslug2.zip": "mslug2",
+        "metalslugx.zip": "mslugx",
+        "metalslug3.zip": "mslug3",
+        "metalslug4.zip": "mslug4",
+        "metalslug5.zip": "mslug5",
+        "kof98.zip": "kof98",
+        "kof2002.zip": "kof2002",
+        "blazingstar.zip": "blazstar",
+        "shocktroopers1.zip": "shocktro"
+      }
+    }
+  ]
+}

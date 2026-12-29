@@ -1,18 +1,22 @@
 {
   "schemaVersion": 1,
-  "canvas": {
-    "aspectRatio": "auto",
-    "scaleMode": "integer-preferred",
-    "filter": "nearest",
-    "fullscreen": { "enabled": true, "onStart": false }
-  },
-  "overlay": {
-    "touchControls": "auto",
-    "showHud": true,
-    "focusRing": true
-  },
+  "defaultProfile": "pixel",
+  "profiles": [
+    { "id": "pixel", "label": "Native pixels", "aspect": "native", "scale": "integer", "filter": "nearest" },
+    { "id": "cabinet", "label": "Cabinet · 4:3", "aspect": "cabinet", "scale": "fit", "filter": "nearest" },
+    { "id": "crt", "label": "CRT · 4:3", "aspect": "cabinet", "scale": "fit", "filter": "crt" },
+    { "id": "fit", "label": "Native · smooth", "aspect": "native", "scale": "fit", "filter": "linear" }
+  ],
+  "fallbackRaster": { "width": 320, "height": 240, "aspectx": 4, "aspecty": 3 },
+  "touch": "auto",
+  "fullscreen": true,
   "theme": {
-    "id": "neutral-dark",
-    "tokens": {}
+    "background": "#111517",
+    "surface": "#181e21",
+    "line": "#303b3e",
+    "ink": "#eef7f4",
+    "muted": "#a7b9b6",
+    "accent": "#8df2cc",
+    "warning": "#f4ce90"
   }
 }

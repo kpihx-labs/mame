@@ -1,15 +1,10 @@
 {
   "schemaVersion": 1,
-  "behaviour": {
-    "allowSaveStates": true,
-    "allowRewind": false,
-    "pauseOnBlur": true,
-    "muteOnBlur": false,
-    "limitRomUploadBytes": 268435456
-  },
-  "limits": {
-    "maxPlayers": 2,
-    "maxConcurrentSessions": 1
-  },
-  "flags": {}
+  "allowSaveStates": true,
+  "allowRewind": false,
+  "pauseWhenHidden": true,
+  "saveOnExit": false,
+  "maxZipBytes": 268435456,
+  "maxPlayers": 4,
+  "requireDigest": true
 }

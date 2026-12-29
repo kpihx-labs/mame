@@ -1,0 +1,95 @@
+{
+  "schemaVersion": 1,
+  "files": [
+    {
+      "path": "vendor/emulatorjs/data/compression/extract7z.js",
+      "url": "https://cdn.emulatorjs.org/4.2.3/data/compression/extract7z.js",
+      "sha256": "4ac9933b995a516cb6b3ca4027db860278372a20c21c405d93ceb1998498853a",
+      "bytes": 280155
+    },
+    {
+      "path": "vendor/emulatorjs/data/compression/extractzip.js",
+      "url": "https://cdn.emulatorjs.org/4.2.3/data/compression/extractzip.js",
+      "sha256": "3cc825428724213acd43d30552a78008e0869b2326de17dee240dbff9ee2f629",
+      "bytes": 196199
+    },
+    {
+      "path": "vendor/emulatorjs/data/cores/fbneo-legacy-wasm.data",
+      "url": "https://cdn.emulatorjs.org/4.2.3/data/cores/fbneo-legacy-wasm.data",
+      "sha256": "9dbb6242c028f4179549f324688b654353881beb552292f939bc6171a0828b5f",
+      "bytes": 8272960
+    },
+    {
+      "path": "vendor/emulatorjs/data/cores/mame2003_plus-legacy-wasm.data",
+      "url": "https://cdn.emulatorjs.org/4.2.3/data/cores/mame2003_plus-legacy-wasm.data",
+      "sha256": "a01286082b7b2b83cc10e702afaf730f5effedb49e583a6ca73f59bc28b0c12a",
+      "bytes": 5388568
+    },
+    {
+      "path": "vendor/emulatorjs/data/cores/reports/fbneo.json",
+      "url": "https://cdn.emulatorjs.org/4.2.3/data/cores/reports/fbneo.json",
+      "sha256": "d2c5e07c2afc2b53937f14b721d7d025ad599d111e9627fc77e9b3fd17450e70",
+      "bytes": 119
+    },
+    {
+      "path": "vendor/emulatorjs/data/cores/reports/mame2003_plus.json",
+      "url": "https://cdn.emulatorjs.org/4.2.3/data/cores/reports/mame2003_plus.json",
+      "sha256": "bda548626942b8878beb6de3487043eea80e633bd53dd69e7bae7457373a48a1",
+      "bytes": 127
+    },
+    {
+      "path": "vendor/emulatorjs/data/emulator.min.css",
+      "url": "https://cdn.emulatorjs.org/4.2.3/data/emulator.min.css",
+      "sha256": "16406c60b2dc3b04ae9b115e308613e6f567a0cc7068e21d9d0c1e5030fb395e",
+      "bytes": 25630
+    },
+    {
+      "path": "vendor/emulatorjs/data/emulator.min.js",
+      "url": "https://cdn.emulatorjs.org/4.2.3/data/emulator.min.js",
+      "sha256": "6aec3fd7bb2721255801b0a6af02e47e78b05e28a1822b1f213aacbd348abaee",
+      "bytes": 426343
+    },
+    {
+      "path": "vendor/emulatorjs/data/loader.js",
+      "url": "https://cdn.emulatorjs.org/4.2.3/data/loader.js",
+      "sha256": "69e0903bf1e2f62ced78895e7e511fa26e11316f7eb734925c35e919ba1287b2",
+      "bytes": 7594
+    },
+    {
+      "path": "vendor/emulatorjs/data/version.json",
+      "url": "https://cdn.emulatorjs.org/4.2.3/data/version.json",
+      "sha256": "d8991427000a96fb97daefdb62178071e9bbff911760706148e584ae8d69f9e7",
+      "bytes": 126
+    },
+    {
+      "path": "vendor/fbneo-neogeo.dat",
+      "url": "https://raw.githubusercontent.com/libretro/FBNeo/2eec94f03e083dfc961f01ad8be9dad0ce148f1e/dats/FinalBurn%20Neo%20%28ClrMame%20Pro%20XML%2C%20Neogeo%20only%29.dat",
+      "sha256": "56e2d3733dd2e12e29ceae69cca73d3780f67593cd30a79508f4b42867284792",
+      "bytes": 2876287
+    },
+    {
+      "path": "vendor/mame-neogeo.cpp",
+      "url": "https://raw.githubusercontent.com/mamedev/mame/114a5f239188be9cbf965cf0d0085dd7167e6ed0/src/mame/snk/neogeo.cpp",
+      "sha256": "77324df687d4cf49c6874a9f83d6253a69f7db59404b878a51685850207afc97",
+      "bytes": 795545
+    },
+    {
+      "path": "vendor/mame2003-plus.xml",
+      "url": "https://raw.githubusercontent.com/libretro/mame2003-plus-libretro/c1de17eb547a618b99754a3d708a07dd77a42021/metadata/mame2003-plus.xml",
+      "sha256": "e1107634c5847b825d6769e19e38cee7581f2faedd213c2457580aa6a7d7303c",
+      "bytes": 21961641
+    },
+    {
+      "path": "work/playwright-core.tgz",
+      "url": "https://registry.npmjs.org/playwright-core/-/playwright-core-1.66.1.tgz",
+      "sha256": "278b23535e0c0047aba3e773dc6733320afcc029d045664ee56b6e0d272ec743",
+      "bytes": 3275857,
+      "auditOnly": true
+    }
+  ],
+  "auditPackage": {
+    "id": "playwright-core",
+    "version": "1.66.1",
+    "archive": "work/playwright-core.tgz"
+  }
+}

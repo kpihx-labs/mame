@@ -1,17 +1,31 @@
 {
   "schemaVersion": 1,
-  "engine": "emulatorjs-fbneo-wasm",
-  "timing": {
-    "fixedStepHz": 60,
-    "maxFrameSkip": 3
-  },
+  "engine": "emulatorjs",
+  "dataPath": "vendor/emulatorjs/data/",
+  "bootTimeoutMs": 30000,
+  "volume": 0.6,
   "save": {
-    "backend": "browser-storage",
-    "autosave": false,
+    "backend": "indexedDB",
     "slots": 4
   },
-  "bootstrap": {
-    "requiredPaths": ["assets/roms"],
-    "allowMissingPacks": false
+  "profiles": {
+    "fbneo": {
+      "label": "FinalBurn Neo",
+      "core": "fbneo",
+      "controlScheme": "arcade",
+      "coreFile": "cores/fbneo-legacy-wasm.data",
+      "options": {}
+    },
+    "mame2003plus": {
+      "label": "MAME 2003-Plus",
+      "core": "mame2003_plus",
+      "controlScheme": "mame",
+      "coreFile": "cores/mame2003_plus-legacy-wasm.data",
+      "options": {
+        "mame2003-plus_skip_disclaimer": "enabled",
+        "mame2003-plus_skip_warnings": "enabled",
+        "mame2003-plus_input_interface": "retropad"
+      }
+    }
   }
 }
