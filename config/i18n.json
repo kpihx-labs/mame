@@ -13,7 +13,7 @@
       "library.search": "Search games",
       "library.all": "All games",
       "library.ready": "Playable",
-      "library.blocked": "Unavailable",
+      "library.blocked": "Needs ROM / BIOS",
       "library.count": "{count} games",
       "library.noResults": "No games match these filters.",
       "player.idle": "Select a game",
@@ -96,7 +96,19 @@
       "action.seventh": "G",
       "action.eighth": "H",
       "preview.inputNeeded": "Add a verified local dump as {source} and rebuild the packs.",
-      "save.loadTimeout": "The core did not finish loading the state."
+      "save.loadTimeout": "The core did not finish loading the state.",
+      "library.try": "Ready to try",
+      "import.drop": "Drop game, parent or BIOS ZIPs here",
+      "import.select": "Select ZIP",
+      "import.filename": "Use a canonical arcade shortname, such as dino.zip.",
+      "import.invalid": "This ZIP is damaged or uses an unsupported format.",
+      "import.size": "This ZIP exceeds the import size limit.",
+      "import.success": "{count} ZIPs saved in this browser.",
+      "import.failed": "No compatible core rendered this ZIP. Check the game, parent and BIOS versions.",
+      "import.loading": "Checking local ZIPs…",
+      "import.boot": "Verifying this ZIP in the emulator…",
+      "library.local": "Imported ZIP",
+      "import.successOne": "1 ZIP saved in this browser."
     }
   }
 }

@@ -40,6 +40,34 @@
       "controlScheme": "arcade",
       "coreFile": "cores/fbalpha2012_cps2-legacy-wasm.data",
       "options": {}
+    },
+    "mame2000": {
+      "label": "MAME 2000",
+      "core": "mame2000",
+      "controlScheme": "mame",
+      "coreFile": "cores/mame2000-legacy-wasm.data",
+      "options": {}
+    },
+    "mame2010": {
+      "label": "MAME 2010",
+      "core": "mame2010",
+      "controlScheme": "mame",
+      "coreFile": "cores/mame2010-legacy-wasm.data",
+      "options": {}
+    },
+    "fbalpha2012_neogeo": {
+      "label": "FB Alpha 2012 · Neo Geo",
+      "core": "fbalpha2012_neogeo",
+      "controlScheme": "arcade",
+      "coreFile": "cores/fbalpha2012_neogeo-legacy-wasm.data",
+      "options": {}
+    },
+    "fbalpha2012": {
+      "label": "FB Alpha 2012",
+      "core": "fbalpha2012",
+      "controlScheme": "arcade",
+      "coreFile": "cores/fbalpha2012-legacy-wasm.data",
+      "options": {}
     }
   }
 }

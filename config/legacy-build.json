@@ -1,0 +1,30 @@
+{
+  "emscripten": "3.1.74",
+  "sources": {
+    "frontend": {
+      "repository": "EmulatorJS/RetroArch",
+      "revision": "12076775af6db24b7bfb808a3ced3a760adeab63",
+      "sha256": "00a42d1d570d85c42a60772a69283b40329221705d68dcc46ba0f33ef459bbc9"
+    },
+    "mame2000": {
+      "repository": "libretro/mame2000-libretro",
+      "revision": "181b42e5da0d2f0c7a2e59244f23633ed594de2e",
+      "sha256": "5420ee002c68afda1c54479ba1b80a4810705d7f4c18e5b6165bfd978968152e"
+    },
+    "mame2010": {
+      "repository": "libretro/mame2010-libretro",
+      "revision": "c5b413b71e0a290c57fc351562cd47ba75bac105",
+      "sha256": "38270732ef2b503583e96a3c83cd5ba8d4ca6510d1f24f2b00bf6703eb74070d"
+    },
+    "fbalpha2012_neogeo": {
+      "repository": "libretro/fbalpha2012_neogeo",
+      "revision": "e092097037d494c50d17c5144a2758d68538061b",
+      "sha256": "ab2258eb154e590715c081e72d84e39162a0f6f0dd2053a1d9489f79461a6d3f"
+    },
+    "fbalpha2012": {
+      "repository": "libretro/fbalpha2012",
+      "revision": "0ce31536bef3162fe7e69ff5f555334ec4913cef",
+      "sha256": "6825b86c65887fc92ba02c07059d8225113bcca7764dab84ce21da18954c33af"
+    }
+  }
+}

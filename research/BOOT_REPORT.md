@@ -1,46 +1,56 @@
 # Chromium boot audit
 
-**66 of 182 cartridge archives yielded a booting set in Chromium
-161.0.8219.4.** These correspond to **65 distinct driver IDs**.
-Gridlee booted on both FBNeo and MAME 2003-Plus. Puzzle Bobble booted
-as the Taito B-System edition in FBNeo and as the Neo Geo edition in MAME. The audit started all 117 prepared cartridge/core combinations.
+Chromium **161.0.8219.4** verified **68 of 182 local cartridge archives**.
+The increase from 66 comes from Savage Reign and Street Hoop on MAME 2000.
+Their local program, graphics, and audio chips match its older Neo Geo
+driver tables, and its firmware requirements match three verified local
+dumps. The launcher prefers the verified core for both games.
 
-| Source archive result | Count |
+| Archive result | Count |
 | --- | ---: |
-| Booted on at least one core | 66 |
-| Prepared, firmware prevented boot on its only candidate | 1 |
-| Identified candidate, exact chips missing | 30 |
-| Readable archive, no sufficiently supported driver match | 16 |
-| No valid ZIP entries recovered | 69 |
+| Booted on at least one core | 68 |
+| Complete cartridge, blocked by firmware on the available routes | 1 |
+| Identified set with missing exact chips | 28 |
+| Readable archive with no supported match | 16 |
+| No valid ZIP member recovered | 69 |
 | **Total** | **182** |
 
-| WASM profile | Attempts | Booted | Firmware rejection |
-| --- | ---: | ---: | ---: |
-| MAME 2003-Plus | 66 | 66 | 0 |
-| FinalBurn Neo | 51 | 2 | 49 |
-| FB Alpha 2012 CPS1/CPS2 | 0 | 0 | 0 |
+The audit evaluates 333 cartridge/core combinations. Its boot criterion is
+two distinct rendered frames with at least 12 quantized colors and 6% lit
+pixels, without a fatal core diagnostic. Known incomplete BIOS combinations
+are recorded as skipped unless explicitly probed with `--probe-incomplete`.
+The JSON records the package SHA-256, frame measurements and core diagnostics.
+[Per-archive audit](boot-audit.json)
 
-Two reconstructed sources boot the parent driver using chips from the
-corresponding parent archive. Those are `kof96bootleg.zip` and
-`kof97pluss2.zip`. Their original revisions are unverified. The
-`realboutfatalfury1.zip` assembly borrowed one byte-identical sample chip
-from `fatalfury3.zip`.
+| Core | Evaluated combinations | Verified boots |
+| --- | ---: | ---: |
+| MAME 2003-Plus | 66 | 66 |
+| MAME 2000 | 62 | 62 |
+| FinalBurn Neo | 51 | 2 |
+| FB Alpha 2012 | 50 | 1 |
+| FB Alpha 2012 Neo Geo | 49 | 0 |
+| MAME 2010 | 55 | 0 |
+| FB Alpha 2012 CPS1/CPS2 | 0 | 0 |
 
-KOF ’99 produced a FinalBurn Neo candidate and no complete MAME candidate.
-Chromium reported missing firmware for that FBNeo attempt. The original
-inventory includes two additional BIOS-named files outside the 182-game
-denominator. Both lack valid ZIP structures. MAME's usable firmware came from
-the local cartridge inventory.
+## Recovery evidence
 
-The harness exercises the app's real launch path. It verifies the cartridge
-and firmware checksums, runs the configured WASM and samples its rendered
-canvas. A boot needs at least two distinct frames with at least 12
-quantized colors and 6% lit pixels, and no fatal core diagnostic. The audit
-can send Coin and Start during the observation window. Zed Blade needed the
-longer window to produce qualifying frames. Boot coverage is distinct from
-the manually reviewed [interactive gameplay proofs](GAMEPLAY_PROOFS.md).
+| Archive | Evidence |
+| --- | --- |
+| Baseball Stars 2, Burning Fight, Blue’s Journey | The files have no ZIP central directory, ZIP footer, or recoverable local header. No chip bytes passed ZIP validation. |
+| Metal Slug 4 | Fourteen entries are readable. The local program, graphics, and audio revisions still lack required signatures, including the program and graphics entries in the FBNeo and MAME 2003-Plus candidates. |
+| Savage Reign | Booted using MAME 2000’s matching sound layout. The later MAME candidate requires an unavailable `059-v2.bin`. |
+| Street Hoop | Booted using MAME 2000’s matching fixed tile. The later MAME candidate requires an unavailable `079-s1.bin`. |
+| KOF ’99 | A complete cartridge candidate exists, but its compatible route requires different Neo Geo firmware. |
 
-Open [boot-audit.json](boot-audit.json) for all 182 source rows, per-core
-attempts, frame dimensions and hashes, timing and core diagnostics.
-[compatibility.json](compatibility.json) records the source byte inventory,
-chip remaps and rejected candidates.
+The preparer checks canonical chip size and CRC, plus SHA-1 where available.
+It can rename, split, join, interleave and byte-swap existing verified members
+and assemble parent or clone packs from the local inventory. The compatibility
+report lists every source ZIP, recovered members, candidate chip gaps and
+firmware provenance. [Compatibility evidence](compatibility.json)
+
+## Legacy core and import proofs
+
+- MAME 2000 started both newly playable games. [Savage Reign](../work/browser/previews/mame2000--savagereign.png) · [Street Hoop](../work/browser/previews/mame2000--streethoop.png)
+- FB Alpha 2012 started Puzzle Bobble. The Neo Geo edition loaded its WASM and rejected the Metal Slug probe because the BIOS sound program with CRC32 `94416d67` was missing. [Puzzle Bobble](../work/browser/previews/fbalpha2012--puzzlebobble1.png)
+- MAME 2010 loaded its WASM and initialized the Gridlee and Puzzle Bobble drivers. Chromium saw low-detail frontend frames instead of gameplay, so both results remain unverified. Its other 53 candidates lack verified Neo Geo firmware.
+- The ZIP importer was exercised with Gridlee in Chromium. It verified the default Playable filter, drag-and-drop, file picker, deduplication, malformed archives, a corrupted member, captured preview, and persistence after reload. [Import captures](../work/proofs/import/contact.png)

@@ -24,7 +24,7 @@ function asset(name, body) {
 
 window.arcadeRuntime = {
   async boot(session, callbacks) {
-    const {profile, pack, bios, biosName, settings, dataPath, audit, filter, color, rom, volume, sram} = session;
+    const {profile, pack, bios, biosName, parent, settings, dataPath, audit, filter, color, rom, volume, sram} = session;
     document.documentElement.dataset.filter = filter;
     window.EJS_DEBUG_XX = audit;
     await loadRuntime(dataPath);
@@ -53,10 +53,36 @@ window.arcadeRuntime = {
     };
 
     class Runtime extends window.EmulatorJS {
+      getCores() {
+        const cores = super.getCores();
+        const family = profile.controlScheme === "mame" ? "mame" : "arcade";
+        if (!cores[family].includes(profile.core)) cores[family].push(profile.core);
+        return cores;
+      }
+
       async downloadBios() {
+        if (typeof this.Module._get_video_dimensions !== "function") {
+          const raster = pack.video;
+          this.gameManager.functions.getVideoDimensions = type => type === "aspect"
+            ? raster.aspectx / raster.aspecty || 4 / 3 : raster[type] || 0;
+          const manager = this.gameManager;
+          manager.writeFile("/home/web_user/retroarch/userdata/retroarch.cfg",
+            manager.FS.readFile("/home/web_user/.config/retroarch/retroarch.cfg"));
+        }
+        // MAME 2000 derives its ROM search path from the archive directory.
+        // A ZIP placed at the filesystem root leaves that search path empty.
+        let directory = "/";
+        if (["mame2000", "mame2010"].includes(profile.core)) {
+          directory = "/roms/";
+          this.gameManager.mkdir(directory);
+          const original = this.fileName;
+          this.gameManager.FS.rename("/" + original, directory + original);
+          this.fileName = directory.slice(1) + original;
+        }
         // The pinned BIOS loader treats File as a URL in its caching path.
         // Write the already verified archive where the arcade core looks for it.
-        if (bios) this.gameManager.FS.writeFile("/" + biosName, new Uint8Array(bios));
+        if (bios) this.gameManager.FS.writeFile(directory + biosName, new Uint8Array(bios));
+        if (parent) this.gameManager.FS.writeFile(`${directory}${pack.parent}.zip`, new Uint8Array(parent));
       }
 
       startGameError(message) {
@@ -102,6 +128,35 @@ window.arcadeRuntime = {
   },
 
   frameCount() { return emulator?.started ? emulator.gameManager.getFrameNum() : 0; },
+  async verifyBoot(signal) {
+    const canvas = new OffscreenCanvas(48, 36);
+    const context = canvas.getContext("2d", {willReadFrequently: true});
+    let first;
+    while (!signal.aborted) {
+      await new Promise(resolve => setTimeout(resolve, 750));
+      signal.throwIfAborted();
+      if (this.frameCount() < 60) continue;
+      const bytes = await emulator.gameManager.screenshot();
+      signal.throwIfAborted();
+      const blob = new Blob([bytes], {type: "image/png"});
+      const image = await createImageBitmap(blob);
+      const {width, height} = image;
+      context.drawImage(image, 0, 0, 48, 36);
+      image.close();
+      const pixels = context.getImageData(0, 0, 48, 36).data;
+      const colors = new Set();
+      let lit = 0;
+      for (let offset = 0; offset < pixels.length; offset += 4) {
+        const [r, g, b] = pixels.subarray(offset, offset + 3);
+        colors.add((r >> 4) * 256 + (g >> 4) * 16 + (b >> 4));
+        if (Math.max(r, g, b) > 24) lit++;
+      }
+      if (colors.size < 12 || lit < 104) continue;
+      if (first && pixels.some((byte, index) => byte !== first[index])) return {blob, width, height};
+      first = pixels;
+    }
+    signal.throwIfAborted();
+  },
   getState() { return emulator.gameManager.getState(); },
   async loadState(state) {
     if (state.byteLength !== this.getState().byteLength) throw new Error("save.incompatible");

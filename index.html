@@ -83,6 +83,12 @@
         <input id="search" type="search" autocomplete="off">
         <select id="filter"></select>
       </div>
+      <div id="zip-drop" class="zip-drop">
+        <span data-text="import.drop"></span>
+        <button id="zip-select" type="button" data-text="import.select"></button>
+        <input id="zip-files" type="file" accept=".zip,application/zip" multiple hidden>
+      </div>
+      <p id="zip-status" role="status"></p>
       <ul id="games" class="games"></ul>
       <p id="no-results" data-text="library.noResults" hidden></p>
     </aside>

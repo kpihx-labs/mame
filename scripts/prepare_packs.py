@@ -3,12 +3,15 @@
 from __future__ import annotations
 
 import argparse
+from array import array
 from collections import Counter, defaultdict
+from concurrent.futures import ProcessPoolExecutor
 from contextlib import contextmanager
 from dataclasses import dataclass
 import hashlib
 import json
 import mmap
+import os
 from pathlib import Path
 import re
 import struct
@@ -141,12 +144,21 @@ ROM_ENTRY = re.compile(r'\{\s*"([^"]+)"\s*,\s*(0x[0-9a-f]+)\s*,\s*(0x[0-9a-f]+)\
 
 def source_tables(path):
     source = path.read_text(encoding="utf-8", errors="replace")
-    tables = {name: ROM_ENTRY.findall(body) for name, body in ROM_TABLE.findall(source)}
+    logical_lines = source.replace("\\\n", "")
+    macros = {key: body for key, body in re.findall(r"^#define[ \t]+(\w+)[ \t]+([^\n]*)", logical_lines, re.M)
+              if ROM_ENTRY.search(body)}
+    tables = {name: ROM_ENTRY.findall(re.sub(r"^\s*(\w+)\s*$", lambda match: macros.get(match[1], match[0]),
+                                             body, flags=re.M))
+              for name, body in ROM_TABLE.findall(source)}
     return source, tables
 
 
-def cps_catalog(path, family):
+def source_catalog(path, family, definitions):
     source, tables = source_tables(path)
+    firmware = next(iter(definitions), None)
+    bios = {name: {chip_record({"name": chip, "size": int(size, 16), "crc": crc})
+                   for chip, size, crc, _ in tables.get(name, ()) if int(crc, 16)}
+            for name in definitions}
     drivers = []
     for body in re.findall(r"struct BurnDriver\s+\w+\s*=\s*\{(.*?)\n\s*\};", source, re.S):
         header = re.match(r'\s*"([^"]+)"\s*,\s*(NULL|"[^"]+")\s*,[^\n]*"([^"]+)"\s*,\s*"([^"]+)', body)
@@ -161,15 +173,24 @@ def cps_catalog(path, family):
         if chips:
             drivers.append(Driver(name, title.split(r"\0")[0], year, "" if parent == "NULL" else parent.strip('"'),
                                   chips, dict(zip(("width", "height", "aspectx", "aspecty"), map(int, video.groups()))),
-                                  family=family))
+                                  firmware=firmware, family=family))
     if not drivers:
         raise ValueError(f"No working drivers found in {path.name}")
-    return sorted(drivers, key=lambda driver: driver.id), {}
+    return sorted(drivers, key=lambda driver: driver.id), bios
 
 
 def driver_catalog(path, profile):
     if "driverSource" in profile:
-        return cps_catalog(path, profile["id"])
+        return source_catalog(path, profile.get("family", profile["id"]), profile.get("firmwares", {}))
+    if "driverSources" in profile:
+        drivers, bios = [], {}
+        for entry in profile["driverSources"]:
+            family = entry["family"]
+            rows, firmware = source_catalog(confined(entry["path"], "vendor"), family,
+                                            profile.get("firmwares", {}) if family == "neogeo" else {})
+            drivers.extend(rows)
+            bios.update(firmware)
+        return drivers, bios
     root = ET.parse(path).getroot()
     nodes = {node.attrib["name"]: node for node in root if node.tag in {"game", "machine"}}
     definitions = profile.get("firmwares", {})
@@ -204,6 +225,8 @@ def driver_catalog(path, profile):
         for candidate in definitions:
             if candidate == family:
                 firmware = candidate
+        if family == "arcade" and firmware:
+            family = firmware
         records = [r for r in node.findall("rom")
                  if r.get("crc") and int(r.get("size", "0")) and r.get("status") != "nodump"
                  and r.get("optional") != "yes"]
@@ -215,6 +238,8 @@ def driver_catalog(path, profile):
         if not chips:
             continue
         display = node.find("video")
+        if display is None:
+            display = node.find("display")
         video = {}
         if display is not None:
             for field in ("width", "height", "aspectx", "aspecty"):
@@ -231,6 +256,22 @@ def transform(data, operation):
     middle = len(data) // 2
     if operation == "halves":
         return data[middle:] + data[:middle]
+    if operation in ("swap16", "swap32"):
+        words = array("H" if operation == "swap16" else "I", data)
+        words.byteswap()
+        return words.tobytes()
+    if operation in ("even-first", "odd-first"):
+        first = int(operation == "odd-first")
+        return data[first::2] + data[1 - first::2]
+    if operation in ("interleave", "interleave-reversed"):
+        output = bytearray(len(data))
+        first = int(operation == "interleave-reversed")
+        output[first::2], output[1-first::2] = data[:middle], data[middle:]
+        return bytes(output)
+    if operation == "even-lane":
+        return data[::2]
+    if operation == "odd-lane":
+        return data[1::2]
     if operation == "first-half":
         return data[:middle]
     if operation == "second-half":
@@ -293,7 +334,7 @@ def inventory(path, known, sha_catalog, mirror_sizes):
     def observe(member, data, operation):
         size = len(data)
         crc = zlib.crc32(data)
-        if crc not in known[size]:
+        if crc not in known.get(size, ()):
             return
         digest = hashlib.sha1(data).hexdigest()
         expected = sha_catalog.get(crc)
@@ -311,10 +352,15 @@ def inventory(path, known, sha_catalog, mirror_sizes):
         if size in known:
             observe(member, payload, "identity")
             if size >= 2 and size % 2 == 0:
-                observe(member, transform(payload, "halves"), "halves")
+                for operation in ("halves", "swap16", "even-first", "odd-first", "interleave", "interleave-reversed"):
+                    observe(member, transform(payload, operation), operation)
+                if size % 4 == 0:
+                    observe(member, transform(payload, "swap32"), "swap32")
         if size >= 2 and size % 2 == 0 and size // 2 in known:
             observe(member, transform(payload, "first-half"), "first-half")
             observe(member, transform(payload, "second-half"), "second-half")
+            observe(member, transform(payload, "even-lane"), "even-lane")
+            observe(member, transform(payload, "odd-lane"), "odd-lane")
         if size >= 4 and size % 4 == 0 and size // 4 in known:
             quarter = size // 4
             for offset in range(0, size, quarter):
@@ -332,11 +378,12 @@ def inventory(path, known, sha_catalog, mirror_sizes):
             if not adjacent:
                 continue
             right, _ = adjacent
-            right_bytes = right.read()
-            if zlib.crc32(right_bytes, left_crc) not in known[size * 2]:
-                continue
+            left_bytes, right_bytes = left.read(), right.read()
             combined = Member(path, f"{left.name} + {right.name}", 0, joined=(left, right))
-            observe(combined, left.read() + right_bytes, "identity")
+            payload = left_bytes + right_bytes
+            observe(combined, payload, "identity")
+            for operation in ("halves", "interleave", "interleave-reversed"):
+                observe(combined, transform(payload, operation), operation)
 
     offsets = set()
     try:
@@ -374,6 +421,15 @@ def inventory(path, known, sha_catalog, mirror_sizes):
     concatenate()
     evidence["recognizedMembers"] = len({hit.member for group in hits.values() for hit in group})
     return hits, evidence
+
+
+def init_inventory(known, sha_catalog, mirror_sizes):
+    global inventory_metadata
+    inventory_metadata = known, sha_catalog, mirror_sizes
+
+
+def scan_source(path):
+    return inventory(path, *inventory_metadata)
 
 
 def pick(chip, available):
@@ -448,9 +504,12 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--inventory-only", action="store_true", help="Report verified matches without writing pack ZIPs or config")
     parser.add_argument("--previews", action="store_true", help="Resolve and cache arcade artwork after the pack build")
+    parser.add_argument("--workers", type=int, default=min(4, os.cpu_count() or 1), help="Independent ZIP readers")
     args = parser.parse_args()
     if args.inventory_only and args.previews:
         parser.error("--previews requires a manifest build")
+    if not 1 <= args.workers <= 8:
+        parser.error("--workers must be between 1 and 8")
     settings = json.loads((CONFIG / "prepare.json").read_text())
     if settings.get("schemaVersion") != 1:
         raise ValueError("prepare.json: unsupported schemaVersion")
@@ -479,14 +538,19 @@ def main():
             SAFE_ID.fullmatch(firmware) for firmware in profile.get("firmwares", {})
         ):
             raise ValueError(f"Invalid build profile {key!r}")
-        dat = confined(profile.get("dat") or profile["driverSource"], "vendor")
+        spec = profile.get("dat") or profile.get("driverSource") or profile["driverSources"][0]["path"]
+        dat = confined(spec, "vendor")
         drivers, bios = driver_catalog(dat, profile)
         sets = {chip for driver in drivers for chip in driver.chips}
         sets.update(chip for entries in bios.values() for chip in entries)
         all_hashes.update(chip.crc for chip in sets)
         for chip in sets:
             known[chip.size].add(chip.crc)
-        profiles.append((profile, drivers, bios, sha256(dat)))
+        digest = sha256(dat)
+        if "driverSources" in profile:
+            hashes = [sha256(confined(entry["path"], "vendor")) for entry in profile["driverSources"]]
+            digest = hashlib.sha256("".join(hashes).encode()).hexdigest()
+        profiles.append((profile, drivers, bios, digest))
     mame = confined(settings["sha1Source"], "vendor").read_text()
     sha_catalog = defaultdict(set)
     for crc, digest in re.findall(r"CRC\(([a-fA-F0-9]{8})\)\s+SHA1\(([a-fA-F0-9]{40})\)", mame):
@@ -499,14 +563,17 @@ def main():
     sources = {}
     pool = defaultdict(list)
     supplementary_inputs = sorted(supplementary.glob("*.zip"))
-    for path in [*inputs, *supplementary_inputs]:
+    paths = [*inputs, *supplementary_inputs]
+    for path in paths:
         if not path.resolve().is_relative_to(source if path in inputs else supplementary):
             raise ValueError(f"Input symlink escapes inventory: {path.name}")
-        own, evidence = inventory(path, known, sha_catalog, mirror_sizes)
-        sources[path] = own, evidence
-        for key, hits in own.items():
-            pool[key].extend(hits)
-        print(f"{path.name}: {evidence['recognizedMembers']} recognized entries", flush=True)
+    with ProcessPoolExecutor(max_workers=args.workers, initializer=init_inventory,
+                             initargs=(known, sha_catalog, mirror_sizes)) as executor:
+        for path, (own, evidence) in zip(paths, executor.map(scan_source, paths)):
+            sources[path] = own, evidence
+            for key, hits in own.items():
+                pool[key].extend(hits)
+            print(f"{path.name}: {evidence['recognizedMembers']} recognized entries", flush=True)
 
     manifest = {"schemaVersion": 1, "root": settings["output"], "dependencies": [], "packs": []}
     report = {"schemaVersion": 1, "sources": [sources[p][1] for p in inputs if p.name not in firmware_archives],
@@ -580,6 +647,15 @@ def main():
     report["firmwareSources"] = [sources[p][1] for p in inputs if p.name in firmware_archives]
     json_write(report_dir / "compatibility.json", report)
     if not args.inventory_only:
+        imports = defaultdict(dict)
+        for profile, drivers, _, _ in profiles:
+            for driver in drivers:
+                imports[driver.id][profile["id"]] = {
+                    "title": driver.title, "year": driver.year, "parent": driver.parent,
+                    "family": driver.family, "firmware": driver.firmware, "video": driver.video,
+                }
+        with atomic_file(ROOT / "work" / "import-index.json") as index:
+            json.dump(imports, index, ensure_ascii=False, separators=(",", ":"))
         manifest_path = CONFIG / "packs.json"
         if manifest_path.is_file():
             previous = json.loads(manifest_path.read_text())

@@ -2,7 +2,9 @@
 
 Arcade runs locally owned cartridge and arcade packs in a static browser
 app. EmulatorJS 4.2.3 runs pinned FinalBurn Neo, MAME 2003-Plus and FB Alpha
-2012 CPS1/CPS2 WebAssembly cores. FBNeo also covers Neo Geo MVS, CPS3 and PGM.
+2012 CPS1/CPS2 WebAssembly cores. The local build also provides MAME 2000,
+MAME 2010 and the general and Neo Geo editions of FB Alpha 2012.
+FBNeo covers Neo Geo MVS, CPS3 and PGM.
 The launcher, display profiles, bindings, firmware
 selection, runtime rules and language catalogues are driven by JSON.
 
@@ -23,6 +25,11 @@ inventory is also documented in the [read-only project asset mirror](https://dri
 ```sh
 python3 scripts/fetch_runtime.py && python3 scripts/prepare_packs.py --previews
 ```
+
+Build the additional legacy WASM cores locally with
+`bash scripts/build_legacy_cores.sh`. The inputs are pinned in
+`config/legacy-build.json`. The build installs its SDK under `work/legacy-build/`
+and places the resulting bundles under `vendor/emulatorjs/data/cores/`.
 
 The cache command downloads the emulator, WASM cores and upstream ROM
 metadata. It checks the byte count and SHA-256 of every download against
@@ -50,7 +57,7 @@ gameplay captures are used when upstream art is unavailable. Use `--offline`
 to rebuild with cached art and local captures.
 
 The catalog includes discovered archives and requested titles awaiting
-local dumps. It has artwork for **193/193 entries**, including the **66**
+local dumps. It has artwork for **194/194 entries**, including the **68**
 with a verified Chromium boot. Artwork for a title awaiting a dump comes
 from the thumbnail index. A gameplay capture appears separately in the proof
 report.
@@ -58,6 +65,17 @@ report.
 [Libretro MAME thumbnails](https://github.com/libretro-thumbnails/MAME).
 
 ## Playing
+
+The library opens on **Playable**, which lists titles with a verified boot.
+Use **All games** to see prepared and unverified imports, or **Needs ROM / BIOS**
+to see titles without a verified route. For a browser-only import, drop ZIPs
+on the library's drop area or choose **Select ZIP**. Keep the driver's shortname
+as the filename, for example `dino.zip`. You can supply a split-set parent
+and its BIOS in the same drop. Imports are checked for ZIP structure and
+member CRCs and kept in the current origin's IndexedDB. Select **Play game**
+to test the available cores. A successful boot remembers the core and captures
+an in-browser preview. Browser imports use the supplied layouts; run the
+local preparer for mixed revisions, damaged containers and chip-layout changes.
 
 Select **Play game** from the library tile or player heading. Automatic routing
 prefers a compatible core with a verified boot and tries the next complete
@@ -93,6 +111,7 @@ preferences and bindings.
 | [i18n.json](config/i18n.json) | Language catalogues and fallback order |
 | [prepare.json](config/prepare.json) | Input locations, pinned DAT profiles, firmware requirements and preferred variants |
 | [fetch.json](config/fetch.json) | Locked upstream runtime and metadata files |
+| [legacy-build.json](config/legacy-build.json) | Source revisions and checksums for the locally built WASM cores |
 | [previews.json](config/previews.json) | Pinned artwork sources and explicit archive-to-driver aliases |
 | [proofs.json](config/proofs.json) | Flagship inputs and browser capture settings |
 
@@ -111,6 +130,7 @@ TMPDIR="$PWD/work/browser/tmp" PLAYWRIGHT_BROWSERS_PATH="$PWD/work/browser/insta
 PLAYWRIGHT_BROWSERS_PATH="$PWD/work/browser/install" node scripts/browser_audit.mjs
 PLAYWRIGHT_BROWSERS_PATH="$PWD/work/browser/install" node scripts/browser_audit.mjs --proofs
 PLAYWRIGHT_BROWSERS_PATH="$PWD/work/browser/install" node scripts/browser_player_check.mjs
+PLAYWRIGHT_BROWSERS_PATH="$PWD/work/browser/install" node scripts/browser_import_check.mjs
 ```
 
 The server must be running during the audit. Use `--url` for a different port.

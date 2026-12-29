@@ -39,7 +39,7 @@
           "options": [
             {
               "id": "mvs-default",
-              "label": "Asia/Europe MVS \u00b7 ver. 6",
+              "label": "Asia/Europe MVS · ver. 6",
               "member": "sp-s3.sp1",
               "settings": {}
             },
@@ -133,6 +133,90 @@
     {
       "id": "cps2",
       "driverSource": "vendor/fbalpha2012-cps2.c"
+    },
+    {
+      "id": "mame2000",
+      "dat": "vendor/mame2000.xml",
+      "firmwares": {
+        "neogeo": {
+          "required": [
+            "neo-geo.rom",
+            "ng-sfix.rom",
+            "ng-sm1.rom"
+          ]
+        }
+      }
+    },
+    {
+      "id": "mame2010",
+      "dat": "vendor/mame2010.xml",
+      "firmwares": {
+        "neogeo": {
+          "required": [
+            "000-lo.lo",
+            "sfix.sfix",
+            "sm1.sm1",
+            "sp-s2.sp1"
+          ]
+        },
+        "pgm": {
+          "required": [
+            "pgm_t01s.rom",
+            "pgm_m01s.rom",
+            "pgm_p01s.u20"
+          ]
+        }
+      }
+    },
+    {
+      "id": "fbalpha2012_neogeo",
+      "driverSource": "vendor/fbalpha2012-neogeo.cpp",
+      "family": "neogeo",
+      "firmwares": {
+        "neogeo": {
+          "required": [
+            "000-lo.lo",
+            "sfix.sfix",
+            "sm1.sm1",
+            "sp-s2.sp1"
+          ]
+        }
+      }
+    },
+    {
+      "id": "fbalpha2012",
+      "driverSources": [
+        {
+          "path": "vendor/fbalpha2012-full-neogeo.cpp",
+          "family": "neogeo"
+        },
+        {
+          "path": "vendor/fbalpha2012-full-cps1.cpp",
+          "family": "cps1"
+        },
+        {
+          "path": "vendor/fbalpha2012-full-cps2.cpp",
+          "family": "cps2"
+        },
+        {
+          "path": "vendor/fbalpha2012-full-cps3.cpp",
+          "family": "cps3"
+        },
+        {
+          "path": "vendor/fbalpha2012-full-arcade.cpp",
+          "family": "arcade"
+        }
+      ],
+      "firmwares": {
+        "neogeo": {
+          "required": [
+            "000-lo.lo",
+            "sfix.sfix",
+            "sm1.sm1",
+            "sp-s2.sp1"
+          ]
+        }
+      }
     }
   ]
 }

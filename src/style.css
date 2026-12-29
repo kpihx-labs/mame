@@ -120,6 +120,21 @@ main { display: grid; grid-template-columns: minmax(0, 1fr) minmax(315px, 39%); 
 .filters { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 6px; padding: 0 13px 13px; }
 .filters input { width: 100%; }
 .filters select { max-width: 114px; }
+.zip-drop {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: .6rem;
+  margin: 0 13px 10px;
+  padding: .5rem;
+  border: 1px dashed var(--line);
+  border-radius: 7px;
+  color: var(--muted);
+}
+.zip-drop[data-drag="true"] { border-color: var(--accent); color: var(--ink); }
+.zip-drop button { flex-shrink: 0; color: var(--accent); }
+#zip-status { margin: 0 13px 8px; overflow-wrap: anywhere; color: var(--muted); font-size: .8rem; }
+#zip-status:empty { display: none; }
 .games {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(132px, 1fr));

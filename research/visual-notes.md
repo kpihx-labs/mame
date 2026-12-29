@@ -86,3 +86,16 @@ the core and volume controls above bindings, and wrapping save controls.
 The narrow Cadillacs and Dinosaurs card shows the requested dump name next
 to its preview. Compare the saved, fresh-boot and restored Metal Slug
 frames in the [player check contact sheet](../work/proofs/player-check/contact-final.png).
+
+## Local ZIP import
+
+The desktop and Pixel 7 baselines are in `work/baseline/import-contact.png`.
+The library opens on the mixed grid, so unavailable entries compete with
+playable games in the first row. The filter sits beside search and remains
+reachable on both widths. Place the ZIP drop area directly below those
+filters, use the existing accent for the picker and drop highlight, and put
+import feedback above the grid. The player keeps its existing Play action.
+
+The Chromium follow-up confirmed the ZIP picker remains visible at narrow
+width and that the browser capture appears on the imported tile after reload.
+[Desktop and narrow import captures](../work/proofs/import/contact.png).

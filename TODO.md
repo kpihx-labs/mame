@@ -26,15 +26,24 @@
 - [x] Pin FB Alpha 2012 CPS1/CPS2 and cover arcade-wide matches through FBNeo
       and MAME 2003-Plus. Route automatically, with per-game core selection.
 - [x] Verify 66 boots from 182 local archives. Add playable Gridlee and
-      artwork for all 193 library entries, including the 11 dump requests.
+      artwork for all 194 library entries, including the 12 dump requests.
 - [x] Keep Play available per title and add save-file import and export.
 - [x] Reopen a Metal Slug mission from an IndexedDB slot across a page reload.
       Export and reimport a file. Verify settings persistence, CRT,
       fullscreen and the mobile touch deck in Chromium.
+- [x] Open the library on verified games and add a ZIP drop area and file
+      picker with IndexedDB storage, boot-based routing and preview capture.
+- [x] Extend verified repacking to byte-order and lane layouts and add
+      older MAME and FB Alpha driver metadata.
+- [x] Verify 68 boots from 182 local archives. Add Savage Reign and Street
+      Hoop through MAME 2000.
 - [ ] Obtain verified local dumps for the sources and firmware currently
       blocked by missing bytes or incompatible revisions.
 - [ ] Boot-test CPS1/CPS2 specialist cores and FBNeo CPS3/PGM with compatible
       authorized dumps.
+- [ ] Complete an FB Alpha 2012 Neo Geo gameplay test with its required BIOS.
+- [ ] Resolve the MAME 2010 frontend display after driver initialization and
+      confirm interactive gameplay in Chromium.
 - [ ] Verify a data-bearing SRAM round trip and support core-private
       arcade NVRAM where needed.
 - [ ] Verify frame-exact restoration across the WASM cores. The current

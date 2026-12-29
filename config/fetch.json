@@ -133,6 +133,54 @@
       "url": "https://raw.githubusercontent.com/libretro/FBNeo/2eec94f03e083dfc961f01ad8be9dad0ce148f1e/src/burn/drv/capcom/d_cps1.cpp",
       "bytes": 1334103,
       "sha256": "1e3f44fb60d4f0a4da03c9b22539a351423c987ca5b863fb24dd00ef47fb8469"
+    },
+    {
+      "path": "vendor/mame2000.xml",
+      "url": "https://raw.githubusercontent.com/libretro/mame2000-libretro/181b42e5da0d2f0c7a2e59244f23633ed594de2e/metadata/MAME%200.37b5%20XML.dat",
+      "bytes": 2450014,
+      "sha256": "696b3a91669c5478cf3604f20f167b98601b538bc3f6dd270d0a164d7ffe53cf"
+    },
+    {
+      "path": "vendor/mame2010.xml",
+      "url": "https://raw.githubusercontent.com/libretro/mame2010-libretro/c5b413b71e0a290c57fc351562cd47ba75bac105/metadata/mame2010.xml",
+      "bytes": 43352284,
+      "sha256": "20eb4b0a9404cc2b0df6489d0370e215ec5f3d255c1321f7037df899dfdeec36"
+    },
+    {
+      "path": "vendor/fbalpha2012-neogeo.cpp",
+      "url": "https://raw.githubusercontent.com/libretro/fbalpha2012_neogeo/e092097037d494c50d17c5144a2758d68538061b/src/burn/drv/neogeo/d_neogeo.cpp",
+      "bytes": 631711,
+      "sha256": "ae133e609cd499075d37040dc679d9e4d50afb6031a8ed5ad8fca7b5217853df"
+    },
+    {
+      "path": "vendor/fbalpha2012-full-neogeo.cpp",
+      "url": "https://raw.githubusercontent.com/libretro/fbalpha2012/0ce31536bef3162fe7e69ff5f555334ec4913cef/svn-current/trunk/src/burn/drv/neogeo/d_neogeo.cpp",
+      "bytes": 614567,
+      "sha256": "a8664abe472ffba0e82852ce939efda65899ad846e964bfeeb823de5b5d823de"
+    },
+    {
+      "path": "vendor/fbalpha2012-full-cps1.cpp",
+      "url": "https://raw.githubusercontent.com/libretro/fbalpha2012/0ce31536bef3162fe7e69ff5f555334ec4913cef/svn-current/trunk/src/burn/drv/capcom/d_cps1.cpp",
+      "bytes": 828433,
+      "sha256": "c81cda9572d93b0c33f3ab41794199ee9f00e1201914047330c8e7636408d6a9"
+    },
+    {
+      "path": "vendor/fbalpha2012-full-cps2.cpp",
+      "url": "https://raw.githubusercontent.com/libretro/fbalpha2012/0ce31536bef3162fe7e69ff5f555334ec4913cef/svn-current/trunk/src/burn/drv/capcom/d_cps2.cpp",
+      "bytes": 569222,
+      "sha256": "f28f31c91ffd8c5b6fe8e4ddccfaa848860afd1cbe8b272ab0d5bcb654e1c07d"
+    },
+    {
+      "path": "vendor/fbalpha2012-full-cps3.cpp",
+      "url": "https://raw.githubusercontent.com/libretro/fbalpha2012/0ce31536bef3162fe7e69ff5f555334ec4913cef/svn-current/trunk/src/burn/drv/cps3/d_cps3.cpp",
+      "bytes": 61428,
+      "sha256": "cae9af092849c0726bd1015a4cc73341f6e86cd301b73d2c88675efc7184f8d7"
+    },
+    {
+      "path": "vendor/fbalpha2012-full-arcade.cpp",
+      "url": "https://raw.githubusercontent.com/libretro/fbalpha2012/0ce31536bef3162fe7e69ff5f555334ec4913cef/svn-current/trunk/src/burn/drv/taito/d_taitob.cpp",
+      "bytes": 132812,
+      "sha256": "41f10bcc3240fa4ef7040b32aec531343bbfb3c6e349aa8ea182c2b2fae97dd2"
     }
   ],
   "auditPackage": {

@@ -11,6 +11,7 @@ const {values} = parseArgs({options: {
   chromium: {type: "string"},
   workers: {type: "string", default: "3"},
   source: {type: "string", multiple: true},
+  "probe-incomplete": {type: "boolean"},
   proofs: {type: "boolean"},
   screenshots: {type: "boolean"}
 }});
@@ -47,6 +48,16 @@ const base = new URL(values.url);
 if (!["http:", "https:"].includes(base.protocol)) throw new Error("--url must be an HTTP(S) origin");
 let browserVersion;
 const method = sha(JSON.stringify({version: 3, coreConfig, controls, viewport}));
+const coreDigests = new Map(await Promise.all(Object.entries(coreConfig.profiles).map(async ([id, profile]) => {
+  const body = await readFile(dir(coreConfig.dataPath + profile.coreFile)).catch(() => undefined);
+  return [id, body && sha(body)];
+})));
+const assetLock = await read("config/fetch.json");
+const lockedProfiles = Object.fromEntries(Object.entries(coreConfig.profiles).filter(([id, profile]) =>
+  assetLock.files.some(asset => asset.path === coreConfig.dataPath + profile.coreFile && asset.sha256 === coreDigests.get(id))));
+const lockedMethod = sha(JSON.stringify({version: 3, coreConfig: {...coreConfig, profiles: lockedProfiles}, controls, viewport}));
+const previous = await read("research/boot-audit.json").catch(() => ({archives: []}));
+const previousAttempts = new Map(previous.archives.flatMap(row => row.attempts.map(item => [item.id, item])));
 
 function sha(buffer) {
   return createHash("sha256").update(buffer).digest("hex");
@@ -124,8 +135,11 @@ async function audit(pack) {
   const diagnostics = {fatal: [], warnings: [], driver: [], files: []};
   const start = Date.now();
   const result = {id: pack.id, driver: pack.driver, profile: pack.profile, source: pack.source,
-    method, packSha256: pack.sha256, firmwareSha256: dependencies.get(pack.dependency)?.sha256,
+    method, coreSha256: coreDigests.get(pack.profile), packSha256: pack.sha256, firmwareSha256: dependencies.get(pack.dependency)?.sha256,
     firmwareStatus: dependencies.get(pack.dependency)?.status ?? "ready", frames: [], diagnostics};
+  if (result.firmwareStatus !== "ready" && !values["probe-incomplete"]) {
+    return {...result, status: "missing-firmware", skipped: true, detail: dependencies.get(pack.dependency).missing.join(", ")};
+  }
   let browser;
   try {
     browser = await launch();
@@ -186,10 +200,16 @@ async function runAudit() {
       const pack = jobs[index];
       const resultPath = `work/browser/results/${pack.id}.json`;
       const cached = await read(resultPath).catch(() => null);
+      const historical = previousAttempts.get(pack.id);
+      const lockedBoot = Object.hasOwn(lockedProfiles, pack.profile) && historical?.method === lockedMethod
+        && historical.status === "booted" && historical.packSha256 === pack.sha256
+        && historical.firmwareSha256 === dependencies.get(pack.dependency)?.sha256 && !values.screenshots;
       const item = cached?.packSha256 === pack.sha256 && cached.firmwareSha256 === dependencies.get(pack.dependency)?.sha256
+        && cached.coreSha256 === coreDigests.get(pack.profile)
         && cached.method === method && ["booted", "missing-firmware"].includes(cached.status)
+        && (!values["probe-incomplete"] || !cached.skipped)
         && (!values.screenshots || cached.status !== "booted" || cached.preview)
-        ? cached : await audit(pack);
+        ? cached : lockedBoot ? {...historical, method, coreSha256: coreDigests.get(pack.profile)} : await audit(pack);
       browserVersion ??= item.browser;
       item.browser = browserVersion;
       await writeJSON(resultPath, item);
@@ -205,7 +225,15 @@ async function runAudit() {
     const status = attempts.some(item => item.status === "booted") ? "booted"
       : attempts.length ? "boot-failed" : statuses.every(item => item === "unreadable-archive") ? "unreadable-archive"
         : statuses.includes("missing-chips") ? "missing-chips" : statuses.includes("ambiguous-driver") ? "ambiguous-driver" : "unrecognized";
-    return {source: row.source, status, preparation, attempts};
+    const candidateGaps = Object.fromEntries(Object.entries(compatibility.profiles).flatMap(([id, profile]) => {
+      const closest = profile.archives.find(entry => entry.source === row.source)?.candidates?.[0];
+      return closest?.missing.length ? [[id, {driver: closest.driver, missing: closest.missing.length}]] : [];
+    }));
+    return {source: row.source, status, preparation,
+      sourceEvidence: {container: row.container, readableMembers: row.validEntries, recognizedMembers: row.recognizedMembers,
+        localHeaderFound: row.zipSignatures ? row.zipSignatures["504b0304"]?.first >= 0 : undefined,
+        candidateGaps},
+      attempts};
   });
   const count = items => Object.fromEntries([...new Set(items.map(item => item.status))].sort().map(status =>
     [status, items.filter(item => item.status === status).length]));

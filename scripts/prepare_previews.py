@@ -139,7 +139,8 @@ def catalog_drivers():
     by_name = defaultdict(set)
     prepare = read(CONFIG / "prepare.json")
     for profile in prepare["profiles"]:
-        drivers, _ = driver_catalog(confined(profile.get("dat") or profile["driverSource"], "vendor"), profile)
+        path = profile.get("dat") or profile.get("driverSource") or profile["driverSources"][0]["path"]
+        drivers, _ = driver_catalog(confined(path, "vendor"), profile)
         for driver in drivers:
             catalog[driver.id].append(driver)
             for name in base_names(driver.title):

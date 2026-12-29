@@ -1,5 +1,6 @@
 import {readConfig, settingsBundle, translator, validate, withSettings} from "./config.js";
 import {exchangeState, readSaveFile, saveFile} from "./states.js";
+import {importStore, inspectZip, previewUrl} from "./imports.js";
 
 const $ = id => document.getElementById(id);
 const ui = Object.fromEntries([...document.querySelectorAll("[id]")].map(node => [node.id, node]));
@@ -17,6 +18,7 @@ let groups = new Map(), catalog = new Map(), dependencies = new Map(), listButto
 let paused = false, autoPaused = false, captureKey = null, cacheAbsent = false;
 let volume, pendingSave = Promise.resolve(), saveImport;
 let corePreferences = {};
+let imported = [], importIndex = {}, importIndexReady, importing = false;
 const active = new Map();
 
 function text(id, value) { $(id).textContent = value; }
@@ -77,7 +79,7 @@ function previewTile(entry, selected = false) {
       text("preview-kind", t("preview.unavailable"));
     }
   };
-  image.src = endpoint(art.path);
+  image.src = art.data ?? endpoint(art.path);
   tile.append(image);
   return tile;
 }
@@ -98,8 +100,9 @@ function activePack() {
 }
 
 const independent = {status: "ready", options: [], missing: []};
-function dependency(pack) { return pack.dependency === null ? independent : dependencies.get(pack.dependency); }
-function playable(pack) { return dependency(pack)?.status === "ready"; }
+function dependency(pack) { return pack.localFirmware ?? (pack.dependency === null ? independent : dependencies.get(pack.dependency)); }
+function playable(pack) { return (pack.local || !cacheAbsent) && dependency(pack)?.status === "ready"; }
+function verified(pack) { return playable(pack) && pack.verified === true; }
 const cleanKey = code => code.replace(/^Key|^Digit|^Arrow/, "");
 
 function renderLanguage() {
@@ -108,7 +111,7 @@ function renderLanguage() {
   document.title = t("app.title");
   for (const node of document.querySelectorAll("[data-text]")) node.textContent = t(node.dataset.text);
   const oldMode = ui.filter.value;
-  populate(ui.filter, [["all", t("library.all")], ["ready", t("library.ready")], ["blocked", t("library.blocked")]], oldMode);
+  populate(ui.filter, [["ready", t("library.ready")], ["all", t("library.all")], ["blocked", t("library.blocked")]], oldMode);
   ui.filter.setAttribute("aria-label", t("library.title"));
   ui.search.placeholder = t("library.search");
   ui.search.setAttribute("aria-label", t("library.search"));
@@ -126,7 +129,7 @@ function renderLibrary() {
   const mode = ui.filter.value;
   const rows = [...catalog.values()].filter(entry => {
     const packs = groups.get(entry.source) ?? [];
-    const ready = packs.some(playable);
+    const ready = packs.some(verified);
     if ((mode === "ready" && !ready) || (mode === "blocked" && ready)) return false;
     return [entry, ...packs].some(({title, source, driver, year}) =>
       `${title} ${source} ${driver} ${year}`.toLocaleLowerCase(language).includes(query));
@@ -139,8 +142,10 @@ function renderLibrary() {
     button.dataset.source = entry.source;
     button.setAttribute("aria-pressed", entry.source === selected);
     button.title = entry.title;
-    const ready = groups.get(entry.source)?.some(playable);
-    const metadata = make("small", [entry.year, t(ready ? "library.ready" : "library.blocked")].filter(Boolean).join(" · "));
+    const packs = groups.get(entry.source) ?? [];
+    const ready = packs.some(verified);
+    const metadata = make("small", [entry.year, entry.local ? t("library.local") : "", t(ready ? "library.ready"
+      : packs.some(playable) ? "library.try" : "library.blocked")].filter(Boolean).join(" · "));
     metadata.className = "tile-meta";
     metadata.dataset.ready = Boolean(ready);
     button.append(previewTile(entry), make("span", entry.title), metadata);
@@ -205,7 +210,7 @@ function renderSelection() {
   if (!entry) {
     idle(t("bootstrap.missing"), t("bootstrap.hint"), true);
     status("empty");
-  } else if (!groups.size || cacheAbsent) {
+  } else if (!pack?.local && (!groups.size || cacheAbsent)) {
     showPreview(entry, t("bootstrap.missing"), true);
     status("empty");
   } else if (!pack) {
@@ -247,12 +252,16 @@ const endpoint = path => new URL(path, root);
 const hex = data => Array.from(new Uint8Array(data), byte => byte.toString(16).padStart(2, "0")).join("");
 
 async function checkedAsset(entry, signal) {
-  const response = await fetch(endpoint(entry.path), {signal, cache: "no-store"});
-  if (!response.ok) throw new Error(t("bootstrap.pack", {path: entry.path}));
-  const body = await response.arrayBuffer();
-  if (body.byteLength !== entry.bytes || (config.rules.requireDigest
+  let body;
+  if (entry.file) body = await entry.file.arrayBuffer();
+  else {
+    const response = await fetch(endpoint(entry.path), {signal, cache: "no-store"});
+    if (!response.ok) throw new Error(t("bootstrap.pack", {path: entry.path}));
+    body = await response.arrayBuffer();
+  }
+  if (body.byteLength !== entry.bytes || ((entry.file || config.rules.requireDigest)
       && hex(await crypto.subtle.digest("SHA-256", body)) !== entry.sha256)) {
-    throw new Error(t("bootstrap.pack", {path: entry.path}));
+    throw new Error(t("bootstrap.pack", {path: entry.path ?? entry.file.name}));
   }
   return body;
 }
@@ -283,7 +292,7 @@ async function start(attempt) {
     return;
   }
   const pack = attempt ?? activePack();
-  if (!pack || cacheAbsent || (!probe && !playable(pack))) {
+  if (!pack || (!probe && !playable(pack))) {
     announce(ui["selection-preview"].hidden ? ui["idle-message"].textContent : ui["preview-detail"].textContent);
     return;
   }
@@ -293,7 +302,9 @@ async function start(attempt) {
   const profile = config.core.profiles[pack.profile];
   const firmware = dependency(pack);
   const choice = firmware.options.find(item => item.id === ui.bios.value);
-  const ticket = {pack, ready: false, key: JSON.stringify([pack.profile, pack.sha256, firmware.sha256, choice?.id])};
+  const identity = [pack.profile, pack.sha256, firmware.sha256, choice?.id];
+  if (pack.parentFile) identity.push(pack.parentFile.sha256);
+  const ticket = {pack, ready: false, key: JSON.stringify(identity)};
   session = ticket;
   const controller = new AbortController();
   launchController = controller;
@@ -324,13 +335,15 @@ async function start(attempt) {
       void start(next);
       return;
     }
-    idle(pack.title, t(error));
+    if (pack.local) text("zip-status", t("import.failed"));
+    idle(pack.title, t(pack.local ? "import.failed" : error));
     status("error", error);
   }
   try {
-    const [rom, bios, sram] = await Promise.all([
+    const [rom, bios, parent, sram] = await Promise.all([
       checkedAsset(pack, signal),
-      firmware.path ? checkedAsset(firmware, signal) : undefined,
+      firmware.path || firmware.file ? checkedAsset(firmware, signal) : undefined,
+      pack.parentFile ? checkedAsset(pack.parentFile, signal) : undefined,
       probe ? undefined : pendingSave.then(() => exchangeState(sramKey(ticket))).catch(error => {
         announce(error.message);
         return undefined;
@@ -347,13 +360,31 @@ async function start(attempt) {
     frame.contentWindow.addEventListener("keyup", handleKey, true);
     frame.contentWindow.addEventListener("blur", releaseKeyboard);
     await runtime().boot({
-      profile, pack, rom, bios, biosName: firmware.path?.split("/").at(-1), sram,
+      profile, pack, rom, bios, biosName: firmware.name ?? firmware.path?.split("/").at(-1), parent, sram,
       dataPath, audit: probe, volume, filter: currentDisplay().filter, color: config.display.theme.accent,
       settings: {...profile.options, ...choice?.settings, rewindEnabled: config.rules.allowRewind ? "enabled" : "disabled"}
     }, {
       error: fail,
       saveError(error) { if (session === ticket) announce(t(error)); },
-      ready() {
+      async ready() {
+        if (pack.local && !pack.verified) {
+          text("zip-status", t("import.boot"));
+          try {
+            const image = await runtime().verifyBoot(signal);
+            if (session !== ticket || ticket.failed) return;
+            const record = pack.local;
+            const preview = {data: await previewUrl(image.blob), width: image.width, height: image.height, kind: "capture"};
+            if (session !== ticket || ticket.failed) return;
+            const updated = {...record, verification: {...record.verification, [pack.profile]: ticket.key}, preview};
+            await importStore("readwrite", store => store.put(updated));
+            Object.assign(record, updated);
+            pack.verified = true;
+            catalog.get(pack.source).preview = preview;
+            ordered.sort((left, right) => Number(Boolean(right.verified)) - Number(Boolean(left.verified)));
+            text("zip-status", "");
+            renderLibrary();
+          } catch (error) { fail(error.message); return; }
+        }
         if (session !== ticket || ticket.failed) return;
         clearTimeout(timeout);
         ticket.ready = true;
@@ -673,6 +704,86 @@ function renderSettings() {
   ui.bindings.replaceChildren(...entries);
 }
 
+function addImportedPacks() {
+  const files = new Map([...imported].sort((a, b) => a.addedAt - b.addedAt).map(record => [record.driver, record]));
+  for (const record of imported) {
+    if (record.firmware) continue;
+    const source = `import/${record.sha256}/${record.driver}`;
+    const candidates = Object.hasOwn(importIndex, record.driver) ? importIndex[record.driver] : undefined;
+    const fallback = config.packs.packs.filter(pack => pack.driver === record.driver);
+    const profiles = candidates ? Object.keys(candidates) : [...new Set([
+      ...fallback.map(pack => pack.profile), ...Object.keys(config.core.profiles)
+    ])];
+    const packs = profiles.filter(profile => Object.hasOwn(config.core.profiles, profile)).map(profile => {
+      const meta = candidates?.[profile] ?? fallback.find(pack => pack.profile === profile) ?? {};
+      const bios = files.get(meta.firmware);
+      const dependencyId = meta.dependency ?? (meta.firmware === "neogeo" ? profile
+        : meta.firmware ? `${profile}-${meta.firmware}` : null);
+      const builtIn = !cacheAbsent && dependencies.get(dependencyId);
+      const localFirmware = bios ? {...independent, ...bios, name: `${bios.driver}.zip`,
+        options: builtIn?.options ?? []} : builtIn || (dependencyId
+        ? {status: "missing-firmware", missing: [`${meta.firmware ?? "neogeo"}.zip`], options: []}
+        : independent);
+      const parentFile = files.get(meta.parent);
+      const choice = localFirmware.options[0]?.id;
+      const identity = [profile, record.sha256, localFirmware.sha256, choice];
+      if (parentFile) identity.push(parentFile.sha256);
+      return {...meta, source, profile, dependency: null, localFirmware, parentFile, local: record,
+        driver: record.driver, title: meta.title ?? record.driver, video: meta.video ?? {},
+        verified: record.verification?.[profile] === JSON.stringify(identity),
+        file: record.file, bytes: record.bytes, sha256: record.sha256};
+    }).sort((left, right) => Number(Boolean(right.verified)) - Number(Boolean(left.verified)));
+    groups.set(source, packs);
+    const first = packs[0];
+    catalog.set(source, {source, driver: record.driver, local: true, title: first?.title ?? record.driver,
+      year: first?.year ?? "", preview: record.preview
+        ?? [...catalog.values()].find(entry => entry.driver === record.driver && entry.source !== source)?.preview});
+  }
+}
+
+function loadImportIndex() {
+  importIndexReady ??= fetch(endpoint("work/import-index.json"))
+    .then(response => response.ok ? response.json() : {})
+    .then(index => { importIndex = index; })
+    .catch(() => {});
+  return importIndexReady;
+}
+
+async function importFiles(files) {
+  if (!files.length || importing) return;
+  importing = true;
+  text("zip-status", t("import.loading"));
+  const errors = [];
+  const games = [];
+  let count = 0;
+  try {
+    await loadImportIndex();
+    for (const file of files) {
+      try {
+        const record = await inspectZip(file, config.rules.maxZipBytes);
+        const existing = imported.find(entry => entry.sha256 === record.sha256 && entry.driver === record.driver);
+        if (!existing) {
+          record.id = `${record.driver}/${record.sha256}`;
+          record.addedAt = Date.now();
+          await importStore("readwrite", store => store.put(record));
+          imported.push(record);
+        }
+        count++;
+        if (!record.firmware) games.push(`import/${record.sha256}/${record.driver}`);
+      } catch (error) { errors.push(`${file.name} · ${t(error.message)}`); }
+    }
+    addImportedPacks();
+    if (games.length) {
+      ui.filter.value = "all";
+      ui.search.value = "";
+      if (!session) select(games[0]);
+    } else if (selected && !session) select(selected);
+    renderLibrary();
+    const summary = count ? t(count === 1 ? "import.successOne" : "import.success", {count}) : "";
+    text("zip-status", [summary, ...errors].filter(Boolean).join(" "));
+  } finally { importing = false; }
+}
+
 function download(blob, filename) {
   const url = URL.createObjectURL(blob);
   const link = make("a");
@@ -695,6 +806,30 @@ function setCore(value) {
 }
 
 function bindEvents() {
+  ui["zip-select"].onclick = () => ui["zip-files"].click();
+  ui["zip-files"].onchange = () => {
+    void importFiles([...ui["zip-files"].files]);
+    ui["zip-files"].value = "";
+  };
+  for (const type of ["dragover", "drop"]) {
+    document.addEventListener(type, event => {
+      if (event.dataTransfer?.types.includes("Files")) event.preventDefault();
+    });
+  }
+  ui["zip-drop"].ondragover = event => {
+    if (!event.dataTransfer?.types.includes("Files")) return;
+    event.preventDefault();
+    event.dataTransfer.dropEffect = "copy";
+    ui["zip-drop"].dataset.drag = "true";
+  };
+  ui["zip-drop"].ondragleave = event => {
+    if (!ui["zip-drop"].contains(event.relatedTarget)) delete ui["zip-drop"].dataset.drag;
+  };
+  ui["zip-drop"].ondrop = event => {
+    event.preventDefault();
+    delete ui["zip-drop"].dataset.drag;
+    void importFiles([...event.dataTransfer.files]);
+  };
   ui.play.onclick = () => start();
   ui.stop.onclick = () => stop();
   ui.core.onchange = () => setCore(ui.core.value);
@@ -842,9 +977,17 @@ async function init() {
   populate(ui.display, config.display.profiles.map(entry => [entry.id, entry.label]),
     storage.read("arcade-display") ?? config.display.defaultProfile);
   t = translator(i18n, language);
+  if (!probe) {
+    try { imported = await importStore("readonly", store => store.getAll()); }
+    catch (error) { text("zip-status", error.message); }
+    if (imported.length) {
+      await loadImportIndex();
+      addImportedPacks();
+    }
+  }
   bindEvents();
   const requested = config.packs.packs.find(pack => pack.id === params.get("pack"));
-  const firstPlayable = [...catalog.keys()].find(source => groups.get(source)?.some(playable));
+  const firstPlayable = [...catalog.keys()].find(source => groups.get(source)?.some(verified));
   const requestedSource = params.get("game") ?? storage.read("arcade-game");
   select(requested?.source ?? (catalog.has(requestedSource) ? requestedSource : firstPlayable)
     ?? catalog.keys().next().value, requested?.profile);

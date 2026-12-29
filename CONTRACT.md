@@ -11,6 +11,10 @@
 - The preparer reads `assets/` and optional local inputs in
   `work/supplementary/`. It writes derived packs under `work/packs/` and
   publishes JSON only after the scan. Cartridge archives remain immutable.
+- The browser accepts user-supplied ZIPs under canonical shortnames. It
+  validates the container and member CRCs, then stores the archives in
+  origin-local IndexedDB. Imported titles enter the Playable filter after
+  a successful runtime probe, with a locally generated preview.
 - Driver selection distinguishes cartridge signatures from firmware, and
   checks canonical CRC32 and chip size. Where official SHA-1 is available it
   checks that signature too. Local archive identity, selected variant,
