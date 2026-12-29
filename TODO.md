@@ -37,11 +37,15 @@
       older MAME and FB Alpha driver metadata.
 - [x] Verify 68 boots from 182 local archives. Add Savage Reign and Street
       Hoop through MAME 2000.
-- [ ] Obtain verified local dumps for the sources and firmware currently
-      blocked by missing bytes or incompatible revisions.
+- [x] Verify the 84 ExtraMAME ZIPs, import the ten new cartridge archives
+      and prepare the Neo Geo and PGM firmware from the local BIOS dumps.
+- [x] Verify 78 boots from 192 local archives and artwork for all 204
+      catalog entries.
+- [x] Verify FB Alpha 2012 Neo Geo in Chromium with the prepared BIOS.
+- [ ] Obtain verified local dumps for the cartridge archives still blocked
+      by missing bytes or incompatible revisions.
 - [ ] Boot-test CPS1/CPS2 specialist cores and FBNeo CPS3/PGM with compatible
       authorized dumps.
-- [ ] Complete an FB Alpha 2012 Neo Geo gameplay test with its required BIOS.
 - [ ] Resolve the MAME 2010 frontend display after driver initialization and
       confirm interactive gameplay in Chromium.
 - [ ] Verify a data-bearing SRAM round trip and support core-private

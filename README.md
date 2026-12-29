@@ -37,6 +37,10 @@ The comparison writes an ignored JSON report under `work/mounted-library/`
 with ZIP integrity and identical local archives. A staged dump with a new
 filename and byte signature can go into `assets/roms/`. A replacement
 chip or BIOS for an existing title can go into `work/supplementary/`.
+Keep BIOS-only collections in the supplementary directory so the library
+counts cartridge archives rather than firmware. The preparer matches BIOS
+members by chip signatures. For example, it emits a verified
+`asia-s3.rom` as `sp-s3.sp1` for FBNeo when the size and CRC match.
 See the [mounted-source audit](research/BOOT_REPORT.md#mounted-source-check)
 for the latest inventory result.
 
@@ -71,7 +75,7 @@ gameplay captures are used when upstream art is unavailable. Use `--offline`
 to rebuild with cached art and local captures.
 
 The catalog includes discovered archives and requested titles awaiting
-local dumps. It has artwork for **194/194 entries**, including the **68**
+local dumps. It has artwork for **204/204 entries**, including the **78**
 with a verified Chromium boot. Artwork for a title awaiting a dump comes
 from the thumbnail index. A gameplay capture appears separately in the proof
 report.
@@ -149,8 +153,10 @@ PLAYWRIGHT_BROWSERS_PATH="$PWD/work/browser/install" node scripts/browser_import
 
 The server must be running during the audit. Use `--url` for a different port.
 Per-pack checkpoints are in `work/browser/results/`. Use `--source` to
-audit selected archives while leaving the full report intact. A full audit
-captures fallback artwork for newly booted games. Run the preview resolver
+audit selected archives while leaving the full report intact. Use `--resume`
+to reuse completed checkpoints when the pack, firmware, core and audit criteria
+still match. A full audit captures fallback artwork for newly booted games.
+Run the preview resolver
 afterward to use those captures where the thumbnail indexes have no match.
 The player check requires the local Gridlee and Metal Slug 1 packs and records
 screenshots and save evidence under `work/proofs/player-check/`.

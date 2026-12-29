@@ -165,6 +165,7 @@
     {"source": "metalslug4.zip", "sequence": "platform"},
     {"source": "metalslug5.zip", "sequence": "platform"},
     {"source": "kof98.zip", "sequence": "fighter"},
+    {"source": "kof99.zip", "sequence": "fighter"},
     {"source": "kof2002.zip", "sequence": "fighter"},
     {"source": "blazingstar.zip", "sequence": "shooter"},
     {"source": "shocktroopers1.zip", "sequence": "runGun"},

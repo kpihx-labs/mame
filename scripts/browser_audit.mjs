@@ -11,6 +11,7 @@ const {values} = parseArgs({options: {
   chromium: {type: "string"},
   workers: {type: "string", default: "3"},
   source: {type: "string", multiple: true},
+  resume: {type: "boolean"},
   "probe-incomplete": {type: "boolean"},
   proofs: {type: "boolean"},
   screenshots: {type: "boolean"}
@@ -58,6 +59,32 @@ const lockedProfiles = Object.fromEntries(Object.entries(coreConfig.profiles).fi
 const lockedMethod = sha(JSON.stringify({version: 3, coreConfig: {...coreConfig, profiles: lockedProfiles}, controls, viewport}));
 const previous = await read("research/boot-audit.json").catch(() => ({archives: []}));
 const previousAttempts = new Map(previous.archives.flatMap(row => row.attempts.map(item => [item.id, item])));
+// These driver-specific limits are backed by Chromium captures of the games.
+// Only use them when MAME confirms the requested driver.
+const lowPalette = {
+  btlecity: {colors: 8, litRatio: 0.1},
+  cstlevna: {colors: 9, litRatio: 0.1},
+  iceclmbj: {colors: 5, litRatio: 0.06},
+  invad2ct: {colors: 6, litRatio: 0.06},
+  pacplus: {colors: 7, litRatio: 0.06},
+  robby: {colors: 4, litRatio: 0.1},
+  spiders: {colors: 5, litRatio: 0.015}
+};
+
+function frameLimits(pack) {
+  if (pack.profile === "mame2003plus" && Object.hasOwn(lowPalette, pack.driver)) return lowPalette[pack.driver];
+}
+
+function packMethod(pack) {
+  const limits = frameLimits(pack);
+  return limits ? sha(JSON.stringify({method, limits})) : method;
+}
+
+function visibleFrames(pack, frames, drivers) {
+  const confirmed = drivers.some(line => line.endsWith(`Matched game driver: ${pack.driver}`));
+  const limits = (confirmed && frameLimits(pack)) || {colors: 12, litRatio: 0.06};
+  return frames.filter(frame => frame.colors >= limits.colors && frame.litRatio >= limits.litRatio);
+}
 
 function sha(buffer) {
   return createHash("sha256").update(buffer).digest("hex");
@@ -131,20 +158,19 @@ async function bind(page, pack) {
   return {status, detail, canvas: page.frameLocator("#screen iframe").locator("#game canvas").first()};
 }
 
-async function audit(pack) {
+async function audit(pack, browser) {
   const diagnostics = {fatal: [], warnings: [], driver: [], files: []};
   const start = Date.now();
   const result = {id: pack.id, driver: pack.driver, profile: pack.profile, source: pack.source,
-    method, coreSha256: coreDigests.get(pack.profile), packSha256: pack.sha256, firmwareSha256: dependencies.get(pack.dependency)?.sha256,
+    method: packMethod(pack), coreSha256: coreDigests.get(pack.profile), packSha256: pack.sha256, firmwareSha256: dependencies.get(pack.dependency)?.sha256,
     firmwareStatus: dependencies.get(pack.dependency)?.status ?? "ready", frames: [], diagnostics};
   if (result.firmwareStatus !== "ready" && !values["probe-incomplete"]) {
     return {...result, status: "missing-firmware", skipped: true, detail: dependencies.get(pack.dependency).missing.join(", ")};
   }
-  let browser;
+  let context;
   try {
-    browser = await launch();
     browserVersion = browser.version();
-    const context = await browser.newContext({viewport});
+    context = await browser.newContext({viewport});
     const page = await context.newPage();
     collectDiagnostics(page, diagnostics);
     const run = await bind(page, pack);
@@ -155,18 +181,19 @@ async function audit(pack) {
       return result;
     }
     const input = controls.players[0].keyboard;
-    for (const [index, delay] of [7700, 850, 900, 1100, 1300, 1500, 3200, 3200, 4000].entries()) {
+    const hold = frameLimits(pack) ? 250 : 95;
+    for (const [index, delay] of [3200, 1500, 1600, 1800, 1300, 1500, 3200, 3200, 4000].entries()) {
       if (diagnostics.fatal.length) break;
       await page.waitForTimeout(delay);
       if (index < 4 || index >= 6) {
-        await page.keyboard.press(input.coin, {delay: 95});
-        await page.keyboard.press(input.start, {delay: 95});
+        await page.keyboard.press(input.coin, {delay: hold});
+        await page.keyboard.press(input.start, {delay: hold});
       }
       result.frames.push(await sample(page, run.canvas));
-      const playableFrames = result.frames.filter(frame => frame.colors >= 12 && frame.litRatio >= 0.06);
+      const playableFrames = visibleFrames(pack, result.frames, diagnostics.driver);
       if (new Set(playableFrames.map(frame => frame.sha256)).size >= 2) break;
     }
-    const visible = result.frames.filter(frame => frame.colors >= 12 && frame.litRatio >= 0.06);
+    const visible = visibleFrames(pack, result.frames, diagnostics.driver);
     const independent = new Set(visible.map(frame => frame.sha256));
     const fatal = result.firmwareStatus !== "ready" ? "missing-firmware" : "core-error";
     result.status = diagnostics.fatal.length ? fatal : visible.length < 2 ? "black-or-low-detail"
@@ -181,7 +208,7 @@ async function audit(pack) {
     result.status = result.firmwareStatus !== "ready" && diagnostics.fatal.length ? "missing-firmware" : "harness-error";
   } finally {
     result.elapsedMs = Date.now() - start;
-    await browser?.close().catch(error => diagnostics.warnings.push(error.message.slice(0, 420)));
+    await context?.close().catch(error => diagnostics.warnings.push(error.message.slice(0, 420)));
   }
   return result;
 }
@@ -194,28 +221,40 @@ async function runAudit() {
   await mkdir(dir("work/browser/previews"), {recursive: true});
   let next = 0;
   await Promise.all(Array.from({length: Math.min(workers, jobs.length)}, async () => {
-    for (;;) {
-      const index = next++;
-      if (index >= jobs.length) return;
-      const pack = jobs[index];
-      const resultPath = `work/browser/results/${pack.id}.json`;
-      const cached = await read(resultPath).catch(() => null);
-      const historical = previousAttempts.get(pack.id);
-      const lockedBoot = Object.hasOwn(lockedProfiles, pack.profile) && historical?.method === lockedMethod
-        && historical.status === "booted" && historical.packSha256 === pack.sha256
-        && historical.firmwareSha256 === dependencies.get(pack.dependency)?.sha256 && !values.screenshots;
-      const item = cached?.packSha256 === pack.sha256 && cached.firmwareSha256 === dependencies.get(pack.dependency)?.sha256
-        && cached.coreSha256 === coreDigests.get(pack.profile)
-        && cached.method === method && ["booted", "missing-firmware"].includes(cached.status)
-        && (!values["probe-incomplete"] || !cached.skipped)
-        && (!values.screenshots || cached.status !== "booted" || cached.preview)
-        ? cached : lockedBoot ? {...historical, method, coreSha256: coreDigests.get(pack.profile)} : await audit(pack);
-      browserVersion ??= item.browser;
-      item.browser = browserVersion;
-      await writeJSON(resultPath, item);
-      results.set(item.id, item);
-      console.log(`[${results.size}/${jobs.length}] ${item.id} ${item.status}`);
-    }
+    let browser;
+    try {
+      for (;;) {
+        const index = next++;
+        if (index >= jobs.length) return;
+        const pack = jobs[index];
+        const resultPath = `work/browser/results/${pack.id}.json`;
+        const cached = await read(resultPath).catch(() => null);
+        const historical = previousAttempts.get(pack.id);
+        const lockedBoot = !frameLimits(pack) && Object.hasOwn(lockedProfiles, pack.profile) && historical?.method === lockedMethod
+          && historical.status === "booted" && historical.packSha256 === pack.sha256
+          && historical.firmwareSha256 === dependencies.get(pack.dependency)?.sha256 && !values.screenshots;
+        const reusable = cached?.packSha256 === pack.sha256 && cached.firmwareSha256 === dependencies.get(pack.dependency)?.sha256
+          && cached.coreSha256 === coreDigests.get(pack.profile)
+          && cached.method === packMethod(pack)
+          && (["booted", "missing-firmware"].includes(cached.status)
+            || (values.resume && ["black-or-low-detail", "static-frame", "core-error"].includes(cached.status)))
+          && (!values["probe-incomplete"] || !cached.skipped)
+          && (!values.screenshots || cached.status !== "booted" || cached.preview);
+        let item;
+        if (reusable) item = cached;
+        else if (lockedBoot) item = {...historical, method, coreSha256: coreDigests.get(pack.profile)};
+        else {
+          const skip = dependencies.get(pack.dependency)?.status === "missing-firmware" && !values["probe-incomplete"];
+          if (!skip && !browser?.isConnected()) browser = await launch();
+          item = await audit(pack, browser);
+        }
+        browserVersion ??= item.browser;
+        item.browser = browserVersion;
+        await writeJSON(resultPath, item);
+        results.set(item.id, item);
+        console.log(`[${results.size}/${jobs.length}] ${item.id} ${item.status}`);
+      }
+    } finally { await browser?.close().catch(() => {}); }
   }));
   const outcome = rows.map(row => {
     const attempts = jobs.filter(item => item.source === row.source).map(item => results.get(item.id));
@@ -267,7 +306,8 @@ async function captureProof(flag, attempts) {
   }
   const folder = `work/proofs/${pack.source.replace(/\.zip$/i, "")}`;
   await mkdir(dir(folder), {recursive: true});
-  const captureMethod = sha(JSON.stringify({version: 2, pack: pack.sha256, proof, controls, method}));
+  const captureMethod = sha(JSON.stringify({version: 3, pack: pack.sha256, core: good.coreSha256,
+    firmware: good.firmwareSha256, proof, controls, method: packMethod(pack)}));
   const checkpoint = await read(`${folder}/capture.json`).catch(() => null);
   if (checkpoint?.captureMethod === captureMethod && !values.screenshots) {
     return checkpoint;
@@ -323,7 +363,7 @@ async function captureProof(flag, attempts) {
 async function runProofs() {
   const result = await read("research/boot-audit.json");
   const sample = values.source ? await read("work/boot-audit-sample.json").catch(() => ({archives: []})) : {archives: []};
-  const attempts = new Map([...sample.archives, ...result.archives].map(row => [row.source, row]));
+  const attempts = new Map([...result.archives, ...sample.archives].map(row => [row.source, row]));
   const flags = proof.flagships.filter(item => !values.source || values.source.includes(item.source));
   const rows = new Array(flags.length);
   let next = 0;

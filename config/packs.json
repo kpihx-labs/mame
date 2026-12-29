@@ -5,33 +5,43 @@
     {
       "id": "fbneo",
       "profile": "fbneo",
-      "status": "missing-firmware",
-      "missing": [
-        "sfix.sfix",
-        "sm1.sm1",
-        "sp-s3.sp1"
-      ],
+      "status": "ready",
+      "missing": [],
       "options": [
+        {
+          "id": "mvs-default",
+          "label": "Asia/Europe MVS · ver. 6",
+          "member": "sp-s3.sp1",
+          "settings": {}
+        },
         {
           "id": "mvs",
           "label": "Europe MVS",
           "member": "sp-s2.sp1",
           "settings": {}
+        },
+        {
+          "id": "universe13",
+          "label": "Universe BIOS 1.3",
+          "member": "uni-bios_1_3.rom",
+          "settings": {
+            "fbneo-neogeo-mode": "UNIBIOS"
+          }
         }
       ],
-      "path": "work/packs/fbneo/de7a00a1e7f2bb073aaaf2bb/neogeo.zip",
-      "sha256": "05383bf0ea421f836c7a5ff65accc36d2965a39d52e645a62593e318af8d179c",
-      "bytes": 35576
+      "path": "work/packs/fbneo/c4ab8dcbcd29e659b8d06d14/neogeo.zip",
+      "sha256": "96afea2d7a21f28f6bb846ead162d211df6c5ffdd6e72e71c3ba0a04e8b09bac",
+      "bytes": 1432850
     },
     {
       "id": "fbneo-pgm",
       "profile": "fbneo",
-      "status": "missing-firmware",
-      "missing": [
-        "pgm_m01s.rom",
-        "pgm_t01s.rom"
-      ],
-      "options": []
+      "status": "ready",
+      "missing": [],
+      "options": [],
+      "path": "work/packs/fbneo/d8eeabec8f0a31b21d6a3cb1/pgm.zip",
+      "sha256": "ab3470832da5ebe7cb9196aad30594cf72091db9ffc0e19a3a3dca59ba08a97c",
+      "bytes": 2214788
     },
     {
       "id": "mame2003plus",
@@ -46,22 +56,29 @@
           "settings": {
             "mame2003-plus_neogeo_bios": "euro"
           }
+        },
+        {
+          "id": "universe13",
+          "label": "Universe BIOS 1.3",
+          "member": "uni-bios_1_3.rom",
+          "settings": {
+            "mame2003-plus_neogeo_bios": "unibios13"
+          }
         }
       ],
-      "path": "work/packs/mame2003plus/776715b5a12a06da7f1a56a7/neogeo.zip",
-      "sha256": "5f205011d7ba3d31f791c8ae86470ada8bb38d91357ae7b933cb5ebdcd097418",
-      "bytes": 67613
+      "path": "work/packs/mame2003plus/304f5d6b5502123b25f91e9b/neogeo.zip",
+      "sha256": "aaf02dc9c526e0271219a46d0a3adf0780c70ca94e3e7b0b294e937060082906",
+      "bytes": 500502
     },
     {
       "id": "mame2003plus-pgm",
       "profile": "mame2003plus",
-      "status": "missing-firmware",
-      "missing": [
-        "pgm_m01s.rom",
-        "pgm_p01s.rom",
-        "pgm_t01s.rom"
-      ],
-      "options": []
+      "status": "ready",
+      "missing": [],
+      "options": [],
+      "path": "work/packs/mame2003plus/d43f99ce87b35b5c374e6ab9/pgm.zip",
+      "sha256": "62c49c473de1ea4f3f24baefd8c42de685a2952d9ed233d27f679a9afe6a0c38",
+      "bytes": 2163341
     },
     {
       "id": "mame2000",
@@ -76,52 +93,42 @@
     {
       "id": "mame2010",
       "profile": "mame2010",
-      "status": "missing-firmware",
-      "missing": [
-        "sfix.sfix",
-        "sm1.sm1"
-      ],
+      "status": "ready",
+      "missing": [],
       "options": [],
-      "path": "work/packs/fbneo/de7a00a1e7f2bb073aaaf2bb/neogeo.zip",
-      "sha256": "05383bf0ea421f836c7a5ff65accc36d2965a39d52e645a62593e318af8d179c",
-      "bytes": 35576
+      "path": "work/packs/mame2010/9ed13289ae9de92e100bab4d/neogeo.zip",
+      "sha256": "4f92818faa4b8c69682baeda26f522272e8760ea841baaf81919bb224d479ccf",
+      "bytes": 1432860
     },
     {
       "id": "mame2010-pgm",
       "profile": "mame2010",
-      "status": "missing-firmware",
-      "missing": [
-        "pgm_m01s.rom",
-        "pgm_p01s.u20",
-        "pgm_t01s.rom"
-      ],
-      "options": []
+      "status": "ready",
+      "missing": [],
+      "options": [],
+      "path": "work/packs/fbneo/d8eeabec8f0a31b21d6a3cb1/pgm.zip",
+      "sha256": "ab3470832da5ebe7cb9196aad30594cf72091db9ffc0e19a3a3dca59ba08a97c",
+      "bytes": 2214788
     },
     {
       "id": "fbalpha2012_neogeo",
       "profile": "fbalpha2012_neogeo",
-      "status": "missing-firmware",
-      "missing": [
-        "sfix.sfix",
-        "sm1.sm1"
-      ],
+      "status": "ready",
+      "missing": [],
       "options": [],
-      "path": "work/packs/fbneo/de7a00a1e7f2bb073aaaf2bb/neogeo.zip",
-      "sha256": "05383bf0ea421f836c7a5ff65accc36d2965a39d52e645a62593e318af8d179c",
-      "bytes": 35576
+      "path": "work/packs/fbalpha2012_neogeo/de60c3c032be381ff5f40918/neogeo.zip",
+      "sha256": "dce849786e19dc1eb3b58a5e2c6c7ea5e2b67f00ed511ac89aca13a703c250f5",
+      "bytes": 1432854
     },
     {
       "id": "fbalpha2012",
       "profile": "fbalpha2012",
-      "status": "missing-firmware",
-      "missing": [
-        "sfix.sfix",
-        "sm1.sm1"
-      ],
+      "status": "ready",
+      "missing": [],
       "options": [],
-      "path": "work/packs/fbneo/de7a00a1e7f2bb073aaaf2bb/neogeo.zip",
-      "sha256": "05383bf0ea421f836c7a5ff65accc36d2965a39d52e645a62593e318af8d179c",
-      "bytes": 35576
+      "path": "work/packs/fbalpha2012_neogeo/de60c3c032be381ff5f40918/neogeo.zip",
+      "sha256": "dce849786e19dc1eb3b58a5e2c6c7ea5e2b67f00ed511ac89aca13a703c250f5",
+      "bytes": 1432854
     }
   ],
   "packs": [
@@ -144,7 +151,7 @@
       "path": "work/packs/fbneo/d5a6e01c003e664cad1e292b/aodk.zip",
       "sha256": "257e283bc4553cc3e34bb4f627837f8f82241e8c8722e23af203db525323b4d2",
       "bytes": 10804640,
-      "verified": false
+      "verified": true
     },
     {
       "id": "fbneo--artoffighting2",
@@ -165,7 +172,7 @@
       "path": "work/packs/fbneo/fe846b4b17668b4dd2dbd507/aof2.zip",
       "sha256": "c5c36b92dc6a7df1d9ce79022f3267229904fd2eead95531f05c00bc72d26dcf",
       "bytes": 13051327,
-      "verified": false
+      "verified": true
     },
     {
       "id": "fbneo--artoffighting3",
@@ -186,7 +193,7 @@
       "path": "work/packs/fbneo/01fe0b8ca6aa22a14e75cdc3/aof3.zip",
       "sha256": "f4ccdd266a16b878f36899deb640d81d8ec1672b128181037a27a590cd66325b",
       "bytes": 18536951,
-      "verified": false
+      "verified": true
     },
     {
       "id": "fbneo--blazingstar",
@@ -207,7 +214,7 @@
       "path": "work/packs/fbneo/bbbd53ad7928289cd7a0745b/blazstar.zip",
       "sha256": "b1a707fcc771f862c9e683bfd05fe87dadeebfb427657b19f287a7417e0a19bf",
       "bytes": 22948940,
-      "verified": false
+      "verified": true
     },
     {
       "id": "fbneo--breakers",
@@ -228,7 +235,28 @@
       "path": "work/packs/fbneo/10c8a2865e2eb657a9d0cb3e/breakers.zip",
       "sha256": "0128fc8186edab09ec1e2ef8714e608695fd0fc0f8ef43b045ac332640a4d585",
       "bytes": 14671541,
-      "verified": false
+      "verified": true
+    },
+    {
+      "id": "fbneo--cavenger",
+      "driver": "cavenger",
+      "title": "Cosmic Avenger",
+      "source": "cavenger.zip",
+      "profile": "fbneo",
+      "dependency": null,
+      "family": "arcade",
+      "year": "1981",
+      "parent": "",
+      "video": {
+        "width": 240,
+        "height": 196,
+        "aspectx": 4,
+        "aspecty": 3
+      },
+      "path": "work/packs/fbneo/7c2b58ad0a254ce57c24935c/cavenger.zip",
+      "sha256": "2a42dc03d4067eea2acaa9ce9919cc2dad5f0ce22413f0c17b032ff6b5ae6955",
+      "bytes": 22634,
+      "verified": true
     },
     {
       "id": "fbneo--doubledragon",
@@ -249,7 +277,7 @@
       "path": "work/packs/fbneo/b1feda2831159e03b62775e5/doubledr.zip",
       "sha256": "de2465b6ec660ff2f11224fa5e4b18eff8930eaf83b353dd5466caea4c89d5b3",
       "bytes": 10164999,
-      "verified": false
+      "verified": true
     },
     {
       "id": "fbneo--fatalfury3",
@@ -270,7 +298,7 @@
       "path": "work/packs/fbneo/1aedb514fd85570664f98878/fatfury3.zip",
       "sha256": "83c505cf4617235950595947ac3f1b20c87a6bdb668f345f979cc80a166ab9c4",
       "bytes": 20540531,
-      "verified": false
+      "verified": true
     },
     {
       "id": "fbneo--fatalfuryspecial",
@@ -291,7 +319,7 @@
       "path": "work/packs/fbneo/49624a4dc565a634c3a4b752/fatfursp.zip",
       "sha256": "ec783ca1df824cf7148c914c4cf0cfe9f748f9faa6acadc0855af4478ac4a652",
       "bytes": 11851829,
-      "verified": false
+      "verified": true
     },
     {
       "id": "fbneo--galaxyfight",
@@ -312,7 +340,7 @@
       "path": "work/packs/fbneo/9e021b33704711bb5841c9ad/galaxyfg.zip",
       "sha256": "bf6511f5d30992777848f3237500448e48c1907b9c529bfb21e157c2504764d5",
       "bytes": 11427929,
-      "verified": false
+      "verified": true
     },
     {
       "id": "fbneo--gridlee",
@@ -336,6 +364,27 @@
       "verified": true
     },
     {
+      "id": "fbneo--invad2ct",
+      "driver": "invad2ct",
+      "title": "Space Invaders II (Midway, cocktail)",
+      "source": "invad2ct.zip",
+      "profile": "fbneo",
+      "dependency": null,
+      "family": "arcade",
+      "year": "1980",
+      "parent": "",
+      "video": {
+        "width": 224,
+        "height": 260,
+        "aspectx": 3,
+        "aspecty": 4
+      },
+      "path": "work/packs/fbneo/a0f701667262af8f9284396e/invad2ct.zip",
+      "sha256": "9a05b23a8ef38fc0d6744a0e601f855f907df5172c7196e8475ab021515eea03",
+      "bytes": 8842,
+      "verified": false
+    },
+    {
       "id": "fbneo--kabukiklash",
       "driver": "kabukikl",
       "title": "Far East of Eden - Kabuki Klash / Tengai Makyou - Shin Den",
@@ -354,7 +403,7 @@
       "path": "work/packs/fbneo/d4eacb9a8f50ceff3165de92/kabukikl.zip",
       "sha256": "10479acf2878919de67f286c76d8c3f3c6f6db453d385e48b1be1feb4ed08953",
       "bytes": 12893910,
-      "verified": false
+      "verified": true
     },
     {
       "id": "fbneo--kof94",
@@ -375,7 +424,7 @@
       "path": "work/packs/fbneo/3ffdddd50005dd64208f67f3/kof94.zip",
       "sha256": "80c49092b0aa29e9909e56dfe469a92d726573504d16af83f3a8573744b12b33",
       "bytes": 13609859,
-      "verified": false
+      "verified": true
     },
     {
       "id": "fbneo--kof95",
@@ -396,7 +445,7 @@
       "path": "work/packs/fbneo/52545c9c57bb01aca7ea0d09/kof95a.zip",
       "sha256": "9364c16513a9fb3cdf68900481762d53dee8c7132fc1aa36d0be44b76e32547d",
       "bytes": 17234946,
-      "verified": false
+      "verified": true
     },
     {
       "id": "fbneo--kof96",
@@ -417,7 +466,7 @@
       "path": "work/packs/fbneo/9500ef358ec13928f2abed94/kof96.zip",
       "sha256": "61d02d245a5984a344374ad5310075392273dba6b8b6581f035fa644c95e8cc6",
       "bytes": 25130446,
-      "verified": false
+      "verified": true
     },
     {
       "id": "fbneo--kof96bootleg",
@@ -438,7 +487,7 @@
       "path": "work/packs/fbneo/9500ef358ec13928f2abed94/kof96.zip",
       "sha256": "61d02d245a5984a344374ad5310075392273dba6b8b6581f035fa644c95e8cc6",
       "bytes": 25130446,
-      "verified": false
+      "verified": true
     },
     {
       "id": "fbneo--kof97",
@@ -459,7 +508,7 @@
       "path": "work/packs/fbneo/cee70794c0d7b61a4a3f50f9/kof97.zip",
       "sha256": "6365a8fc161cde4b98616f2b6b977f63a5a01cc21a5df776b2e249d799a202fa",
       "bytes": 30806868,
-      "verified": false
+      "verified": true
     },
     {
       "id": "fbneo--kof97plus",
@@ -480,7 +529,7 @@
       "path": "work/packs/fbneo/8ee2541e8fcba9368455adbc/kof97pls.zip",
       "sha256": "8ae567fccb275591e6348cd9e3cfa160903870133df40dea57b24702ce494309",
       "bytes": 30809907,
-      "verified": false
+      "verified": true
     },
     {
       "id": "fbneo--kof97pluss2",
@@ -501,7 +550,7 @@
       "path": "work/packs/fbneo/cee70794c0d7b61a4a3f50f9/kof97.zip",
       "sha256": "6365a8fc161cde4b98616f2b6b977f63a5a01cc21a5df776b2e249d799a202fa",
       "bytes": 30806868,
-      "verified": false
+      "verified": true
     },
     {
       "id": "fbneo--kof98",
@@ -522,7 +571,7 @@
       "path": "work/packs/fbneo/2b34cb93982ac7e913bde8ee/kof98h.zip",
       "sha256": "a59cd3b106c3c6c12199d4085f170b57759bbf19d4127500227cf8b404be2e0f",
       "bytes": 43255426,
-      "verified": false
+      "verified": true
     },
     {
       "id": "fbneo--kof99",
@@ -543,7 +592,7 @@
       "path": "work/packs/fbneo/1d166a3e3d696507fa768b59/kof99fd.zip",
       "sha256": "cab84bb8d3357aae79e8a45f396b0cc8906a4872f4ad68ead67704ccef9baca9",
       "bytes": 38356333,
-      "verified": false
+      "verified": true
     },
     {
       "id": "fbneo--magicaldrop3",
@@ -564,7 +613,7 @@
       "path": "work/packs/fbneo/847c5ae7cd2ad931f5ca29c0/magdrop3.zip",
       "sha256": "0ce0ca4ea242484b91b1ddb712b12eaaf8e1cba0cdff8a6aa0705e8c5e299d22",
       "bytes": 9262695,
-      "verified": false
+      "verified": true
     },
     {
       "id": "fbneo--metalslug1",
@@ -585,7 +634,7 @@
       "path": "work/packs/fbneo/5c355bc8c49ae9437c29f7c9/mslug.zip",
       "sha256": "fd85009fcb24b29f8c418ff14bca8d02a215746335b31110a2013302a53d939f",
       "bytes": 13855573,
-      "verified": false
+      "verified": true
     },
     {
       "id": "fbneo--metalslug2",
@@ -606,7 +655,7 @@
       "path": "work/packs/fbneo/e209d5dad0c1fa05706ec1c8/mslug2.zip",
       "sha256": "8f0e667f72477a1cf2332eef36a00e4ca0637509cb243799e4a0f44d7f0cf937",
       "bytes": 18635951,
-      "verified": false
+      "verified": true
     },
     {
       "id": "fbneo--neobomberman",
@@ -627,7 +676,7 @@
       "path": "work/packs/fbneo/40f74fae746a832e7a3b6547/neobombe.zip",
       "sha256": "098594556e8e327469979eedea75f30fc41705e1f3d141d6a15ab63258965560",
       "bytes": 6555759,
-      "verified": false
+      "verified": true
     },
     {
       "id": "fbneo--neodriftout",
@@ -648,7 +697,7 @@
       "path": "work/packs/fbneo/da67d97bab19f5afafac5998/neodrift.zip",
       "sha256": "e443a6bf42c35c045539849fcf893f3ea3e85aa9db92b295077102e9ca0b48d4",
       "bytes": 8980878,
-      "verified": false
+      "verified": true
     },
     {
       "id": "fbneo--neoturfmasters",
@@ -669,7 +718,7 @@
       "path": "work/packs/fbneo/357eeee0c86d37e3e6169df8/turfmast.zip",
       "sha256": "7322e878a8626fd96085a230b1f6e5df9a5e7862191c8ad8433e55d8859086bd",
       "bytes": 9870368,
-      "verified": false
+      "verified": true
     },
     {
       "id": "fbneo--ninjamasters",
@@ -690,7 +739,7 @@
       "path": "work/packs/fbneo/fded568663635ef01e7c2bfc/ninjamas.zip",
       "sha256": "2c6e84b6ae7202252cb85abee7ea6d01e3275e851be28a376686eb9f5f67f390",
       "bytes": 19469855,
-      "verified": false
+      "verified": true
     },
     {
       "id": "fbneo--overtop",
@@ -711,7 +760,49 @@
       "path": "work/packs/fbneo/2ba7ceba04eb3cb177521a2a/overtop.zip",
       "sha256": "85a0b8373131387857709021f10756fa61ceaa35443df708b4f47340a7d791a4",
       "bytes": 13022958,
+      "verified": true
+    },
+    {
+      "id": "fbneo--pacplus",
+      "driver": "pacplus",
+      "title": "Pac-Man Plus",
+      "source": "pacplus.zip",
+      "profile": "fbneo",
+      "dependency": null,
+      "family": "arcade",
+      "year": "1982",
+      "parent": "",
+      "video": {
+        "width": 224,
+        "height": 288,
+        "aspectx": 3,
+        "aspecty": 4
+      },
+      "path": "work/packs/fbneo/cd3db412006c4ab12885c477/pacplus.zip",
+      "sha256": "5b2b9806784824bf8c6c26d90646f1590b7ff9e3142a0df90382006643e2d8db",
+      "bytes": 18568,
       "verified": false
+    },
+    {
+      "id": "fbneo--pooyan",
+      "driver": "pooyan",
+      "title": "Pooyan",
+      "source": "pooyan.zip",
+      "profile": "fbneo",
+      "dependency": null,
+      "family": "arcade",
+      "year": "1982",
+      "parent": "",
+      "video": {
+        "width": 224,
+        "height": 256,
+        "aspectx": 3,
+        "aspecty": 4
+      },
+      "path": "work/packs/fbneo/9d4a0ec74193fb2342a2222f/pooyan.zip",
+      "sha256": "9565bbef402caf919e3201ec6ea7305cba38a127621c28c74e530630ffc68a72",
+      "bytes": 35590,
+      "verified": true
     },
     {
       "id": "fbneo--puzzlebobble1",
@@ -753,7 +844,7 @@
       "path": "work/packs/fbneo/2279c1b1fa8e42d4ff936531/pbobbl2n.zip",
       "sha256": "83fec57d1b8af708f5ee70757dbdd1870b4c2c8b6e3bbca87a6854649ac490e7",
       "bytes": 8871987,
-      "verified": false
+      "verified": true
     },
     {
       "id": "fbneo--ragnagard",
@@ -774,7 +865,7 @@
       "path": "work/packs/fbneo/c187ebc9ec5e7150ebf7afb8/ragnagrd.zip",
       "sha256": "c6ed360f7e36c8ace649a07e521454afcb5dbbe833d360a7383bc0ca8030faad",
       "bytes": 24181654,
-      "verified": false
+      "verified": true
     },
     {
       "id": "fbneo--realboutfatalfury1",
@@ -795,7 +886,7 @@
       "path": "work/packs/fbneo/021a9b8b8c5651be9bf07ed7/rbff1.zip",
       "sha256": "0f66b1a9c8f350687fd8756b19ba3cf2c9724bf7b6d71a8396d3d065b2b08fc5",
       "bytes": 25484580,
-      "verified": false
+      "verified": true
     },
     {
       "id": "fbneo--realboutfatalfuryspecial",
@@ -816,6 +907,27 @@
       "path": "work/packs/fbneo/8383b5573c9d61efcf0857ba/rbffspec.zip",
       "sha256": "eea04792343b830e585912dca0f5381b6b1dacb742ae8c729e60fe729950d62e",
       "bytes": 26418377,
+      "verified": true
+    },
+    {
+      "id": "fbneo--robby",
+      "driver": "robby",
+      "title": "The Adventures of Robby Roto! - Roto to the Rescue!",
+      "source": "robby.zip",
+      "profile": "fbneo",
+      "dependency": null,
+      "family": "arcade",
+      "year": "1981",
+      "parent": "",
+      "video": {
+        "width": 352,
+        "height": 240,
+        "aspectx": 4,
+        "aspecty": 3
+      },
+      "path": "work/packs/fbneo/c448f298fd87b2ca7acb123c/robby.zip",
+      "sha256": "b775816df943e159aa993efaf48b3cc09d63f4585e66cfd9953a8321b4392501",
+      "bytes": 28400,
       "verified": false
     },
     {
@@ -837,7 +949,7 @@
       "path": "work/packs/fbneo/1218074a3a55dcdaa73ccb8d/samshoa.zip",
       "sha256": "50295869e4037a01c48e96b91529b50c06aac535271aa302140f8dc7051ea0c9",
       "bytes": 8804445,
-      "verified": false
+      "verified": true
     },
     {
       "id": "fbneo--samuraishodown2",
@@ -858,7 +970,7 @@
       "path": "work/packs/fbneo/c3ab5e04416f7214fb8ae4ff/samsho2.zip",
       "sha256": "dec1f26918d412752214f06a6c2f9a68dab5b78d57782761dc6d2d6020271870",
       "bytes": 15259760,
-      "verified": false
+      "verified": true
     },
     {
       "id": "fbneo--samuraishodown4",
@@ -879,7 +991,7 @@
       "path": "work/packs/fbneo/fe877e3d190e73eb72bb9115/samsho4.zip",
       "sha256": "44e756cf4d631c8704a54d831f3a07fb1dd901cf6106e41a7d65154e08b37002",
       "bytes": 24263691,
-      "verified": false
+      "verified": true
     },
     {
       "id": "fbneo--shocktroopers1",
@@ -900,7 +1012,7 @@
       "path": "work/packs/fbneo/5389b03dee7dcc5374ca2129/shocktroa.zip",
       "sha256": "d1663ba526cf8d87be9f803894d3558c156a01a171f046f982dbb1b5b5636b61",
       "bytes": 21017893,
-      "verified": false
+      "verified": true
     },
     {
       "id": "fbneo--shocktroopers2",
@@ -921,7 +1033,7 @@
       "path": "work/packs/fbneo/c942067914048cf7b20dabc6/shocktr2.zip",
       "sha256": "4a8d489aa575e6f63bdbf22f70862efe9d9c1759b108cd6b526b0f270962f473",
       "bytes": 30750912,
-      "verified": false
+      "verified": true
     },
     {
       "id": "fbneo--stakeswinner2",
@@ -942,7 +1054,7 @@
       "path": "work/packs/fbneo/522856cfbc3b90c809394596/stakwin2.zip",
       "sha256": "3ef9b306507655dd2e7f0a174df198f2a33579a65d953280d797e5d0ed1cd950",
       "bytes": 11497629,
-      "verified": false
+      "verified": true
     },
     {
       "id": "fbneo--superdodgeball",
@@ -963,7 +1075,7 @@
       "path": "work/packs/fbneo/269d26ae1a6136f5faf6c00d/sdodgeb.zip",
       "sha256": "f3e4d541effcce55d5832371a567b886a63e75527db900872888eb4a2a4cd31c",
       "bytes": 7773336,
-      "verified": false
+      "verified": true
     },
     {
       "id": "fbneo--supersidekicks2",
@@ -984,7 +1096,7 @@
       "path": "work/packs/fbneo/2f9446f6b1c44787ec94149c/ssideki2.zip",
       "sha256": "1636bb09281766c73374c8f5154d396d0d5c33bcfa81f00c40c45657b7414d87",
       "bytes": 7274881,
-      "verified": false
+      "verified": true
     },
     {
       "id": "fbneo--supersidekicks3",
@@ -1005,7 +1117,7 @@
       "path": "work/packs/fbneo/ba2eeb4635fac1925f5446f0/ssideki3.zip",
       "sha256": "9025fd3a3785fa3e9d773b13be45b67fa3d6af4948014fcdb75ca96764045518",
       "bytes": 10508466,
-      "verified": false
+      "verified": true
     },
     {
       "id": "fbneo--thelastblade2",
@@ -1026,7 +1138,7 @@
       "path": "work/packs/fbneo/adbf366ae5ff75b5d080cffc/lastbld2.zip",
       "sha256": "05da2eba7a1c93c86768809495d75a6827d3c674c3776b646aaf93ad4b6a8e72",
       "bytes": 34829241,
-      "verified": false
+      "verified": true
     },
     {
       "id": "fbneo--theultimate2",
@@ -1047,7 +1159,7 @@
       "path": "work/packs/fbneo/6960123980f3ed0653c657b2/ssideki4.zip",
       "sha256": "231d2ee8427672d02ba13a44bd80bb0966094e388baec79897982039e03be5da",
       "bytes": 14649149,
-      "verified": false
+      "verified": true
     },
     {
       "id": "fbneo--tophunter",
@@ -1068,7 +1180,7 @@
       "path": "work/packs/fbneo/1374f91018a21739b44121c0/tophuntr.zip",
       "sha256": "dd9a2b43a6c2acd51cb8c742ba63500bc394f7c89bc8d376e3ff771e2a43027c",
       "bytes": 7349670,
-      "verified": false
+      "verified": true
     },
     {
       "id": "fbneo--twinklestarsprites",
@@ -1089,7 +1201,7 @@
       "path": "work/packs/fbneo/7c1ceee557588d2f96e87ecb/twinspri.zip",
       "sha256": "2456766ee95a91080aa826070a03209ba896699d086fb154cd7df8edc15e8c03",
       "bytes": 9574206,
-      "verified": false
+      "verified": true
     },
     {
       "id": "fbneo--wakuwaku7",
@@ -1110,7 +1222,7 @@
       "path": "work/packs/fbneo/323f2315f28a4d0a5e0fd7e6/wakuwak7.zip",
       "sha256": "eb998d178bbfdb27f4dbf6e6d236ab5ab4bedd2b70f84ff2622bee61f8b7d732",
       "bytes": 14953554,
-      "verified": false
+      "verified": true
     },
     {
       "id": "fbneo--worldheroes2",
@@ -1131,7 +1243,7 @@
       "path": "work/packs/fbneo/a10fd59f06a0d572880c295d/wh2.zip",
       "sha256": "27ecbcabd5670cead89609a076d48d3d0d52552e724eaf55b4378d25f55a4f45",
       "bytes": 9601756,
-      "verified": false
+      "verified": true
     },
     {
       "id": "fbneo--worldheroes2jet",
@@ -1152,7 +1264,7 @@
       "path": "work/packs/fbneo/b36708be010f1b22e2151313/wh2j.zip",
       "sha256": "db8f090f2d8f4401d9a8c9b6914cfbf1d9236e556f0005cc018144201f7d8a5b",
       "bytes": 11626144,
-      "verified": false
+      "verified": true
     },
     {
       "id": "fbneo--worldheroesperfect",
@@ -1173,7 +1285,7 @@
       "path": "work/packs/fbneo/c55c3f0842db4a1275ae4da2/whp.zip",
       "sha256": "f4da3f7f2b889b10571e9608007a547841a278a7fd9fd888cc852d15d6c90fa5",
       "bytes": 15957079,
-      "verified": false
+      "verified": true
     },
     {
       "id": "fbneo--zedblade",
@@ -1194,7 +1306,7 @@
       "path": "work/packs/fbneo/cdf44e2bbc5c41f287dc9284/zedblade.zip",
       "sha256": "ad69f6f014dd748df5a820b938407b8184f091090538348824bd9cd3bc4fd369",
       "bytes": 5406257,
-      "verified": false
+      "verified": true
     },
     {
       "id": "mame2003plus--aggressorsofdarkkombat",
@@ -1323,6 +1435,69 @@
       "verified": true
     },
     {
+      "id": "mame2003plus--btlecity",
+      "driver": "btlecity",
+      "title": "Vs. Battle City",
+      "source": "btlecity.zip",
+      "profile": "mame2003plus",
+      "dependency": null,
+      "family": "arcade",
+      "year": "1985",
+      "parent": "",
+      "video": {
+        "width": 256,
+        "height": 240,
+        "aspectx": 4,
+        "aspecty": 3
+      },
+      "path": "work/packs/mame2003plus/958286f109651e4d3208ec2a/btlecity.zip",
+      "sha256": "2cec6763e871d12bd689c7a4bee9be6214e4e6f6388e893aa80ab75a1f8674be",
+      "bytes": 32524,
+      "verified": true
+    },
+    {
+      "id": "mame2003plus--cavenger",
+      "driver": "cavenger",
+      "title": "Cosmic Avenger",
+      "source": "cavenger.zip",
+      "profile": "mame2003plus",
+      "dependency": null,
+      "family": "arcade",
+      "year": "1981",
+      "parent": "",
+      "video": {
+        "width": 240,
+        "height": 192,
+        "aspectx": 4,
+        "aspecty": 3
+      },
+      "path": "work/packs/mame2003plus/8bdcde833003b9c46ae89332/cavenger.zip",
+      "sha256": "07544936575a95f99e1a3964ee6514226da12099549ff84eb708200e9dd7bff8",
+      "bytes": 22574,
+      "verified": true
+    },
+    {
+      "id": "mame2003plus--cstlevna",
+      "driver": "cstlevna",
+      "title": "Vs. Castlevania",
+      "source": "cstlevna.zip",
+      "profile": "mame2003plus",
+      "dependency": null,
+      "family": "arcade",
+      "year": "1987",
+      "parent": "",
+      "video": {
+        "width": 256,
+        "height": 240,
+        "aspectx": 4,
+        "aspecty": 3
+      },
+      "path": "work/packs/mame2003plus/ffe6e6d3f3b7fe9907901595/cstlevna.zip",
+      "sha256": "e79fd94d8af5f5a723351347111b004912e5878eda09bf84934c783340b7ea7b",
+      "bytes": 71240,
+      "verified": true
+    },
+    {
       "id": "mame2003plus--doubledragon",
       "driver": "doubledr",
       "title": "Double Dragon (Neo-Geo)",
@@ -1425,6 +1600,48 @@
       "path": "work/packs/fbneo/73ea39727243588c3bab3e50/gridlee.zip",
       "sha256": "958b7efce391acd5c9af1544c7d82c5e37620b827403ad6b2799a0649d425b30",
       "bytes": 26267,
+      "verified": true
+    },
+    {
+      "id": "mame2003plus--iceclimb",
+      "driver": "iceclmbj",
+      "title": "Vs. Ice Climber (Japan)",
+      "source": "iceclimb.zip",
+      "profile": "mame2003plus",
+      "dependency": null,
+      "family": "arcade",
+      "year": "1984",
+      "parent": "iceclimb",
+      "video": {
+        "width": 256,
+        "height": 240,
+        "aspectx": 4,
+        "aspecty": 3
+      },
+      "path": "work/packs/mame2003plus/7e54e69591db754ced2b09df/iceclmbj.zip",
+      "sha256": "366d9c889ce9198db556009cb795bea267db472e7eea801f832defd660b0e750",
+      "bytes": 34896,
+      "verified": true
+    },
+    {
+      "id": "mame2003plus--invad2ct",
+      "driver": "invad2ct",
+      "title": "Space Invaders II (Midway, cocktail)",
+      "source": "invad2ct.zip",
+      "profile": "mame2003plus",
+      "dependency": null,
+      "family": "arcade",
+      "year": "1980",
+      "parent": "",
+      "video": {
+        "width": 224,
+        "height": 256,
+        "aspectx": 3,
+        "aspecty": 4
+      },
+      "path": "work/packs/fbneo/a0f701667262af8f9284396e/invad2ct.zip",
+      "sha256": "9a05b23a8ef38fc0d6744a0e601f855f907df5172c7196e8475ab021515eea03",
+      "bytes": 8842,
       "verified": true
     },
     {
@@ -1869,6 +2086,27 @@
       "verified": true
     },
     {
+      "id": "mame2003plus--pacplus",
+      "driver": "pacplus",
+      "title": "Pac-Man Plus",
+      "source": "pacplus.zip",
+      "profile": "mame2003plus",
+      "dependency": null,
+      "family": "arcade",
+      "year": "1982",
+      "parent": "",
+      "video": {
+        "width": 224,
+        "height": 288,
+        "aspectx": 3,
+        "aspecty": 4
+      },
+      "path": "work/packs/fbneo/cd3db412006c4ab12885c477/pacplus.zip",
+      "sha256": "5b2b9806784824bf8c6c26d90646f1590b7ff9e3142a0df90382006643e2d8db",
+      "bytes": 18568,
+      "verified": true
+    },
+    {
       "id": "mame2003plus--pleasuregoal",
       "driver": "pgoal",
       "title": "Pleasure Goal / Futsal - 5 on 5 Mini Soccer",
@@ -1887,6 +2125,27 @@
       "path": "work/packs/mame2003plus/60833d3cfdf0af31945f66c4/pgoal.zip",
       "sha256": "4ddf5e931e090a77141919df13ef634d6fa642981ba20b62624cb1c2642acf02",
       "bytes": 7740578,
+      "verified": true
+    },
+    {
+      "id": "mame2003plus--pooyan",
+      "driver": "pooyan",
+      "title": "Pooyan",
+      "source": "pooyan.zip",
+      "profile": "mame2003plus",
+      "dependency": null,
+      "family": "arcade",
+      "year": "1982",
+      "parent": "",
+      "video": {
+        "width": 224,
+        "height": 256,
+        "aspectx": 3,
+        "aspecty": 4
+      },
+      "path": "work/packs/mame2003plus/0198dbce2a99e768875f0952/pooyan.zip",
+      "sha256": "24560e0d8296dca5c42d08ffb89537987010d0c0b29a53374dbf8c304f06653f",
+      "bytes": 35590,
       "verified": true
     },
     {
@@ -2055,6 +2314,27 @@
       "path": "work/packs/mame2003plus/9dd74bd7bf155d12535eb4b8/rbffspec.zip",
       "sha256": "1c3e31aa7688d0952f26716a9a7f10c8cc42988ef3718b0f3c20cc8ce645d671",
       "bytes": 26423439,
+      "verified": true
+    },
+    {
+      "id": "mame2003plus--robby",
+      "driver": "robby",
+      "title": "Robby Roto",
+      "source": "robby.zip",
+      "profile": "mame2003plus",
+      "dependency": null,
+      "family": "arcade",
+      "year": "1981",
+      "parent": "",
+      "video": {
+        "width": 320,
+        "height": 204,
+        "aspectx": 4,
+        "aspecty": 3
+      },
+      "path": "work/packs/fbneo/c448f298fd87b2ca7acb123c/robby.zip",
+      "sha256": "b775816df943e159aa993efaf48b3cc09d63f4585e66cfd9953a8321b4392501",
+      "bytes": 28400,
       "verified": true
     },
     {
@@ -2244,6 +2524,27 @@
       "path": "work/packs/mame2003plus/77dfc2ed66a2302a2fff0f14/sonicwi3.zip",
       "sha256": "ae015dbff34df49bf3bd5755499a56d458b708f2969a14235b7ef1ab193515e7",
       "bytes": 9869703,
+      "verified": true
+    },
+    {
+      "id": "mame2003plus--spiders",
+      "driver": "spiders",
+      "title": "Spiders (set 1)",
+      "source": "spiders.zip",
+      "profile": "mame2003plus",
+      "dependency": null,
+      "family": "arcade",
+      "year": "1981",
+      "parent": "",
+      "video": {
+        "width": 224,
+        "height": 256,
+        "aspectx": 3,
+        "aspecty": 4
+      },
+      "path": "work/packs/mame2003plus/9baec898c75c4e9b520cce77/spiders.zip",
+      "sha256": "dda2181b8ac8f0f860bad95f7ab2b94a4ce2f36e01e829c03a17745c95ee5182",
+      "bytes": 26363,
       "verified": true
     },
     {
@@ -2679,6 +2980,22 @@
       "verified": true
     },
     {
+      "id": "mame2000--cavenger",
+      "driver": "cavenger",
+      "title": "Cosmic Avenger",
+      "source": "cavenger.zip",
+      "profile": "mame2000",
+      "dependency": null,
+      "family": "arcade",
+      "year": "1981",
+      "parent": "",
+      "video": {},
+      "path": "work/packs/mame2000/b5bf460c30d2e3bb23167a19/cavenger.zip",
+      "sha256": "693e6628751e9cbe5e22716ebfb78e2f93022be2e358891b0ded44d98e9e32ef",
+      "bytes": 22574,
+      "verified": true
+    },
+    {
       "id": "mame2000--doubledragon",
       "driver": "doubledr",
       "title": "Double Dragon (Neo-Geo)",
@@ -2725,6 +3042,22 @@
       "sha256": "570dad0396ab14fbe4fb092eb0a58758836dcf3926e8e3cb936e1cd91e3c772b",
       "bytes": 11428013,
       "verified": true
+    },
+    {
+      "id": "mame2000--invad2ct",
+      "driver": "invad2ct",
+      "title": "Space Invaders II (Midway, cocktail)",
+      "source": "invad2ct.zip",
+      "profile": "mame2000",
+      "dependency": null,
+      "family": "arcade",
+      "year": "1980",
+      "parent": "",
+      "video": {},
+      "path": "work/packs/mame2000/e9885c658e9f10a462ed8447/invad2ct.zip",
+      "sha256": "e1ed47c9a011f919fe286420058e32305a715ce7fb22dd2437e3713fbe02df17",
+      "bytes": 8842,
+      "verified": false
     },
     {
       "id": "mame2000--kabukiklash",
@@ -3047,6 +3380,22 @@
       "verified": true
     },
     {
+      "id": "mame2000--pacplus",
+      "driver": "pacplus",
+      "title": "Pac-Man Plus",
+      "source": "pacplus.zip",
+      "profile": "mame2000",
+      "dependency": null,
+      "family": "arcade",
+      "year": "1982",
+      "parent": "",
+      "video": {},
+      "path": "work/packs/mame2000/f044573d96ba80a7ff2af687/pacplus.zip",
+      "sha256": "e734f6c5c0fc104f5cb0b9accce146c1abb5e672c4093fbbb58833ce22e7ab42",
+      "bytes": 18568,
+      "verified": false
+    },
+    {
       "id": "mame2000--pleasuregoal",
       "driver": "pgoal",
       "title": "Pleasure Goal / Futsal - 5 on 5 Mini Soccer",
@@ -3060,6 +3409,22 @@
       "path": "work/packs/mame2000/2900b24ec8a11aca2a208312/pgoal.zip",
       "sha256": "0300c22ffd73825aa7dfd50197f57bafa1292099b2b9ec4875c6912aac542045",
       "bytes": 7740622,
+      "verified": true
+    },
+    {
+      "id": "mame2000--pooyan",
+      "driver": "pooyan",
+      "title": "Pooyan",
+      "source": "pooyan.zip",
+      "profile": "mame2000",
+      "dependency": null,
+      "family": "arcade",
+      "year": "1982",
+      "parent": "",
+      "video": {},
+      "path": "work/packs/mame2000/cce4e3193ab42e2eef6f3d3c/pooyan.zip",
+      "sha256": "853e2a81b57af83321576d882a1aa517acebf4e50a9f43f7a8a799bf8fe8122f",
+      "bytes": 35590,
       "verified": true
     },
     {
@@ -3173,6 +3538,22 @@
       "sha256": "9cc26c8b992a0b63d0c5c7c3879c30c18f848d9aa8b035053f9ec04a350171c8",
       "bytes": 26423499,
       "verified": true
+    },
+    {
+      "id": "mame2000--robby",
+      "driver": "robby",
+      "title": "Robby Roto",
+      "source": "robby.zip",
+      "profile": "mame2000",
+      "dependency": null,
+      "family": "arcade",
+      "year": "1981",
+      "parent": "",
+      "video": {},
+      "path": "work/packs/mame2000/9a4f04b381b89609bc340cfa/robby.zip",
+      "sha256": "a2bee703ab264784210f750f5bfc71a82d3d27452ebaab27c88e6a983c6fbccb",
+      "bytes": 28400,
+      "verified": false
     },
     {
       "id": "mame2000--samuraishodown1",
@@ -3317,6 +3698,22 @@
       "sha256": "460fb6cb36f00e0784de9c283f3ad6b63a86b5d00ed74ec4e075ac08fe7b5812",
       "bytes": 9869739,
       "verified": true
+    },
+    {
+      "id": "mame2000--spiders",
+      "driver": "spiders",
+      "title": "Spiders (set 1)",
+      "source": "spiders.zip",
+      "profile": "mame2000",
+      "dependency": null,
+      "family": "arcade",
+      "year": "1981",
+      "parent": "",
+      "video": {},
+      "path": "work/packs/mame2000/9b682179dce220797d0aca0c/spiders.zip",
+      "sha256": "d77ead302b6f535f18a1f7be6e94ab32c8374a850189c44dd98227f81fd11cad",
+      "bytes": 26363,
+      "verified": false
     },
     {
       "id": "mame2000--stakeswinner2",
@@ -3670,6 +4067,63 @@
       "verified": false
     },
     {
+      "id": "mame2010--btlecity",
+      "driver": "btlecity",
+      "title": "Vs. Battle City",
+      "source": "btlecity.zip",
+      "profile": "mame2010",
+      "dependency": null,
+      "family": "arcade",
+      "year": "1985",
+      "parent": "",
+      "video": {
+        "width": 256,
+        "height": 240
+      },
+      "path": "work/packs/mame2010/baf74988f25e98c57ba9e3db/btlecity.zip",
+      "sha256": "185db04e6fc01e6957903671c426a1731b96e73288022f5c6517be565565bf24",
+      "bytes": 32724,
+      "verified": false
+    },
+    {
+      "id": "mame2010--cavenger",
+      "driver": "cavenger",
+      "title": "Cosmic Avenger",
+      "source": "cavenger.zip",
+      "profile": "mame2010",
+      "dependency": null,
+      "family": "arcade",
+      "year": "1981",
+      "parent": "",
+      "video": {
+        "width": 240,
+        "height": 192
+      },
+      "path": "work/packs/fbneo/7c2b58ad0a254ce57c24935c/cavenger.zip",
+      "sha256": "2a42dc03d4067eea2acaa9ce9919cc2dad5f0ce22413f0c17b032ff6b5ae6955",
+      "bytes": 22634,
+      "verified": false
+    },
+    {
+      "id": "mame2010--cstlevna",
+      "driver": "cstlevna",
+      "title": "Vs. Castlevania",
+      "source": "cstlevna.zip",
+      "profile": "mame2010",
+      "dependency": null,
+      "family": "arcade",
+      "year": "1987",
+      "parent": "",
+      "video": {
+        "width": 256,
+        "height": 240
+      },
+      "path": "work/packs/mame2010/d13f69cbc7b166a2bec5ddfd/cstlevna.zip",
+      "sha256": "726847f9ed3b99af4054639d1b2a0c0d6e7cfbc7043c04caac8bd9f20ac65180",
+      "bytes": 71442,
+      "verified": false
+    },
+    {
       "id": "mame2010--doubledragon",
       "driver": "doubledr",
       "title": "Double Dragon (Neo-Geo)",
@@ -3762,6 +4216,44 @@
       "path": "work/packs/fbneo/73ea39727243588c3bab3e50/gridlee.zip",
       "sha256": "958b7efce391acd5c9af1544c7d82c5e37620b827403ad6b2799a0649d425b30",
       "bytes": 26267,
+      "verified": false
+    },
+    {
+      "id": "mame2010--iceclimb",
+      "driver": "iceclimbj",
+      "title": "Vs. Ice Climber (Japan)",
+      "source": "iceclimb.zip",
+      "profile": "mame2010",
+      "dependency": null,
+      "family": "arcade",
+      "year": "1984",
+      "parent": "iceclimb",
+      "video": {
+        "width": 256,
+        "height": 240
+      },
+      "path": "work/packs/mame2010/b091217f891ef2cc0d6b5c40/iceclimbj.zip",
+      "sha256": "29f21d790554d91d77266791752ce1476ef87cbb7c5994906b07779eca248658",
+      "bytes": 35201,
+      "verified": false
+    },
+    {
+      "id": "mame2010--invad2ct",
+      "driver": "invad2ct",
+      "title": "Space Invaders II (Midway, cocktail)",
+      "source": "invad2ct.zip",
+      "profile": "mame2010",
+      "dependency": null,
+      "family": "arcade",
+      "year": "1980",
+      "parent": "",
+      "video": {
+        "width": 260,
+        "height": 224
+      },
+      "path": "work/packs/fbneo/a0f701667262af8f9284396e/invad2ct.zip",
+      "sha256": "9a05b23a8ef38fc0d6744a0e601f855f907df5172c7196e8475ab021515eea03",
+      "bytes": 8842,
       "verified": false
     },
     {
@@ -4126,6 +4618,25 @@
       "verified": false
     },
     {
+      "id": "mame2010--pacplus",
+      "driver": "pacplus",
+      "title": "Pac-Man Plus",
+      "source": "pacplus.zip",
+      "profile": "mame2010",
+      "dependency": null,
+      "family": "arcade",
+      "year": "1982",
+      "parent": "",
+      "video": {
+        "width": 288,
+        "height": 224
+      },
+      "path": "work/packs/fbneo/cd3db412006c4ab12885c477/pacplus.zip",
+      "sha256": "5b2b9806784824bf8c6c26d90646f1590b7ff9e3142a0df90382006643e2d8db",
+      "bytes": 18568,
+      "verified": false
+    },
+    {
       "id": "mame2010--pleasuregoal",
       "driver": "pgoal",
       "title": "Pleasure Goal / Futsal - 5 on 5 Mini Soccer",
@@ -4142,6 +4653,25 @@
       "path": "work/packs/mame2003plus/60833d3cfdf0af31945f66c4/pgoal.zip",
       "sha256": "4ddf5e931e090a77141919df13ef634d6fa642981ba20b62624cb1c2642acf02",
       "bytes": 7740578,
+      "verified": false
+    },
+    {
+      "id": "mame2010--pooyan",
+      "driver": "pooyan",
+      "title": "Pooyan",
+      "source": "pooyan.zip",
+      "profile": "mame2010",
+      "dependency": null,
+      "family": "arcade",
+      "year": "1982",
+      "parent": "",
+      "video": {
+        "width": 256,
+        "height": 224
+      },
+      "path": "work/packs/fbneo/9d4a0ec74193fb2342a2222f/pooyan.zip",
+      "sha256": "9565bbef402caf919e3201ec6ea7305cba38a127621c28c74e530630ffc68a72",
+      "bytes": 35590,
       "verified": false
     },
     {
@@ -4259,6 +4789,25 @@
       "verified": false
     },
     {
+      "id": "mame2010--robby",
+      "driver": "robby",
+      "title": "Robby Roto",
+      "source": "robby.zip",
+      "profile": "mame2010",
+      "dependency": null,
+      "family": "arcade",
+      "year": "1981",
+      "parent": "",
+      "video": {
+        "width": 352,
+        "height": 240
+      },
+      "path": "work/packs/fbneo/c448f298fd87b2ca7acb123c/robby.zip",
+      "sha256": "b775816df943e159aa993efaf48b3cc09d63f4585e66cfd9953a8321b4392501",
+      "bytes": 28400,
+      "verified": false
+    },
+    {
       "id": "mame2010--samuraishodown1",
       "driver": "samshoh",
       "title": "Samurai Shodown / Samurai Spirits (set 2)",
@@ -4354,6 +4903,25 @@
       "verified": false
     },
     {
+      "id": "mame2010--spiders",
+      "driver": "spiders",
+      "title": "Spiders (set 1)",
+      "source": "spiders.zip",
+      "profile": "mame2010",
+      "dependency": null,
+      "family": "arcade",
+      "year": "1981",
+      "parent": "",
+      "video": {
+        "width": 256,
+        "height": 256
+      },
+      "path": "work/packs/mame2003plus/9baec898c75c4e9b520cce77/spiders.zip",
+      "sha256": "dda2181b8ac8f0f860bad95f7ab2b94a4ce2f36e01e829c03a17745c95ee5182",
+      "bytes": 26363,
+      "verified": false
+    },
+    {
       "id": "mame2010--stakeswinner2",
       "driver": "stakwin2",
       "title": "Stakes Winner 2",
@@ -4427,6 +4995,25 @@
       "path": "work/packs/mame2003plus/186096b1c4fd4a6be67b2180/ssideki3.zip",
       "sha256": "a16823f398bb7291e40246de4e2a6f0d56e13526d598ccc00ab3b30c210819c0",
       "bytes": 10508490,
+      "verified": false
+    },
+    {
+      "id": "mame2010--suprmrio",
+      "driver": "suprmrioa",
+      "title": "Vs. Super Mario Bros. (alt)",
+      "source": "suprmrio.zip",
+      "profile": "mame2010",
+      "dependency": null,
+      "family": "arcade",
+      "year": "1986",
+      "parent": "suprmrio",
+      "video": {
+        "width": 256,
+        "height": 240
+      },
+      "path": "work/packs/mame2010/2ba2d867f1acfc00f4a1eab5/suprmrioa.zip",
+      "sha256": "108816ab2821fb5a388375f421c47274617c3b906699fdd8a4e93d26ed457ac8",
+      "bytes": 37529,
       "verified": false
     },
     {
@@ -4638,7 +5225,7 @@
       "path": "work/packs/fbneo/d5a6e01c003e664cad1e292b/aodk.zip",
       "sha256": "257e283bc4553cc3e34bb4f627837f8f82241e8c8722e23af203db525323b4d2",
       "bytes": 10804640,
-      "verified": false
+      "verified": true
     },
     {
       "id": "fbalpha2012_neogeo--artoffighting2",
@@ -4659,7 +5246,7 @@
       "path": "work/packs/fbneo/fe846b4b17668b4dd2dbd507/aof2.zip",
       "sha256": "c5c36b92dc6a7df1d9ce79022f3267229904fd2eead95531f05c00bc72d26dcf",
       "bytes": 13051327,
-      "verified": false
+      "verified": true
     },
     {
       "id": "fbalpha2012_neogeo--artoffighting3",
@@ -4680,7 +5267,7 @@
       "path": "work/packs/fbneo/01fe0b8ca6aa22a14e75cdc3/aof3.zip",
       "sha256": "f4ccdd266a16b878f36899deb640d81d8ec1672b128181037a27a590cd66325b",
       "bytes": 18536951,
-      "verified": false
+      "verified": true
     },
     {
       "id": "fbalpha2012_neogeo--blazingstar",
@@ -4701,7 +5288,7 @@
       "path": "work/packs/fbneo/bbbd53ad7928289cd7a0745b/blazstar.zip",
       "sha256": "b1a707fcc771f862c9e683bfd05fe87dadeebfb427657b19f287a7417e0a19bf",
       "bytes": 22948940,
-      "verified": false
+      "verified": true
     },
     {
       "id": "fbalpha2012_neogeo--breakers",
@@ -4722,7 +5309,7 @@
       "path": "work/packs/fbneo/10c8a2865e2eb657a9d0cb3e/breakers.zip",
       "sha256": "0128fc8186edab09ec1e2ef8714e608695fd0fc0f8ef43b045ac332640a4d585",
       "bytes": 14671541,
-      "verified": false
+      "verified": true
     },
     {
       "id": "fbalpha2012_neogeo--doubledragon",
@@ -4743,7 +5330,7 @@
       "path": "work/packs/fbneo/b1feda2831159e03b62775e5/doubledr.zip",
       "sha256": "de2465b6ec660ff2f11224fa5e4b18eff8930eaf83b353dd5466caea4c89d5b3",
       "bytes": 10164999,
-      "verified": false
+      "verified": true
     },
     {
       "id": "fbalpha2012_neogeo--fatalfury3",
@@ -4764,7 +5351,7 @@
       "path": "work/packs/fbneo/1aedb514fd85570664f98878/fatfury3.zip",
       "sha256": "83c505cf4617235950595947ac3f1b20c87a6bdb668f345f979cc80a166ab9c4",
       "bytes": 20540531,
-      "verified": false
+      "verified": true
     },
     {
       "id": "fbalpha2012_neogeo--fatalfuryspecial",
@@ -4785,7 +5372,7 @@
       "path": "work/packs/fbneo/49624a4dc565a634c3a4b752/fatfursp.zip",
       "sha256": "ec783ca1df824cf7148c914c4cf0cfe9f748f9faa6acadc0855af4478ac4a652",
       "bytes": 11851829,
-      "verified": false
+      "verified": true
     },
     {
       "id": "fbalpha2012_neogeo--galaxyfight",
@@ -4806,7 +5393,7 @@
       "path": "work/packs/fbneo/9e021b33704711bb5841c9ad/galaxyfg.zip",
       "sha256": "bf6511f5d30992777848f3237500448e48c1907b9c529bfb21e157c2504764d5",
       "bytes": 11427929,
-      "verified": false
+      "verified": true
     },
     {
       "id": "fbalpha2012_neogeo--kabukiklash",
@@ -4827,7 +5414,7 @@
       "path": "work/packs/fbneo/d4eacb9a8f50ceff3165de92/kabukikl.zip",
       "sha256": "10479acf2878919de67f286c76d8c3f3c6f6db453d385e48b1be1feb4ed08953",
       "bytes": 12893910,
-      "verified": false
+      "verified": true
     },
     {
       "id": "fbalpha2012_neogeo--kizunaencounter",
@@ -4848,7 +5435,7 @@
       "path": "work/packs/fbalpha2012_neogeo/4a8820cc5b3c0904423bf7e5/kizuna.zip",
       "sha256": "2af76060a0e4d93ab5d28c0d2d12ae90b6f274a1308ac6d7fa04c6ca525f5531",
       "bytes": 17716917,
-      "verified": false
+      "verified": true
     },
     {
       "id": "fbalpha2012_neogeo--kof94",
@@ -4869,7 +5456,7 @@
       "path": "work/packs/fbneo/3ffdddd50005dd64208f67f3/kof94.zip",
       "sha256": "80c49092b0aa29e9909e56dfe469a92d726573504d16af83f3a8573744b12b33",
       "bytes": 13609859,
-      "verified": false
+      "verified": true
     },
     {
       "id": "fbalpha2012_neogeo--kof95",
@@ -4890,7 +5477,7 @@
       "path": "work/packs/fbalpha2012_neogeo/805c5a09a949b4c8b3950f9c/kof95h.zip",
       "sha256": "18fc92144fa234fdf48a2f4b03f7e36b02df41d672411b71722bc9d020880b3b",
       "bytes": 17236176,
-      "verified": false
+      "verified": true
     },
     {
       "id": "fbalpha2012_neogeo--kof96",
@@ -4911,7 +5498,7 @@
       "path": "work/packs/fbneo/9500ef358ec13928f2abed94/kof96.zip",
       "sha256": "61d02d245a5984a344374ad5310075392273dba6b8b6581f035fa644c95e8cc6",
       "bytes": 25130446,
-      "verified": false
+      "verified": true
     },
     {
       "id": "fbalpha2012_neogeo--kof96bootleg",
@@ -4932,7 +5519,7 @@
       "path": "work/packs/fbneo/9500ef358ec13928f2abed94/kof96.zip",
       "sha256": "61d02d245a5984a344374ad5310075392273dba6b8b6581f035fa644c95e8cc6",
       "bytes": 25130446,
-      "verified": false
+      "verified": true
     },
     {
       "id": "fbalpha2012_neogeo--kof97",
@@ -4953,7 +5540,7 @@
       "path": "work/packs/fbneo/cee70794c0d7b61a4a3f50f9/kof97.zip",
       "sha256": "6365a8fc161cde4b98616f2b6b977f63a5a01cc21a5df776b2e249d799a202fa",
       "bytes": 30806868,
-      "verified": false
+      "verified": true
     },
     {
       "id": "fbalpha2012_neogeo--kof97plus",
@@ -4974,7 +5561,7 @@
       "path": "work/packs/fbneo/8ee2541e8fcba9368455adbc/kof97pls.zip",
       "sha256": "8ae567fccb275591e6348cd9e3cfa160903870133df40dea57b24702ce494309",
       "bytes": 30809907,
-      "verified": false
+      "verified": true
     },
     {
       "id": "fbalpha2012_neogeo--kof97pluss2",
@@ -4995,7 +5582,7 @@
       "path": "work/packs/fbneo/cee70794c0d7b61a4a3f50f9/kof97.zip",
       "sha256": "6365a8fc161cde4b98616f2b6b977f63a5a01cc21a5df776b2e249d799a202fa",
       "bytes": 30806868,
-      "verified": false
+      "verified": true
     },
     {
       "id": "fbalpha2012_neogeo--kof98",
@@ -5016,7 +5603,7 @@
       "path": "work/packs/fbneo/2b34cb93982ac7e913bde8ee/kof98h.zip",
       "sha256": "a59cd3b106c3c6c12199d4085f170b57759bbf19d4127500227cf8b404be2e0f",
       "bytes": 43255426,
-      "verified": false
+      "verified": true
     },
     {
       "id": "fbalpha2012_neogeo--magicaldrop3",
@@ -5037,7 +5624,7 @@
       "path": "work/packs/fbneo/847c5ae7cd2ad931f5ca29c0/magdrop3.zip",
       "sha256": "0ce0ca4ea242484b91b1ddb712b12eaaf8e1cba0cdff8a6aa0705e8c5e299d22",
       "bytes": 9262695,
-      "verified": false
+      "verified": true
     },
     {
       "id": "fbalpha2012_neogeo--metalslug1",
@@ -5058,7 +5645,7 @@
       "path": "work/packs/fbneo/5c355bc8c49ae9437c29f7c9/mslug.zip",
       "sha256": "fd85009fcb24b29f8c418ff14bca8d02a215746335b31110a2013302a53d939f",
       "bytes": 13855573,
-      "verified": false
+      "verified": true
     },
     {
       "id": "fbalpha2012_neogeo--metalslug2",
@@ -5079,7 +5666,7 @@
       "path": "work/packs/fbneo/e209d5dad0c1fa05706ec1c8/mslug2.zip",
       "sha256": "8f0e667f72477a1cf2332eef36a00e4ca0637509cb243799e4a0f44d7f0cf937",
       "bytes": 18635951,
-      "verified": false
+      "verified": true
     },
     {
       "id": "fbalpha2012_neogeo--neobomberman",
@@ -5100,7 +5687,7 @@
       "path": "work/packs/fbneo/40f74fae746a832e7a3b6547/neobombe.zip",
       "sha256": "098594556e8e327469979eedea75f30fc41705e1f3d141d6a15ab63258965560",
       "bytes": 6555759,
-      "verified": false
+      "verified": true
     },
     {
       "id": "fbalpha2012_neogeo--neodriftout",
@@ -5121,7 +5708,7 @@
       "path": "work/packs/fbneo/da67d97bab19f5afafac5998/neodrift.zip",
       "sha256": "e443a6bf42c35c045539849fcf893f3ea3e85aa9db92b295077102e9ca0b48d4",
       "bytes": 8980878,
-      "verified": false
+      "verified": true
     },
     {
       "id": "fbalpha2012_neogeo--neoturfmasters",
@@ -5142,7 +5729,7 @@
       "path": "work/packs/fbneo/357eeee0c86d37e3e6169df8/turfmast.zip",
       "sha256": "7322e878a8626fd96085a230b1f6e5df9a5e7862191c8ad8433e55d8859086bd",
       "bytes": 9870368,
-      "verified": false
+      "verified": true
     },
     {
       "id": "fbalpha2012_neogeo--ninjamasters",
@@ -5163,7 +5750,7 @@
       "path": "work/packs/fbneo/fded568663635ef01e7c2bfc/ninjamas.zip",
       "sha256": "2c6e84b6ae7202252cb85abee7ea6d01e3275e851be28a376686eb9f5f67f390",
       "bytes": 19469855,
-      "verified": false
+      "verified": true
     },
     {
       "id": "fbalpha2012_neogeo--overtop",
@@ -5184,7 +5771,7 @@
       "path": "work/packs/fbneo/2ba7ceba04eb3cb177521a2a/overtop.zip",
       "sha256": "85a0b8373131387857709021f10756fa61ceaa35443df708b4f47340a7d791a4",
       "bytes": 13022958,
-      "verified": false
+      "verified": true
     },
     {
       "id": "fbalpha2012_neogeo--puzzlebobble2",
@@ -5205,7 +5792,7 @@
       "path": "work/packs/fbneo/2279c1b1fa8e42d4ff936531/pbobbl2n.zip",
       "sha256": "83fec57d1b8af708f5ee70757dbdd1870b4c2c8b6e3bbca87a6854649ac490e7",
       "bytes": 8871987,
-      "verified": false
+      "verified": true
     },
     {
       "id": "fbalpha2012_neogeo--ragnagard",
@@ -5226,7 +5813,7 @@
       "path": "work/packs/fbneo/c187ebc9ec5e7150ebf7afb8/ragnagrd.zip",
       "sha256": "c6ed360f7e36c8ace649a07e521454afcb5dbbe833d360a7383bc0ca8030faad",
       "bytes": 24181654,
-      "verified": false
+      "verified": true
     },
     {
       "id": "fbalpha2012_neogeo--realboutfatalfury1",
@@ -5247,7 +5834,7 @@
       "path": "work/packs/fbneo/021a9b8b8c5651be9bf07ed7/rbff1.zip",
       "sha256": "0f66b1a9c8f350687fd8756b19ba3cf2c9724bf7b6d71a8396d3d065b2b08fc5",
       "bytes": 25484580,
-      "verified": false
+      "verified": true
     },
     {
       "id": "fbalpha2012_neogeo--realboutfatalfuryspecial",
@@ -5268,7 +5855,7 @@
       "path": "work/packs/fbneo/8383b5573c9d61efcf0857ba/rbffspec.zip",
       "sha256": "eea04792343b830e585912dca0f5381b6b1dacb742ae8c729e60fe729950d62e",
       "bytes": 26418377,
-      "verified": false
+      "verified": true
     },
     {
       "id": "fbalpha2012_neogeo--samuraishodown1",
@@ -5289,7 +5876,7 @@
       "path": "work/packs/fbalpha2012_neogeo/34d68bdc3474bf29fd8e4cb8/samshoh.zip",
       "sha256": "366c8c197a6ccb1f3b8f6c8ca730323cbb4a9c083aa7ebf57910d9a9e83499e2",
       "bytes": 8804384,
-      "verified": false
+      "verified": true
     },
     {
       "id": "fbalpha2012_neogeo--samuraishodown2",
@@ -5310,7 +5897,7 @@
       "path": "work/packs/fbneo/c3ab5e04416f7214fb8ae4ff/samsho2.zip",
       "sha256": "dec1f26918d412752214f06a6c2f9a68dab5b78d57782761dc6d2d6020271870",
       "bytes": 15259760,
-      "verified": false
+      "verified": true
     },
     {
       "id": "fbalpha2012_neogeo--samuraishodown4",
@@ -5331,7 +5918,7 @@
       "path": "work/packs/fbneo/fe877e3d190e73eb72bb9115/samsho4.zip",
       "sha256": "44e756cf4d631c8704a54d831f3a07fb1dd901cf6106e41a7d65154e08b37002",
       "bytes": 24263691,
-      "verified": false
+      "verified": true
     },
     {
       "id": "fbalpha2012_neogeo--shocktroopers1",
@@ -5352,7 +5939,7 @@
       "path": "work/packs/fbalpha2012_neogeo/5389b03dee7dcc5374ca2129/shocktro.zip",
       "sha256": "d1663ba526cf8d87be9f803894d3558c156a01a171f046f982dbb1b5b5636b61",
       "bytes": 21017893,
-      "verified": false
+      "verified": true
     },
     {
       "id": "fbalpha2012_neogeo--shocktroopers2",
@@ -5373,7 +5960,7 @@
       "path": "work/packs/fbneo/c942067914048cf7b20dabc6/shocktr2.zip",
       "sha256": "4a8d489aa575e6f63bdbf22f70862efe9d9c1759b108cd6b526b0f270962f473",
       "bytes": 30750912,
-      "verified": false
+      "verified": true
     },
     {
       "id": "fbalpha2012_neogeo--stakeswinner2",
@@ -5394,7 +5981,7 @@
       "path": "work/packs/fbneo/522856cfbc3b90c809394596/stakwin2.zip",
       "sha256": "3ef9b306507655dd2e7f0a174df198f2a33579a65d953280d797e5d0ed1cd950",
       "bytes": 11497629,
-      "verified": false
+      "verified": true
     },
     {
       "id": "fbalpha2012_neogeo--superdodgeball",
@@ -5415,7 +6002,7 @@
       "path": "work/packs/fbneo/269d26ae1a6136f5faf6c00d/sdodgeb.zip",
       "sha256": "f3e4d541effcce55d5832371a567b886a63e75527db900872888eb4a2a4cd31c",
       "bytes": 7773336,
-      "verified": false
+      "verified": true
     },
     {
       "id": "fbalpha2012_neogeo--supersidekicks2",
@@ -5436,7 +6023,7 @@
       "path": "work/packs/fbneo/2f9446f6b1c44787ec94149c/ssideki2.zip",
       "sha256": "1636bb09281766c73374c8f5154d396d0d5c33bcfa81f00c40c45657b7414d87",
       "bytes": 7274881,
-      "verified": false
+      "verified": true
     },
     {
       "id": "fbalpha2012_neogeo--supersidekicks3",
@@ -5457,7 +6044,7 @@
       "path": "work/packs/fbneo/ba2eeb4635fac1925f5446f0/ssideki3.zip",
       "sha256": "9025fd3a3785fa3e9d773b13be45b67fa3d6af4948014fcdb75ca96764045518",
       "bytes": 10508466,
-      "verified": false
+      "verified": true
     },
     {
       "id": "fbalpha2012_neogeo--thelastblade2",
@@ -5478,7 +6065,7 @@
       "path": "work/packs/fbneo/adbf366ae5ff75b5d080cffc/lastbld2.zip",
       "sha256": "05da2eba7a1c93c86768809495d75a6827d3c674c3776b646aaf93ad4b6a8e72",
       "bytes": 34829241,
-      "verified": false
+      "verified": true
     },
     {
       "id": "fbalpha2012_neogeo--theultimate2",
@@ -5499,7 +6086,7 @@
       "path": "work/packs/fbneo/6960123980f3ed0653c657b2/ssideki4.zip",
       "sha256": "231d2ee8427672d02ba13a44bd80bb0966094e388baec79897982039e03be5da",
       "bytes": 14649149,
-      "verified": false
+      "verified": true
     },
     {
       "id": "fbalpha2012_neogeo--tophunter",
@@ -5520,7 +6107,7 @@
       "path": "work/packs/fbneo/1374f91018a21739b44121c0/tophuntr.zip",
       "sha256": "dd9a2b43a6c2acd51cb8c742ba63500bc394f7c89bc8d376e3ff771e2a43027c",
       "bytes": 7349670,
-      "verified": false
+      "verified": true
     },
     {
       "id": "fbalpha2012_neogeo--twinklestarsprites",
@@ -5541,7 +6128,7 @@
       "path": "work/packs/fbneo/7c1ceee557588d2f96e87ecb/twinspri.zip",
       "sha256": "2456766ee95a91080aa826070a03209ba896699d086fb154cd7df8edc15e8c03",
       "bytes": 9574206,
-      "verified": false
+      "verified": true
     },
     {
       "id": "fbalpha2012_neogeo--wakuwaku7",
@@ -5562,7 +6149,7 @@
       "path": "work/packs/fbneo/323f2315f28a4d0a5e0fd7e6/wakuwak7.zip",
       "sha256": "eb998d178bbfdb27f4dbf6e6d236ab5ab4bedd2b70f84ff2622bee61f8b7d732",
       "bytes": 14953554,
-      "verified": false
+      "verified": true
     },
     {
       "id": "fbalpha2012_neogeo--worldheroes2",
@@ -5583,7 +6170,7 @@
       "path": "work/packs/fbneo/a10fd59f06a0d572880c295d/wh2.zip",
       "sha256": "27ecbcabd5670cead89609a076d48d3d0d52552e724eaf55b4378d25f55a4f45",
       "bytes": 9601756,
-      "verified": false
+      "verified": true
     },
     {
       "id": "fbalpha2012_neogeo--worldheroes2jet",
@@ -5604,7 +6191,7 @@
       "path": "work/packs/fbneo/b36708be010f1b22e2151313/wh2j.zip",
       "sha256": "db8f090f2d8f4401d9a8c9b6914cfbf1d9236e556f0005cc018144201f7d8a5b",
       "bytes": 11626144,
-      "verified": false
+      "verified": true
     },
     {
       "id": "fbalpha2012_neogeo--worldheroesperfect",
@@ -5625,7 +6212,7 @@
       "path": "work/packs/fbneo/c55c3f0842db4a1275ae4da2/whp.zip",
       "sha256": "f4da3f7f2b889b10571e9608007a547841a278a7fd9fd888cc852d15d6c90fa5",
       "bytes": 15957079,
-      "verified": false
+      "verified": true
     },
     {
       "id": "fbalpha2012_neogeo--zedblade",
@@ -5646,7 +6233,7 @@
       "path": "work/packs/fbneo/cdf44e2bbc5c41f287dc9284/zedblade.zip",
       "sha256": "ad69f6f014dd748df5a820b938407b8184f091090538348824bd9cd3bc4fd369",
       "bytes": 5406257,
-      "verified": false
+      "verified": true
     },
     {
       "id": "fbalpha2012--aggressorsofdarkkombat",
@@ -5667,7 +6254,7 @@
       "path": "work/packs/fbneo/d5a6e01c003e664cad1e292b/aodk.zip",
       "sha256": "257e283bc4553cc3e34bb4f627837f8f82241e8c8722e23af203db525323b4d2",
       "bytes": 10804640,
-      "verified": false
+      "verified": true
     },
     {
       "id": "fbalpha2012--artoffighting2",
@@ -5688,7 +6275,7 @@
       "path": "work/packs/fbneo/fe846b4b17668b4dd2dbd507/aof2.zip",
       "sha256": "c5c36b92dc6a7df1d9ce79022f3267229904fd2eead95531f05c00bc72d26dcf",
       "bytes": 13051327,
-      "verified": false
+      "verified": true
     },
     {
       "id": "fbalpha2012--artoffighting3",
@@ -5709,7 +6296,7 @@
       "path": "work/packs/fbneo/01fe0b8ca6aa22a14e75cdc3/aof3.zip",
       "sha256": "f4ccdd266a16b878f36899deb640d81d8ec1672b128181037a27a590cd66325b",
       "bytes": 18536951,
-      "verified": false
+      "verified": true
     },
     {
       "id": "fbalpha2012--blazingstar",
@@ -5730,7 +6317,7 @@
       "path": "work/packs/fbneo/bbbd53ad7928289cd7a0745b/blazstar.zip",
       "sha256": "b1a707fcc771f862c9e683bfd05fe87dadeebfb427657b19f287a7417e0a19bf",
       "bytes": 22948940,
-      "verified": false
+      "verified": true
     },
     {
       "id": "fbalpha2012--breakers",
@@ -5751,7 +6338,7 @@
       "path": "work/packs/fbneo/10c8a2865e2eb657a9d0cb3e/breakers.zip",
       "sha256": "0128fc8186edab09ec1e2ef8714e608695fd0fc0f8ef43b045ac332640a4d585",
       "bytes": 14671541,
-      "verified": false
+      "verified": true
     },
     {
       "id": "fbalpha2012--doubledragon",
@@ -5772,7 +6359,7 @@
       "path": "work/packs/fbneo/b1feda2831159e03b62775e5/doubledr.zip",
       "sha256": "de2465b6ec660ff2f11224fa5e4b18eff8930eaf83b353dd5466caea4c89d5b3",
       "bytes": 10164999,
-      "verified": false
+      "verified": true
     },
     {
       "id": "fbalpha2012--fatalfury3",
@@ -5793,7 +6380,7 @@
       "path": "work/packs/fbneo/1aedb514fd85570664f98878/fatfury3.zip",
       "sha256": "83c505cf4617235950595947ac3f1b20c87a6bdb668f345f979cc80a166ab9c4",
       "bytes": 20540531,
-      "verified": false
+      "verified": true
     },
     {
       "id": "fbalpha2012--fatalfuryspecial",
@@ -5814,7 +6401,7 @@
       "path": "work/packs/fbneo/49624a4dc565a634c3a4b752/fatfursp.zip",
       "sha256": "ec783ca1df824cf7148c914c4cf0cfe9f748f9faa6acadc0855af4478ac4a652",
       "bytes": 11851829,
-      "verified": false
+      "verified": true
     },
     {
       "id": "fbalpha2012--galaxyfight",
@@ -5835,7 +6422,7 @@
       "path": "work/packs/fbneo/9e021b33704711bb5841c9ad/galaxyfg.zip",
       "sha256": "bf6511f5d30992777848f3237500448e48c1907b9c529bfb21e157c2504764d5",
       "bytes": 11427929,
-      "verified": false
+      "verified": true
     },
     {
       "id": "fbalpha2012--kabukiklash",
@@ -5856,7 +6443,7 @@
       "path": "work/packs/fbneo/d4eacb9a8f50ceff3165de92/kabukikl.zip",
       "sha256": "10479acf2878919de67f286c76d8c3f3c6f6db453d385e48b1be1feb4ed08953",
       "bytes": 12893910,
-      "verified": false
+      "verified": true
     },
     {
       "id": "fbalpha2012--kizunaencounter",
@@ -5877,7 +6464,7 @@
       "path": "work/packs/fbalpha2012_neogeo/4a8820cc5b3c0904423bf7e5/kizuna.zip",
       "sha256": "2af76060a0e4d93ab5d28c0d2d12ae90b6f274a1308ac6d7fa04c6ca525f5531",
       "bytes": 17716917,
-      "verified": false
+      "verified": true
     },
     {
       "id": "fbalpha2012--kof94",
@@ -5898,7 +6485,7 @@
       "path": "work/packs/fbneo/3ffdddd50005dd64208f67f3/kof94.zip",
       "sha256": "80c49092b0aa29e9909e56dfe469a92d726573504d16af83f3a8573744b12b33",
       "bytes": 13609859,
-      "verified": false
+      "verified": true
     },
     {
       "id": "fbalpha2012--kof95",
@@ -5919,7 +6506,7 @@
       "path": "work/packs/fbalpha2012_neogeo/805c5a09a949b4c8b3950f9c/kof95h.zip",
       "sha256": "18fc92144fa234fdf48a2f4b03f7e36b02df41d672411b71722bc9d020880b3b",
       "bytes": 17236176,
-      "verified": false
+      "verified": true
     },
     {
       "id": "fbalpha2012--kof96",
@@ -5940,7 +6527,7 @@
       "path": "work/packs/fbneo/9500ef358ec13928f2abed94/kof96.zip",
       "sha256": "61d02d245a5984a344374ad5310075392273dba6b8b6581f035fa644c95e8cc6",
       "bytes": 25130446,
-      "verified": false
+      "verified": true
     },
     {
       "id": "fbalpha2012--kof96bootleg",
@@ -5961,7 +6548,7 @@
       "path": "work/packs/fbneo/9500ef358ec13928f2abed94/kof96.zip",
       "sha256": "61d02d245a5984a344374ad5310075392273dba6b8b6581f035fa644c95e8cc6",
       "bytes": 25130446,
-      "verified": false
+      "verified": true
     },
     {
       "id": "fbalpha2012--kof97",
@@ -5982,7 +6569,7 @@
       "path": "work/packs/fbneo/cee70794c0d7b61a4a3f50f9/kof97.zip",
       "sha256": "6365a8fc161cde4b98616f2b6b977f63a5a01cc21a5df776b2e249d799a202fa",
       "bytes": 30806868,
-      "verified": false
+      "verified": true
     },
     {
       "id": "fbalpha2012--kof97plus",
@@ -6003,7 +6590,7 @@
       "path": "work/packs/fbneo/8ee2541e8fcba9368455adbc/kof97pls.zip",
       "sha256": "8ae567fccb275591e6348cd9e3cfa160903870133df40dea57b24702ce494309",
       "bytes": 30809907,
-      "verified": false
+      "verified": true
     },
     {
       "id": "fbalpha2012--kof97pluss2",
@@ -6024,7 +6611,7 @@
       "path": "work/packs/fbneo/cee70794c0d7b61a4a3f50f9/kof97.zip",
       "sha256": "6365a8fc161cde4b98616f2b6b977f63a5a01cc21a5df776b2e249d799a202fa",
       "bytes": 30806868,
-      "verified": false
+      "verified": true
     },
     {
       "id": "fbalpha2012--kof98",
@@ -6045,7 +6632,7 @@
       "path": "work/packs/fbneo/2b34cb93982ac7e913bde8ee/kof98h.zip",
       "sha256": "a59cd3b106c3c6c12199d4085f170b57759bbf19d4127500227cf8b404be2e0f",
       "bytes": 43255426,
-      "verified": false
+      "verified": true
     },
     {
       "id": "fbalpha2012--magicaldrop3",
@@ -6066,7 +6653,7 @@
       "path": "work/packs/fbneo/847c5ae7cd2ad931f5ca29c0/magdrop3.zip",
       "sha256": "0ce0ca4ea242484b91b1ddb712b12eaaf8e1cba0cdff8a6aa0705e8c5e299d22",
       "bytes": 9262695,
-      "verified": false
+      "verified": true
     },
     {
       "id": "fbalpha2012--metalslug1",
@@ -6087,7 +6674,7 @@
       "path": "work/packs/fbneo/5c355bc8c49ae9437c29f7c9/mslug.zip",
       "sha256": "fd85009fcb24b29f8c418ff14bca8d02a215746335b31110a2013302a53d939f",
       "bytes": 13855573,
-      "verified": false
+      "verified": true
     },
     {
       "id": "fbalpha2012--metalslug2",
@@ -6108,7 +6695,7 @@
       "path": "work/packs/fbneo/e209d5dad0c1fa05706ec1c8/mslug2.zip",
       "sha256": "8f0e667f72477a1cf2332eef36a00e4ca0637509cb243799e4a0f44d7f0cf937",
       "bytes": 18635951,
-      "verified": false
+      "verified": true
     },
     {
       "id": "fbalpha2012--neobomberman",
@@ -6129,7 +6716,7 @@
       "path": "work/packs/fbneo/40f74fae746a832e7a3b6547/neobombe.zip",
       "sha256": "098594556e8e327469979eedea75f30fc41705e1f3d141d6a15ab63258965560",
       "bytes": 6555759,
-      "verified": false
+      "verified": true
     },
     {
       "id": "fbalpha2012--neodriftout",
@@ -6150,7 +6737,7 @@
       "path": "work/packs/fbneo/da67d97bab19f5afafac5998/neodrift.zip",
       "sha256": "e443a6bf42c35c045539849fcf893f3ea3e85aa9db92b295077102e9ca0b48d4",
       "bytes": 8980878,
-      "verified": false
+      "verified": true
     },
     {
       "id": "fbalpha2012--neoturfmasters",
@@ -6171,7 +6758,7 @@
       "path": "work/packs/fbneo/357eeee0c86d37e3e6169df8/turfmast.zip",
       "sha256": "7322e878a8626fd96085a230b1f6e5df9a5e7862191c8ad8433e55d8859086bd",
       "bytes": 9870368,
-      "verified": false
+      "verified": true
     },
     {
       "id": "fbalpha2012--ninjamasters",
@@ -6192,7 +6779,7 @@
       "path": "work/packs/fbneo/fded568663635ef01e7c2bfc/ninjamas.zip",
       "sha256": "2c6e84b6ae7202252cb85abee7ea6d01e3275e851be28a376686eb9f5f67f390",
       "bytes": 19469855,
-      "verified": false
+      "verified": true
     },
     {
       "id": "fbalpha2012--overtop",
@@ -6213,7 +6800,7 @@
       "path": "work/packs/fbneo/2ba7ceba04eb3cb177521a2a/overtop.zip",
       "sha256": "85a0b8373131387857709021f10756fa61ceaa35443df708b4f47340a7d791a4",
       "bytes": 13022958,
-      "verified": false
+      "verified": true
     },
     {
       "id": "fbalpha2012--puzzlebobble1",
@@ -6255,7 +6842,7 @@
       "path": "work/packs/fbneo/2279c1b1fa8e42d4ff936531/pbobbl2n.zip",
       "sha256": "83fec57d1b8af708f5ee70757dbdd1870b4c2c8b6e3bbca87a6854649ac490e7",
       "bytes": 8871987,
-      "verified": false
+      "verified": true
     },
     {
       "id": "fbalpha2012--ragnagard",
@@ -6276,7 +6863,7 @@
       "path": "work/packs/fbneo/c187ebc9ec5e7150ebf7afb8/ragnagrd.zip",
       "sha256": "c6ed360f7e36c8ace649a07e521454afcb5dbbe833d360a7383bc0ca8030faad",
       "bytes": 24181654,
-      "verified": false
+      "verified": true
     },
     {
       "id": "fbalpha2012--realboutfatalfury1",
@@ -6297,7 +6884,7 @@
       "path": "work/packs/fbneo/021a9b8b8c5651be9bf07ed7/rbff1.zip",
       "sha256": "0f66b1a9c8f350687fd8756b19ba3cf2c9724bf7b6d71a8396d3d065b2b08fc5",
       "bytes": 25484580,
-      "verified": false
+      "verified": true
     },
     {
       "id": "fbalpha2012--realboutfatalfuryspecial",
@@ -6318,7 +6905,7 @@
       "path": "work/packs/fbneo/8383b5573c9d61efcf0857ba/rbffspec.zip",
       "sha256": "eea04792343b830e585912dca0f5381b6b1dacb742ae8c729e60fe729950d62e",
       "bytes": 26418377,
-      "verified": false
+      "verified": true
     },
     {
       "id": "fbalpha2012--samuraishodown1",
@@ -6339,7 +6926,7 @@
       "path": "work/packs/fbalpha2012_neogeo/34d68bdc3474bf29fd8e4cb8/samshoh.zip",
       "sha256": "366c8c197a6ccb1f3b8f6c8ca730323cbb4a9c083aa7ebf57910d9a9e83499e2",
       "bytes": 8804384,
-      "verified": false
+      "verified": true
     },
     {
       "id": "fbalpha2012--samuraishodown2",
@@ -6360,7 +6947,7 @@
       "path": "work/packs/fbneo/c3ab5e04416f7214fb8ae4ff/samsho2.zip",
       "sha256": "dec1f26918d412752214f06a6c2f9a68dab5b78d57782761dc6d2d6020271870",
       "bytes": 15259760,
-      "verified": false
+      "verified": true
     },
     {
       "id": "fbalpha2012--samuraishodown4",
@@ -6381,7 +6968,7 @@
       "path": "work/packs/fbneo/fe877e3d190e73eb72bb9115/samsho4.zip",
       "sha256": "44e756cf4d631c8704a54d831f3a07fb1dd901cf6106e41a7d65154e08b37002",
       "bytes": 24263691,
-      "verified": false
+      "verified": true
     },
     {
       "id": "fbalpha2012--shocktroopers1",
@@ -6402,7 +6989,7 @@
       "path": "work/packs/fbalpha2012_neogeo/5389b03dee7dcc5374ca2129/shocktro.zip",
       "sha256": "d1663ba526cf8d87be9f803894d3558c156a01a171f046f982dbb1b5b5636b61",
       "bytes": 21017893,
-      "verified": false
+      "verified": true
     },
     {
       "id": "fbalpha2012--shocktroopers2",
@@ -6423,7 +7010,7 @@
       "path": "work/packs/fbneo/c942067914048cf7b20dabc6/shocktr2.zip",
       "sha256": "4a8d489aa575e6f63bdbf22f70862efe9d9c1759b108cd6b526b0f270962f473",
       "bytes": 30750912,
-      "verified": false
+      "verified": true
     },
     {
       "id": "fbalpha2012--stakeswinner2",
@@ -6444,7 +7031,7 @@
       "path": "work/packs/fbneo/522856cfbc3b90c809394596/stakwin2.zip",
       "sha256": "3ef9b306507655dd2e7f0a174df198f2a33579a65d953280d797e5d0ed1cd950",
       "bytes": 11497629,
-      "verified": false
+      "verified": true
     },
     {
       "id": "fbalpha2012--superdodgeball",
@@ -6465,7 +7052,7 @@
       "path": "work/packs/fbneo/269d26ae1a6136f5faf6c00d/sdodgeb.zip",
       "sha256": "f3e4d541effcce55d5832371a567b886a63e75527db900872888eb4a2a4cd31c",
       "bytes": 7773336,
-      "verified": false
+      "verified": true
     },
     {
       "id": "fbalpha2012--supersidekicks2",
@@ -6486,7 +7073,7 @@
       "path": "work/packs/fbneo/2f9446f6b1c44787ec94149c/ssideki2.zip",
       "sha256": "1636bb09281766c73374c8f5154d396d0d5c33bcfa81f00c40c45657b7414d87",
       "bytes": 7274881,
-      "verified": false
+      "verified": true
     },
     {
       "id": "fbalpha2012--supersidekicks3",
@@ -6507,7 +7094,7 @@
       "path": "work/packs/fbneo/ba2eeb4635fac1925f5446f0/ssideki3.zip",
       "sha256": "9025fd3a3785fa3e9d773b13be45b67fa3d6af4948014fcdb75ca96764045518",
       "bytes": 10508466,
-      "verified": false
+      "verified": true
     },
     {
       "id": "fbalpha2012--thelastblade2",
@@ -6528,7 +7115,7 @@
       "path": "work/packs/fbneo/adbf366ae5ff75b5d080cffc/lastbld2.zip",
       "sha256": "05da2eba7a1c93c86768809495d75a6827d3c674c3776b646aaf93ad4b6a8e72",
       "bytes": 34829241,
-      "verified": false
+      "verified": true
     },
     {
       "id": "fbalpha2012--theultimate2",
@@ -6549,7 +7136,7 @@
       "path": "work/packs/fbneo/6960123980f3ed0653c657b2/ssideki4.zip",
       "sha256": "231d2ee8427672d02ba13a44bd80bb0966094e388baec79897982039e03be5da",
       "bytes": 14649149,
-      "verified": false
+      "verified": true
     },
     {
       "id": "fbalpha2012--tophunter",
@@ -6570,7 +7157,7 @@
       "path": "work/packs/fbneo/1374f91018a21739b44121c0/tophuntr.zip",
       "sha256": "dd9a2b43a6c2acd51cb8c742ba63500bc394f7c89bc8d376e3ff771e2a43027c",
       "bytes": 7349670,
-      "verified": false
+      "verified": true
     },
     {
       "id": "fbalpha2012--twinklestarsprites",
@@ -6591,7 +7178,7 @@
       "path": "work/packs/fbneo/7c1ceee557588d2f96e87ecb/twinspri.zip",
       "sha256": "2456766ee95a91080aa826070a03209ba896699d086fb154cd7df8edc15e8c03",
       "bytes": 9574206,
-      "verified": false
+      "verified": true
     },
     {
       "id": "fbalpha2012--wakuwaku7",
@@ -6612,7 +7199,7 @@
       "path": "work/packs/fbneo/323f2315f28a4d0a5e0fd7e6/wakuwak7.zip",
       "sha256": "eb998d178bbfdb27f4dbf6e6d236ab5ab4bedd2b70f84ff2622bee61f8b7d732",
       "bytes": 14953554,
-      "verified": false
+      "verified": true
     },
     {
       "id": "fbalpha2012--worldheroes2",
@@ -6633,7 +7220,7 @@
       "path": "work/packs/fbneo/a10fd59f06a0d572880c295d/wh2.zip",
       "sha256": "27ecbcabd5670cead89609a076d48d3d0d52552e724eaf55b4378d25f55a4f45",
       "bytes": 9601756,
-      "verified": false
+      "verified": true
     },
     {
       "id": "fbalpha2012--worldheroes2jet",
@@ -6654,7 +7241,7 @@
       "path": "work/packs/fbneo/b36708be010f1b22e2151313/wh2j.zip",
       "sha256": "db8f090f2d8f4401d9a8c9b6914cfbf1d9236e556f0005cc018144201f7d8a5b",
       "bytes": 11626144,
-      "verified": false
+      "verified": true
     },
     {
       "id": "fbalpha2012--worldheroesperfect",
@@ -6675,7 +7262,7 @@
       "path": "work/packs/fbneo/c55c3f0842db4a1275ae4da2/whp.zip",
       "sha256": "f4da3f7f2b889b10571e9608007a547841a278a7fd9fd888cc852d15d6c90fa5",
       "bytes": 15957079,
-      "verified": false
+      "verified": true
     },
     {
       "id": "fbalpha2012--zedblade",
@@ -6696,7 +7283,7 @@
       "path": "work/packs/fbneo/cdf44e2bbc5c41f287dc9284/zedblade.zip",
       "sha256": "ad69f6f014dd748df5a820b938407b8184f091090538348824bd9cd3bc4fd369",
       "bytes": 5406257,
-      "verified": false
+      "verified": true
     }
   ],
   "catalog": [
@@ -6728,7 +7315,7 @@
     },
     {
       "source": "aggressorsofdarkkombat.zip",
-      "title": "Aggressors of Dark Kombat / Tsuukai GANGAN Koushinkyoku",
+      "title": "Aggressors of Dark Kombat / Tsuukai GANGAN Koushinkyoku (ADM-008 ~ ADH-008)",
       "driver": "aodk",
       "year": "1994",
       "preview": {
@@ -6780,7 +7367,7 @@
     },
     {
       "source": "artoffighting2.zip",
-      "title": "Art of Fighting 2 / Ryuuko no Ken 2",
+      "title": "Art of Fighting 2 / Ryuuko no Ken 2 (NGM-056)",
       "driver": "aof2",
       "year": "1994",
       "preview": {
@@ -6936,6 +7523,19 @@
       }
     },
     {
+      "source": "btlecity.zip",
+      "title": "Vs. Battle City",
+      "driver": "btlecity",
+      "year": "1985",
+      "preview": {
+        "path": "work/previews/d1654203c292662301c665b15a00124b1b9106a5c6f9548497b37c7fe874c972.png",
+        "kind": "snap",
+        "origin": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/701bce96b276cabee65970b57d8aa00926f692bc/Named_Snaps/VS.%20Battle%20City.png",
+        "width": 256,
+        "height": 224
+      }
+    },
+    {
       "source": "burningfight.zip",
       "title": "Burning Fight (NGM-018 ~ NGH-018)",
       "driver": "burningf",
@@ -6990,6 +7590,19 @@
       }
     },
     {
+      "source": "cavenger.zip",
+      "title": "Cosmic Avenger",
+      "driver": "cavenger",
+      "year": "1981",
+      "preview": {
+        "path": "work/previews/02712e5e73d7c7058f61dbd4f2adb038e86aaf739a41bcb05ad173bf3215d562.png",
+        "kind": "snap",
+        "origin": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/701bce96b276cabee65970b57d8aa00926f692bc/Named_Snaps/Cosmic%20Avenger.png",
+        "width": 240,
+        "height": 196
+      }
+    },
+    {
       "source": "columns.zip",
       "title": "Columns - Neo Geo (HB)",
       "driver": "columnsn",
@@ -7012,6 +7625,19 @@
         "kind": "snap",
         "origin": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/701bce96b276cabee65970b57d8aa00926f692bc/Named_Snaps/Crossed%20Swords%20%28ALM-002%29%28ALH-002%29.png",
         "width": 320,
+        "height": 224
+      }
+    },
+    {
+      "source": "cstlevna.zip",
+      "title": "Vs. Castlevania",
+      "driver": "cstlevna",
+      "year": "1987",
+      "preview": {
+        "path": "work/previews/a7c94d171ee87d8c3b2aa0cd31db79071f183deac50c3da0b1eb4eb3a6a2018d.png",
+        "kind": "snap",
+        "origin": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/701bce96b276cabee65970b57d8aa00926f692bc/Named_Snaps/VS.%20Castlevania.png",
+        "width": 256,
         "height": 224
       }
     },
@@ -7135,7 +7761,7 @@
     },
     {
       "source": "fatalfury3.zip",
-      "title": "Fatal Fury 3 - Road to the Final Victory / Garou Densetsu 3 - Haruka-naru Tatakai",
+      "title": "Fatal Fury 3 - Road to the Final Victory / Garou Densetsu 3 - Haruka-naru Tatakai (NGM-069 ~ NGH-069)",
       "driver": "fatfury3",
       "year": "1995",
       "preview": {
@@ -7148,7 +7774,7 @@
     },
     {
       "source": "fatalfuryspecial.zip",
-      "title": "Fatal Fury Special / Garou Densetsu Special (set 1)",
+      "title": "Fatal Fury Special / Garou Densetsu Special (NGM-058 ~ NGH-058, set 1)",
       "driver": "fatfursp",
       "year": "1993",
       "preview": {
@@ -7287,6 +7913,32 @@
         "origin": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/701bce96b276cabee65970b57d8aa00926f692bc/Named_Snaps/Gururin.png",
         "width": 304,
         "height": 224
+      }
+    },
+    {
+      "source": "iceclimb.zip",
+      "title": "Vs. Ice Climber (Japan)",
+      "driver": "iceclmbj",
+      "year": "1984",
+      "preview": {
+        "path": "work/previews/773e01b7c4d488e892497b08af6c347b66ba6982a1aad114376a584c79557cc0.png",
+        "kind": "snap",
+        "origin": "https://raw.githubusercontent.com/libretro-thumbnails/MAME/98a416763471b2325914712aec42b9fe7cf5d37b/Named_Snaps/Vs.%20Ice%20Climber%20%28Japan%29.png",
+        "width": 256,
+        "height": 240
+      }
+    },
+    {
+      "source": "invad2ct.zip",
+      "title": "Space Invaders II (Midway, cocktail)",
+      "driver": "invad2ct",
+      "year": "1980",
+      "preview": {
+        "path": "work/previews/6c4be25ae1306e39a75baeeae6ec5bae06129ebfbc0f08d1ab7bc529943e258a.png",
+        "kind": "snap",
+        "origin": "https://raw.githubusercontent.com/libretro-thumbnails/MAME/98a416763471b2325914712aec42b9fe7cf5d37b/Named_Snaps/Space%20Invaders%20II%20%28Midway%2C%20cocktail%29.png",
+        "width": 224,
+        "height": 256
       }
     },
     {
@@ -7603,7 +8255,7 @@
     },
     {
       "source": "kof94.zip",
-      "title": "The King of Fighters '94",
+      "title": "The King of Fighters '94 (NGM-055 ~ NGH-055)",
       "driver": "kof94",
       "year": "1994",
       "preview": {
@@ -7616,20 +8268,20 @@
     },
     {
       "source": "kof95.zip",
-      "title": "The King of Fighters '95 (set 1)",
-      "driver": "kof95",
+      "title": "The King of Fighters '95 (NGM-084, alt board)",
+      "driver": "kof95a",
       "year": "1995",
       "preview": {
-        "path": "work/previews/32226d44bb6d4b8c1453dbe3ced269fc9eb0fdaa1938f74fccb1ea3a4be00662.png",
+        "path": "work/previews/7361d8abbbafab35e10e5221996d3854c707a981949dfb4783a1072b8fc540ee.png",
         "kind": "snap",
-        "origin": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/701bce96b276cabee65970b57d8aa00926f692bc/Named_Snaps/The%20King%20of%20Fighters%20%2795%20%28NGM-084%29.png",
+        "origin": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/701bce96b276cabee65970b57d8aa00926f692bc/Named_Snaps/The%20King%20of%20Fighters%20%2795%20%28NGM-084%2C%20alt%20board%29.png",
         "width": 304,
         "height": 224
       }
     },
     {
       "source": "kof96.zip",
-      "title": "The King of Fighters '96 (set 1)",
+      "title": "The King of Fighters '96 (NGM-214)",
       "driver": "kof96",
       "year": "1996",
       "preview": {
@@ -7642,7 +8294,7 @@
     },
     {
       "source": "kof96bootleg.zip",
-      "title": "The King of Fighters '96 (set 1)",
+      "title": "The King of Fighters '96 (NGM-214)",
       "driver": "kof96",
       "year": "1996",
       "preview": {
@@ -7655,7 +8307,7 @@
     },
     {
       "source": "kof97.zip",
-      "title": "The King of Fighters '97 (set 1)",
+      "title": "The King of Fighters '97 (NGM-2320)",
       "driver": "kof97",
       "year": "1997",
       "preview": {
@@ -7681,7 +8333,7 @@
     },
     {
       "source": "kof97pluss2.zip",
-      "title": "The King of Fighters '97 (set 1)",
+      "title": "The King of Fighters '97 (NGM-2320)",
       "driver": "kof97",
       "year": "1997",
       "preview": {
@@ -7694,14 +8346,14 @@
     },
     {
       "source": "kof98.zip",
-      "title": "The King of Fighters '98 - The Slugfest - King of Fighters '98 / Dream Match Never Ends (Decrypted)",
-      "driver": "kof98n",
+      "title": "The King of Fighters '98 - The Slugfest / King of Fighters '98 - Dream Match Never Ends (NGH-2420)",
+      "driver": "kof98h",
       "year": "1998",
       "preview": {
-        "path": "work/previews/0fc40b6b3bf4dc6aca993a745da2bf3c545307eb3edbe26f762fff741bb90748.png",
+        "path": "work/previews/e0a1ddfec13d790d630c115f3f0e443029dd72e41fd0921981fbecd13cd7074e.png",
         "kind": "snap",
-        "origin": "https://raw.githubusercontent.com/libretro-thumbnails/MAME/98a416763471b2325914712aec42b9fe7cf5d37b/Named_Snaps/The%20King%20of%20Fighters%20%2798%20-%20The%20Slugfest%20-%20King%20of%20Fighters%20%2798%20_%20Dream%20Match%20Never%20Ends%20%28Decrypted%29.png",
-        "width": 320,
+        "origin": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/701bce96b276cabee65970b57d8aa00926f692bc/Named_Snaps/The%20King%20of%20Fighters%20%2798%20-%20The%20Slugfest%20_%20King%20of%20Fighters%20%2798%20-%20Dream%20Match%20Never%20Ends%20%28NGH-2420%29.png",
+        "width": 304,
         "height": 224
       }
     },
@@ -7876,7 +8528,7 @@
     },
     {
       "source": "metalslug2.zip",
-      "title": "Metal Slug 2 - Super Vehicle-001-II",
+      "title": "Metal Slug 2 - Super Vehicle-001/II (NGM-2410 ~ NGH-2410)",
       "driver": "mslug2",
       "year": "1998",
       "preview": {
@@ -8216,6 +8868,19 @@
       }
     },
     {
+      "source": "pacplus.zip",
+      "title": "Pac-Man Plus",
+      "driver": "pacplus",
+      "year": "1982",
+      "preview": {
+        "path": "work/previews/9b4d93a472588ce2614459b96ba1b8cb4b63d79960a73a37e88153d381316e38.png",
+        "kind": "snap",
+        "origin": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/701bce96b276cabee65970b57d8aa00926f692bc/Named_Snaps/Pac-Man%20Plus.png",
+        "width": 224,
+        "height": 288
+      }
+    },
+    {
       "source": "panicbomber.zip",
       "title": "Panic Bomber",
       "driver": "panicbom",
@@ -8265,6 +8930,19 @@
         "origin": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/701bce96b276cabee65970b57d8aa00926f692bc/Named_Snaps/Poker%20Night.png",
         "width": 304,
         "height": 224
+      }
+    },
+    {
+      "source": "pooyan.zip",
+      "title": "Pooyan",
+      "driver": "pooyan",
+      "year": "1982",
+      "preview": {
+        "path": "work/previews/41c728f5e3969c2bff5e1b59de9586c23597e9f75f288f430d955199a6cbe14a.png",
+        "kind": "snap",
+        "origin": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/701bce96b276cabee65970b57d8aa00926f692bc/Named_Snaps/Pooyan.png",
+        "width": 224,
+        "height": 256
       }
     },
     {
@@ -8478,7 +9156,7 @@
     },
     {
       "source": "realboutfatalfury1.zip",
-      "title": "Real Bout Fatal Fury / Real Bout Garou Densetsu",
+      "title": "Real Bout Fatal Fury / Real Bout Garou Densetsu (NGM-095 ~ NGH-095)",
       "driver": "rbff1",
       "year": "1995",
       "preview": {
@@ -8529,6 +9207,19 @@
       }
     },
     {
+      "source": "robby.zip",
+      "title": "Robby Roto",
+      "driver": "robby",
+      "year": "1981",
+      "preview": {
+        "path": "work/previews/fef6fc525e8fb71d88599fbae9829d80556cb33099872adf38ed4e684a432745.png",
+        "kind": "snap",
+        "origin": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/701bce96b276cabee65970b57d8aa00926f692bc/Named_Snaps/The%20Adventures%20of%20Robby%20Roto%21%20-%20Roto%20to%20the%20Rescue%21.png",
+        "width": 352,
+        "height": 240
+      }
+    },
+    {
       "source": "roboarmy.zip",
       "title": "Robo Army",
       "driver": "roboarmy",
@@ -8543,20 +9234,20 @@
     },
     {
       "source": "samuraishodown1.zip",
-      "title": "Samurai Shodown / Samurai Spirits",
-      "driver": "samsho",
+      "title": "Samurai Shodown / Samurai Spirits (NGM-045, alt board)",
+      "driver": "samshoa",
       "year": "1993",
       "preview": {
-        "path": "work/previews/7f0a5634265b633da37eccb56dc140d68f28dcd7f4702bc9ec182f81b1a4f41c.png",
+        "path": "work/previews/8ab7d5f037143310d7af64f7e71039d2fc8dd33e705a9563d4b1db18650422d5.png",
         "kind": "snap",
-        "origin": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/701bce96b276cabee65970b57d8aa00926f692bc/Named_Snaps/Samurai%20Shodown%20_%20Samurai%20Spirits%20%28NGM-045%29.png",
+        "origin": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/701bce96b276cabee65970b57d8aa00926f692bc/Named_Snaps/Samurai%20Shodown%20_%20Samurai%20Spirits%20%28NGM-045%2C%20alt%20board%29.png",
         "width": 320,
         "height": 224
       }
     },
     {
       "source": "samuraishodown2.zip",
-      "title": "Samurai Shodown II / Shin Samurai Spirits - Haohmaru jigokuhen",
+      "title": "Samurai Shodown II / Shin Samurai Spirits - Haohmaru Jigokuhen (NGM-063 ~ NGH-063)",
       "driver": "samsho2",
       "year": "1994",
       "preview": {
@@ -8582,7 +9273,7 @@
     },
     {
       "source": "samuraishodown4.zip",
-      "title": "Samurai Shodown IV - Amakusa's Revenge / Samurai Spirits - Amakusa Kourin",
+      "title": "Samurai Shodown IV - Amakusa's Revenge / Samurai Spirits - Amakusa Kourin (NGM-222 ~ NGH-222)",
       "driver": "samsho4",
       "year": "1996",
       "preview": {
@@ -8715,13 +9406,13 @@
     },
     {
       "source": "shocktroopers1.zip",
-      "title": "Shock Troopers (set 1)",
-      "driver": "shocktro",
+      "title": "Shock Troopers (set 2)",
+      "driver": "shocktroa",
       "year": "1997",
       "preview": {
-        "path": "work/previews/07aab215d983f8b186a68020abcf138fe251cfbf7369cd901dda8546fb346e52.png",
+        "path": "work/previews/b568f2f305012d97fcbd3d0c88dadfd4378c0f73acadbc243acdc5a3288d61c9.png",
         "kind": "snap",
-        "origin": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/701bce96b276cabee65970b57d8aa00926f692bc/Named_Snaps/Shock%20Troopers%20%28set%201%29.png",
+        "origin": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/701bce96b276cabee65970b57d8aa00926f692bc/Named_Snaps/Shock%20Troopers%20%28set%202%29.png",
         "width": 304,
         "height": 224
       }
@@ -8831,6 +9522,19 @@
       }
     },
     {
+      "source": "spiders.zip",
+      "title": "Spiders (set 1)",
+      "driver": "spiders",
+      "year": "1981",
+      "preview": {
+        "path": "work/previews/33213846e4bff9685f93da3064ebc33aeace1d73dcb0fd76347b455c0883bf0b.png",
+        "kind": "snap",
+        "origin": "https://raw.githubusercontent.com/libretro-thumbnails/MAME/98a416763471b2325914712aec42b9fe7cf5d37b/Named_Snaps/Spiders%20%28set%201%29.png",
+        "width": 224,
+        "height": 256
+      }
+    },
+    {
       "source": "spinmaster.zip",
       "title": "Spin Master / Miracle Adventure",
       "driver": "spinmast",
@@ -8923,7 +9627,7 @@
     },
     {
       "source": "supersidekicks2.zip",
-      "title": "Super Sidekicks 2 - The World Championship / Tokuten Ou 2 - Real Fight Football",
+      "title": "Super Sidekicks 2 - The World Championship / Tokuten Ou 2 - Real Fight Football (NGM-061 ~ NGH-061)",
       "driver": "ssideki2",
       "year": "1994",
       "preview": {
@@ -8936,7 +9640,7 @@
     },
     {
       "source": "supersidekicks3.zip",
-      "title": "Super Sidekicks 3 - The Next Glory / Tokuten Ou 3 - eikoue no michi",
+      "title": "Super Sidekicks 3 - The Next Glory / Tokuten Ou 3 - Eikou e no Chousen",
       "driver": "ssideki3",
       "year": "1995",
       "preview": {
@@ -8945,6 +9649,19 @@
         "origin": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/701bce96b276cabee65970b57d8aa00926f692bc/Named_Snaps/Super%20Sidekicks%203%20-%20The%20Next%20Glory%20_%20Tokuten%20Ou%203%20-%20eikou%20e%20no%20michi.png",
         "width": 320,
         "height": 224
+      }
+    },
+    {
+      "source": "suprmrio.zip",
+      "title": "Vs. Super Mario Bros. (alt)",
+      "driver": "suprmrioa",
+      "year": "1986",
+      "preview": {
+        "path": "work/previews/c0272f7329bb9d1e47ef6b4aedbea04c67b28b794feb87769c6c9ffbf6c62c39.png",
+        "kind": "snap",
+        "origin": "https://raw.githubusercontent.com/libretro-thumbnails/MAME/98a416763471b2325914712aec42b9fe7cf5d37b/Named_Snaps/Vs.%20Super%20Mario%20Bros.%20%28alt%29.png",
+        "width": 256,
+        "height": 240
       }
     },
     {
@@ -8988,7 +9705,7 @@
     },
     {
       "source": "thelastblade2.zip",
-      "title": "Last Blade 2 / Bakumatsu Roman - Dai Ni Maku Gekka no Kenshi, The",
+      "title": "The Last Blade 2 / Bakumatsu Roman - Dai Ni Maku Gekka no Kenshi (NGM-2430 ~ NGH-2430)",
       "driver": "lastbld2",
       "year": "1998",
       "preview": {
@@ -9014,7 +9731,7 @@
     },
     {
       "source": "theultimate2.zip",
-      "title": "Ultimate 11 - The SNK Football Championship / Tokuten Ou - Honoo no Libero, The",
+      "title": "The Ultimate 11 - The SNK Football Championship / Tokuten Ou - Honoo no Libero",
       "driver": "ssideki4",
       "year": "1996",
       "preview": {
@@ -9040,7 +9757,7 @@
     },
     {
       "source": "tophunter.zip",
-      "title": "Top Hunter - Roddy and Cathy",
+      "title": "Top Hunter - Roddy & Cathy (NGM-046)",
       "driver": "tophuntr",
       "year": "1994",
       "preview": {
@@ -9144,7 +9861,7 @@
     },
     {
       "source": "worldheroes2.zip",
-      "title": "World Heroes 2",
+      "title": "World Heroes 2 (ALM-006 ~ ALH-006)",
       "driver": "wh2",
       "year": "1993",
       "preview": {
@@ -9157,7 +9874,7 @@
     },
     {
       "source": "worldheroes2jet.zip",
-      "title": "World Heroes 2 Jet",
+      "title": "World Heroes 2 Jet (ADM-007 ~ ADH-007)",
       "driver": "wh2j",
       "year": "1994",
       "preview": {
