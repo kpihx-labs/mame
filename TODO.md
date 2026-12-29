@@ -28,10 +28,15 @@
 - [x] Verify 66 boots from 182 local archives. Add playable Gridlee and
       artwork for all 193 library entries, including the 11 dump requests.
 - [x] Keep Play available per title and add save-file import and export.
+- [x] Reopen a Metal Slug mission from an IndexedDB slot across a page reload.
+      Export and reimport a file. Verify settings persistence, CRT,
+      fullscreen and the mobile touch deck in Chromium.
 - [ ] Obtain verified local dumps for the sources and firmware currently
       blocked by missing bytes or incompatible revisions.
 - [ ] Boot-test CPS1/CPS2 specialist cores and FBNeo CPS3/PGM with compatible
       authorized dumps.
 - [ ] Verify a data-bearing SRAM round trip and support core-private
       arcade NVRAM where needed.
+- [ ] Verify frame-exact restoration across the WASM cores. The current
+      Chromium check observes the restored scene after the core advances.
 - [ ] Verify playback in Firefox and WebKit and test a physical gamepad.

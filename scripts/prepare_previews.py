@@ -195,6 +195,8 @@ def main():
     audit = read(ROOT / "research" / "boot-audit.json") if (ROOT / "research" / "boot-audit.json").is_file() else {"archives": []}
     ready = {None, *(item["id"] for item in manifest["dependencies"] if item["status"] == "ready")}
     passed = {item["id"]: item["packSha256"] for row in audit["archives"] for item in row["attempts"] if item["status"] == "booted"}
+    captures = {item["id"]: item["preview"] for row in audit["archives"] for item in row["attempts"]
+                if item["status"] == "booted" and "preview" in item}
     packs_by_source = defaultdict(list)
     for pack in manifest["packs"]:
         packs_by_source[pack["source"]].append(pack)
@@ -262,7 +264,18 @@ def main():
         proof = confined(f"work/proofs/{Path(source).stem}/gameplay.png", "work")
         if proof.is_file() and any(passed.get(pack["id"]) == pack["sha256"] for pack in packs):
             result["preview"] = save_preview(proof.read_bytes(), "capture", proof.relative_to(ROOT).as_posix())
-        elif errors:
+            return result
+        for pack in packs:
+            capture = captures.get(pack["id"])
+            if not capture or passed.get(pack["id"]) != pack["sha256"]:
+                continue
+            preview = confined(f"work/browser/previews/{pack['id']}.png", "work")
+            if preview.is_file():
+                payload = preview.read_bytes()
+                if hashlib.sha256(payload).hexdigest() == capture["sha256"]:
+                    result["preview"] = save_preview(payload, "capture", preview.relative_to(ROOT).as_posix())
+                    return result
+        if errors:
             print(f"{source}: {errors[0]}")
         return result
 

@@ -157,6 +157,11 @@ async function audit(pack) {
     const fatal = result.firmwareStatus !== "ready" ? "missing-firmware" : "core-error";
     result.status = diagnostics.fatal.length ? fatal : visible.length < 2 ? "black-or-low-detail"
       : independent.size < 2 ? "static-frame" : "booted";
+    if (result.status === "booted") {
+      const path = `work/browser/previews/${pack.id}.png`;
+      const image = await run.canvas.screenshot({path: dir(path)});
+      result.preview = {path, sha256: sha(image)};
+    }
   } catch (error) {
     result.detail = error.message.slice(0, 450);
     result.status = result.firmwareStatus !== "ready" && diagnostics.fatal.length ? "missing-firmware" : "harness-error";
@@ -172,6 +177,7 @@ async function runAudit() {
   const jobs = manifest.packs.filter(item => rows.some(row => row.source === item.source));
   const results = new Map();
   await mkdir(dir("work/browser/results"), {recursive: true});
+  await mkdir(dir("work/browser/previews"), {recursive: true});
   let next = 0;
   await Promise.all(Array.from({length: Math.min(workers, jobs.length)}, async () => {
     for (;;) {
@@ -182,6 +188,7 @@ async function runAudit() {
       const cached = await read(resultPath).catch(() => null);
       const item = cached?.packSha256 === pack.sha256 && cached.firmwareSha256 === dependencies.get(pack.dependency)?.sha256
         && cached.method === method && ["booted", "missing-firmware"].includes(cached.status)
+        && (!values.screenshots || cached.status !== "booted" || cached.preview)
         ? cached : await audit(pack);
       browserVersion ??= item.browser;
       item.browser = browserVersion;

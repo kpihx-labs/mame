@@ -352,6 +352,7 @@ async function start(attempt) {
       settings: {...profile.options, ...choice?.settings, rewindEnabled: config.rules.allowRewind ? "enabled" : "disabled"}
     }, {
       error: fail,
+      saveError(error) { if (session === ticket) announce(t(error)); },
       ready() {
         if (session !== ticket || ticket.failed) return;
         clearTimeout(timeout);
@@ -373,7 +374,7 @@ function stateKey(current, slot = ui.slot.value) { return JSON.stringify([curren
 function sramKey(current) { return JSON.stringify([current.key, "sram"]); }
 
 function persistSram(current) {
-  if (!current.ready || probe) return;
+  if (!current.ready || current.restoring || probe) return;
   try {
     const data = runtime()?.getSram();
     if (!data?.length || (current.sram?.length === data.length
@@ -391,7 +392,7 @@ async function stateAction(saving) {
   try {
     const key = stateKey(current);
     const stored = await exchangeState(key, saving ? runtime().getState() : undefined);
-    if (session !== current) return;
+    if (session !== current || current.restoring) return;
     if (!saving && stored) await restoreState(current, stored);
     if (session !== current) return;
     if (saving || stored) persistSram(current);
@@ -441,9 +442,14 @@ async function importSave() {
       await restoreState(current, data);
       await exchangeState(stateKey(current, slot), data);
     } else {
-      runtime().loadSram(data);
-      await exchangeState(sramKey(current), data);
-      current.sram = data;
+      current.restoring = true;
+      try {
+        await pendingSave;
+        if (session !== current) return;
+        runtime().loadSram(data);
+        await exchangeState(sramKey(current), data);
+        current.sram = data;
+      } finally { current.restoring = false; }
     }
     if (session === current) text("state-status", t("save.imported"));
   } catch (error) {

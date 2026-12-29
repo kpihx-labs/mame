@@ -79,7 +79,10 @@ window.arcadeRuntime = {
     const settled = new Promise(resolve => emulator.on("start", resolve));
     emulator.startButtonClicked(emulator.elements.parent.querySelector(".ejs_start_button"));
     await settled;
-    if (sram) this.loadSram(sram);
+    if (sram) {
+      try { this.loadSram(sram); }
+      catch (error) { callbacks.saveError(error.message); }
+    }
     callbacks.ready();
   },
 
@@ -128,7 +131,9 @@ window.arcadeRuntime = {
   loadSram(data) {
     const manager = emulator.gameManager;
     const path = manager.getSaveFilePath();
-    if (!path?.startsWith("/data/saves/")) throw new Error("save.noSram");
+    const supported = path?.startsWith("/data/saves/") && manager.getSaveFile();
+    if (!supported?.length) throw new Error("save.noSram");
+    if (supported.length !== data.byteLength) throw new Error("save.incompatible");
     manager.writeFile(path, new Uint8Array(data));
     manager.loadSaveFiles();
   },

@@ -80,3 +80,9 @@ uses most of the settings viewport, with control labels wrapping at that size.
 Keep Play in the heading, give blocked titles an actionable diagnosis, and
 place core selection and volume before the input grid. Let storage actions
 wrap in a separate row so they fit beneath the display on a narrow screen.
+
+The desktop and Pixel 7 follow-up captures show the per-tile Play action,
+the core and volume controls above bindings, and wrapping save controls.
+The narrow Cadillacs and Dinosaurs card shows the requested dump name next
+to its preview. Compare the saved, fresh-boot and restored Metal Slug
+frames in the [player check contact sheet](../work/proofs/player-check/contact-final.png).

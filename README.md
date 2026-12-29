@@ -110,11 +110,16 @@ TMPDIR="$PWD/work/browser/tmp" PLAYWRIGHT_BROWSERS_PATH="$PWD/work/browser/insta
   node work/node_modules/playwright-core/cli.js install chromium
 PLAYWRIGHT_BROWSERS_PATH="$PWD/work/browser/install" node scripts/browser_audit.mjs
 PLAYWRIGHT_BROWSERS_PATH="$PWD/work/browser/install" node scripts/browser_audit.mjs --proofs
+PLAYWRIGHT_BROWSERS_PATH="$PWD/work/browser/install" node scripts/browser_player_check.mjs
 ```
 
 The server must be running during the audit. Use `--url` for a different port.
 Per-pack checkpoints are in `work/browser/results/`. Use `--source` to
-audit selected archives while leaving the full report intact.
+audit selected archives while leaving the full report intact. A full audit
+captures fallback artwork for newly booted games. Run the preview resolver
+afterward to use those captures where the thumbnail indexes have no match.
+The player check requires the local Gridlee and Metal Slug 1 packs and records
+screenshots and save evidence under `work/proofs/player-check/`.
 
 - [Compatibility research](research/COMPATIBILITY.md) and [chip-level evidence](research/compatibility.json)
 - [Chromium boot report](research/BOOT_REPORT.md) and [per-archive results](research/boot-audit.json)

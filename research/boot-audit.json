@@ -1223,9 +1223,9 @@
             {
               "width": 513,
               "height": 481,
-              "colors": 31,
+              "colors": 33,
               "litRatio": 0.8,
-              "sha256": "d43b56f19b869c0a3480df2580da7e7049849d496edb57415f7f60c76e988140"
+              "sha256": "2fc22503f0d79bdb7daf895c987d1f65a954864da5047104d0da711bb08eadfd"
             }
           ],
           "diagnostics": {
@@ -1238,7 +1238,11 @@
           },
           "detail": "",
           "status": "booted",
-          "elapsedMs": 19779,
+          "preview": {
+            "path": "work/browser/previews/fbneo--gridlee.png",
+            "sha256": "60819626766270a53761ef7db4cbdd1b2ead250a383abf2ec2827e5c1990e7e3"
+          },
+          "elapsedMs": 19972,
           "browser": "161.0.8219.4"
         },
         {
@@ -1261,43 +1265,36 @@
               "width": 513,
               "height": 481,
               "colors": 10,
-              "litRatio": 0.11693333333333333,
-              "sha256": "ae6f08677938e3d3f52946d9a68a50acc00fe76875cf01da51c8b7ad95837351"
-            },
-            {
-              "width": 513,
-              "height": 481,
-              "colors": 10,
-              "litRatio": 0.1168,
-              "sha256": "12a6c92e7a9c9cfb5a53bab7362b60e18006227c430ef3d7f309fb717df6462c"
+              "litRatio": 0.116,
+              "sha256": "9b1e2f53e37ad8897486a9c22aa17c9c2dcb992e05f56ce40580de806a57f3e1"
             },
             {
               "width": 513,
               "height": 481,
               "colors": 10,
               "litRatio": 0.11653333333333334,
-              "sha256": "73d697bd45284644c17e26503c8a05b87c74bb188c09a8f99c66a10a9c5a6a96"
+              "sha256": "9dbed217b86e5488d64f936904637fe4b5f4486173c3631b94a0816c0d1e5c63"
             },
             {
               "width": 513,
               "height": 481,
-              "colors": 1,
-              "litRatio": 0,
-              "sha256": "d3787f799e28a0108c1194703f79624b0b52a24780cf672770941c07a9809a48"
+              "colors": 10,
+              "litRatio": 0.1172,
+              "sha256": "b9df3cb7e3a5e41201b6354f3b2f21096d536eb86de26ed0c3a13fd344822ade"
             },
             {
               "width": 513,
               "height": 481,
               "colors": 32,
               "litRatio": 0.8,
-              "sha256": "f25fb57cf3d330c98543ea9cc168e0c17cd1ec2349acd2d907977505ae5a72c4"
+              "sha256": "f5f4d05cc4197d6f901c3747493ec5e28219fc679e1c4c10e061e6e6fccb72da"
             },
             {
               "width": 513,
               "height": 481,
-              "colors": 32,
-              "litRatio": 0.7998666666666666,
-              "sha256": "f26511588c3685dfb5283fc3cb8e63daa04a0f1568613aaab6e5d9178ec73fed"
+              "colors": 31,
+              "litRatio": 0.8,
+              "sha256": "d6f054fac89d9dfaff534160bd136c9f74945c222b6204dd08754903dbdf2db9"
             }
           ],
           "diagnostics": {
@@ -1314,7 +1311,11 @@
           },
           "detail": "",
           "status": "booted",
-          "elapsedMs": 22233,
+          "preview": {
+            "path": "work/browser/previews/mame2003plus--gridlee.png",
+            "sha256": "7d20156621a5102a5786bef696631f9a4194f8203dd588473cbb7a38cfd335fd"
+          },
+          "elapsedMs": 19745,
           "browser": "161.0.8219.4"
         }
       ]

@@ -22,7 +22,44 @@ The game and reference frames are from different sessions.
 
 See the [local side-by-side contact sheet](../work/proofs/comparison.png).
 Untrimmed recordings are saved as `session.webm` beside each short clip.
-The full [browser audit](BOOT_REPORT.md) covers the entire 181-source inventory.
+The full [browser audit](BOOT_REPORT.md) covers the 182-source inventory.
+
+## Current multi-core and save checks
+
+Chromium 161.0.8219.4 exercised the real player and WASM cores. Gridlee
+started in FBNeo and switched to MAME 2003-Plus from Settings. The audit
+also reran the interactive Metal Slug 2 and The King of Fighters ’98
+sequences. [Gridlee canvas](../work/proofs/gridlee/gameplay.png) ·
+[Metal Slug 2 canvas](../work/proofs/metalslug2/gameplay.png) ·
+[KOF ’98 canvas](../work/proofs/kof98/gameplay.png).
+
+The player saved Metal Slug during its first mission, reloaded the page,
+relaunched the cartridge and loaded the IndexedDB slot while paused. The
+restored canvas returned to the mission with the player, enemies, timer and
+score. The downloaded state payload matched the saved 1,593,072 bytes and
+was imported into a second slot. The core briefly advances its loop while
+processing a load. The serializations after loading therefore differ from
+the saved bytes and the check measures the return to the saved scene.
+[Saved mission](../work/proofs/player-check/metal-slug-saved.png) ·
+[Fresh boot](../work/proofs/player-check/metal-slug-fresh-boot.png) ·
+[Restored mission](../work/proofs/player-check/metal-slug-restored.png) ·
+[Machine-state measurements](../work/proofs/player-check/result.json).
+
+The tested MAME 2003-Plus session exposed no generic SRAM data. The
+available save evidence covers state slots and state files. Core-private
+NVRAM needs a separate implementation and round-trip test.
+
+The player check rejected a corrupted state file and verified persistent
+keyboard and gamepad bindings, including press and release of a simulated
+gamepad button after reload. It also checked the CRT filter, fullscreen
+and the narrow touch deck. [Desktop settings](../work/proofs/player-check/desktop-settings.png) ·
+[Mobile settings](../work/proofs/player-check/mobile-settings.png).
+
+Marvel vs. Capcom, X-Men vs. Street Fighter, Marvel Super Heroes,
+Captain America and the Avengers, The Punisher, Cadillacs and Dinosaurs,
+Captain Commando and Street Fighter III have catalog entries that require
+local dumps. Their previews are artwork. The missing-dump path was
+exercised on mobile. [Cadillacs and Dinosaurs diagnostic](../work/proofs/player-check/mobile-missing-dino.png).
 
 ## Original flagships without gameplay captures
 
