@@ -1,3 +1,4 @@
+import {showPiDialog} from "./pi-shell.js";
 import {themeControl} from "./theme.js";
 import {readConfig, settingsBundle, translator, validate, withSettings} from "./config.js";
 import {exchangeState, readSaveFile, saveFile} from "./states.js";
@@ -917,7 +918,7 @@ function bindEvents() {
   ui["settings-open"].onclick = () => {
     releaseAll();
     renderSettings();
-    ui.settings.showModal();
+    void showPiDialog(ui.settings, "shape:joystick");
   };
   ui.settings.onclose = () => {
     if (captureKey) captureKey.button.textContent = captureKey.previous;

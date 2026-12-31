@@ -1,15 +1,15 @@
 :root {
   color-scheme: dark;
-  --background: #101013;
-  --shell: linear-gradient(128deg,#030304,#0e0e11);
+  --background: var(--k-bg-raised);
+  --shell: var(--k-bg-gradient);
   --on-accent: #211508;
-  --surface: #19191c;
-  --line: #434349;
-  --ink: #fff;
-  --muted: #dcdce4;
-  --accent: #d4a15e;
+  --surface: var(--k-bg-surface);
+  --line: var(--k-border-strong);
+  --ink: var(--k-text-primary);
+  --muted: var(--k-text-secondary);
+  --accent: var(--k-accent);
   --warning: #f4ce90;
-  font: 15px/1.45 "Aptos", "Segoe UI", system-ui, sans-serif;
+  font: 15px/1.45 var(--k-font-sans);
   color: var(--ink);
   background: var(--shell) fixed;
 }
@@ -45,20 +45,6 @@ main, .masthead { width: min(1512px, calc(100% - 72px)); margin-inline: auto; }
 .brand, .masthead-actions { display: flex; align-items: center; gap: .85rem; }
 .brand h1 { font-size: 1.65rem; line-height: 1.08; letter-spacing: -.055em; }
 .brand p { margin-top: .22rem; color: var(--muted); font-size: .79rem; }
-.mark {
-  display: grid;
-  align-items: center;
-  grid-template-columns: repeat(3, 5px);
-  gap: 3px;
-  justify-content: center;
-  width: 43px;
-  height: 43px;
-  border-radius: 8px;
-  background: var(--accent);
-}
-.mark i { height: 17px; background: var(--background); }
-.mark i:first-child { height: 9px; align-self: center; }
-.mark i:last-child { height: 24px; }
 main { display: grid; grid-template-columns: minmax(0, 1fr) minmax(315px, 39%); gap: 21px; align-items: start; padding-bottom: 32px; }
 .card { border: 1px solid var(--line); border-radius: 8px; background: var(--surface); min-width: 0; }
 .player-heading, .library > header { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: 17px 19px; min-height: 74px; }
@@ -310,13 +296,13 @@ dialog::backdrop { background: #0009; }
 
 :root[data-theme="light"] {
   color-scheme: light;
-  --shell: linear-gradient(125deg,#f4f9fc,#e2eff7 40%,#cde1ee 74%,#bcd6e7);
-  --background: #e2eff7;
-  --surface: #f1f8fc;
-  --line: #abc2d2;
-  --ink: #050c12;
-  --muted: #355064;
-  --accent: #1d6f96;
+  --shell: var(--k-bg-gradient);
+  --background: var(--k-bg-raised);
+  --surface: var(--k-bg-surface);
+  --line: var(--k-border-strong);
+  --ink: var(--k-text-primary);
+  --muted: var(--k-text-secondary);
+  --accent: var(--k-accent);
   --on-accent: #f4f9fc;
   --warning: #803d16;
 }
