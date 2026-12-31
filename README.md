@@ -13,7 +13,7 @@ selection, runtime rules and language catalogues are driven by JSON.
 Run from the root of this checkout and open the URL printed by the launcher.
 
 ```sh
-make serve
+make web
 ```
 
 A fresh checkout needs the pinned runtime and derived packs first. Put your

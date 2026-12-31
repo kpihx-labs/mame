@@ -1,9 +1,9 @@
-PORT ?= 8000
-.DEFAULT_GOAL := serve
+.DEFAULT_GOAL := web
+.PHONY: web check
+PORT ?= 0
 
-.PHONY: serve check push
-serve:
-	exec python3 scripts/serve-web.py --port "$(PORT)"
+web:
+	exec python3 scripts/serve-web.py --port "$(PORT)" $(WEB_ARGS)
 
 check:
 	@set -e; for file in src/*.js; do node --input-type=module --check < "$$file"; done
@@ -12,7 +12,3 @@ check:
 	python3 scripts/serve-web.py --help
 	git diff --check
 	git diff --cached --check
-
-push:
-	git push gitlab main
-	git push github main

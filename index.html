@@ -11,12 +11,13 @@
 </head>
 <body>
   <header class="masthead">
-    <div class="brand">
+    <a class="brand" href="./">
       <span class="mark" aria-hidden="true"><i></i><i></i><i></i></span>
       <div><h1 data-text="app.title"></h1><p data-text="app.subtitle"></p></div>
-    </div>
+    </a>
     <div class="masthead-actions">
       <select id="language" hidden></select>
+      <button id="theme" class="theme-button" type="button" aria-label="Theme"></button>
       <button id="settings-open" data-text="settings.title" class="quiet" type="button"></button>
     </div>
   </header>
@@ -102,13 +103,14 @@
       <label id="settings-core-control" hidden><span data-text="settings.core"></span><select id="settings-core"></select></label>
       <label><span data-text="settings.volume"></span><input id="volume" type="range" min="0" max="1" step=".05"></label>
     </div>
+    <div id="settings-rules" class="settings-rules"></div>
     <p id="pad-status" role="status"></p>
     <div id="bindings"></div>
     <p id="settings-status" role="status"></p>
-    <div class="dialog-footer">
+    <button id="reset" data-text="settings.reset" type="button"></button>
+    <div class="dialog-footer settings-transfer">
       <button id="import" data-text="settings.import" type="button"></button>
       <button id="export" data-text="settings.export" type="button"></button>
-      <button id="reset" data-text="settings.reset" type="button"></button>
       <input id="import-file" type="file" accept=".json,application/json" hidden>
     </div>
   </dialog>

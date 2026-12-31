@@ -1,9 +1,11 @@
+import {themeControl} from "./theme.js";
 import {readConfig, settingsBundle, translator, validate, withSettings} from "./config.js";
 import {exchangeState, readSaveFile, saveFile} from "./states.js";
 import {importStore, inspectZip, previewUrl} from "./imports.js";
 
 const $ = id => document.getElementById(id);
 const ui = Object.fromEntries([...document.querySelectorAll("[id]")].map(node => [node.id, node]));
+const shell = themeControl(ui.theme);
 const root = new URL("../", import.meta.url);
 const params = new URLSearchParams(location.search);
 const probe = params.get("probe") === "1";
@@ -108,6 +110,7 @@ const cleanKey = code => code.replace(/^Key|^Digit|^Arrow/, "");
 function renderLanguage() {
   t = translator(config.i18n, language);
   document.documentElement.lang = language;
+  shell.refresh();
   document.title = t("app.title");
   for (const node of document.querySelectorAll("[data-text]")) node.textContent = t(node.dataset.text);
   const oldMode = ui.filter.value;
@@ -631,9 +634,28 @@ function updateSetting(change) {
 }
 
 function renderSettings() {
+  const rules = ui["settings-rules"];
+  rules.replaceChildren();
+  for (const name of ["allowSaveStates", "allowRewind", "pauseWhenHidden", "saveOnExit"]) {
+    const caption = make("label", t(`settings.${name}`));
+    const input = make("input");
+    input.type = "checkbox";
+    input.setAttribute("role", "switch");
+    input.checked = config.rules[name];
+    input.onchange = () => {
+      if (!updateSetting(candidate => { candidate.rules[name] = input.checked; })) {
+        input.checked = config.rules[name];
+        return;
+      }
+      renderSelection();
+      if (name === "allowRewind" && session?.ready) text("settings-status", t("player.restart"));
+    };
+    caption.append(input);
+    rules.append(caption);
+  }
   const entries = config.controls.players.map(player => {
-    const group = make("fieldset");
-    group.append(make("legend", t("settings.player", {number: player.index + 1})));
+    const group = make("details");
+    group.append(make("summary", t("settings.player", {number: player.index + 1})));
     const columns = make("div");
     columns.className = "bind-row";
     columns.append(make("span"), ...["key", "button", "axis"].map(name => make("small", t(`settings.${name}`))));
@@ -649,6 +671,11 @@ function renderSettings() {
         if (captureKey) captureKey.button.textContent = captureKey.previous;
         captureKey = {player: player.index, action, button: key, previous: key.textContent};
         key.textContent = t("settings.record");
+      };
+      key.onblur = () => {
+        if (captureKey?.button !== key) return;
+        key.textContent = captureKey.previous;
+        captureKey = null;
       };
       const pad = make("input");
       pad.type = "number";
@@ -678,17 +705,19 @@ function renderSettings() {
     }
     const label = make("label", t("settings.deadzone") + " ");
     const deadzone = make("input");
-    deadzone.type = "number";
+    deadzone.type = "range";
     deadzone.min = "0";
     deadzone.max = ".99";
     deadzone.step = ".01";
     deadzone.value = player.gamepad.deadzone;
+    const output = make("output", deadzone.value);
+    deadzone.oninput = () => { output.value = deadzone.value; };
     deadzone.onchange = () => {
       if (!updateSetting(candidate => {
         candidate.controls.players.find(item => item.index === player.index).gamepad.deadzone = Number(deadzone.value);
       })) deadzone.value = player.gamepad.deadzone;
     };
-    label.append(deadzone);
+    label.append(deadzone, output);
     group.append(label);
     const padLabel = make("label", t("settings.padIndex") + " ");
     const padIndex = make("input");
@@ -702,8 +731,8 @@ function renderSettings() {
     group.append(padLabel);
     return group;
   });
-  const touch = make("fieldset");
-  touch.append(make("legend", t("settings.touch")));
+  const touch = make("details");
+  touch.append(make("summary", t("settings.touch")));
   const actions = [["", t("settings.none")], ...Object.keys(config.controls.actions)
     .map(action => [action, t(`action.${action}`)])];
   config.controls.touchGroups.forEach((group, rowIndex) => {
@@ -895,7 +924,7 @@ function bindEvents() {
     captureKey = null;
   };
   window.addEventListener("keydown", event => {
-    if (!captureKey || !ui.settings.open) return;
+    if (!captureKey || !ui.settings.open || event.repeat || event.isComposing || event.code === "Tab") return;
     event.preventDefault();
     event.stopImmediatePropagation();
     const {player, action, button} = captureKey;
@@ -995,9 +1024,6 @@ async function init() {
   language = locales.find(locale => locale === preference || locale === preference.split("-")[0]) ?? i18n.canonicalLanguage;
   populate(ui.language, locales.map(entry => [entry, entry]), language);
   ui.language.hidden = locales.length < 2;
-  for (const [key, value] of Object.entries(config.display.theme)) {
-    if (/^[a-z-]+$/.test(key)) document.documentElement.style.setProperty(`--${key}`, value);
-  }
   populate(ui.display, config.display.profiles.map(entry => [entry.id, entry.label]),
     storage.read("arcade-display") ?? config.display.defaultProfile);
   t = translator(i18n, language);

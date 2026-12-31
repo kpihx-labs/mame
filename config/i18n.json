@@ -6,6 +6,10 @@
   ],
   "catalogs": {
     "en": {
+      "settings.allowSaveStates": "Save states",
+      "settings.allowRewind": "Rewind",
+      "settings.pauseWhenHidden": "Pause in background",
+      "settings.saveOnExit": "Save on exit",
       "app.title": "Arcade",
       "app.subtitle": "Local arcade library",
       "app.region": "Arcade player",
