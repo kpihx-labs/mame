@@ -10,10 +10,10 @@ selection, runtime rules and language catalogues are driven by JSON.
 
 ## Launch
 
-Run from the root of this checkout. Open **http://127.0.0.1:8000/**.
+Run from the root of this checkout and open the URL printed by the launcher.
 
 ```sh
-python3 -m http.server 8000 --bind 127.0.0.1
+make serve
 ```
 
 A fresh checkout needs the pinned runtime and derived packs first. Put your
