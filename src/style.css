@@ -302,3 +302,5 @@ dialog::backdrop { background: #0009; }
 .art-tile.loaded img { opacity: 1; }
 .art-tile[data-pixelated="true"] img { image-rendering: pixelated; }
 .games .art-tile { aspect-ratio: 1.45; }
+
+.touch-bindings { display: flex; flex-wrap: wrap; gap: .5rem; }

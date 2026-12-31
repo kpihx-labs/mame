@@ -48,6 +48,7 @@
       "settings.deadzone": "Gamepad deadzone",
       "settings.record": "Press a key…",
       "settings.none": "Unbound",
+      "settings.touch": "Touch controls",
       "settings.connected": "{number} gamepads connected",
       "settings.invalid": "Settings need attention. {error}",
       "save.slot": "State {number}",

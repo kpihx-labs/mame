@@ -134,8 +134,8 @@ export function validate(config) {
     pads.add(pad.index);
   }
   requireValue(Array.isArray(controls.touchGroups) && controls.touchGroups.every(group => Array.isArray(group)
-    && group.every(action => Object.hasOwn(controls.actions, action))),
-    "controls.touchGroups", "arrays of declared actions");
+    && group.every(action => action === null || (typeof action === "string" && Object.hasOwn(controls.actions, action)))),
+    "controls.touchGroups", "arrays of declared actions or null slots");
 
   requireValue(Array.isArray(display.profiles) && display.profiles.length > 0 && display.profiles.every(entry =>
     object(entry) && identifier(entry.id) && text(entry.label) && enumOf(entry.aspect, ["native", "cabinet"])

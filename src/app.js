@@ -587,6 +587,7 @@ function renderTouch() {
   ui.touch.replaceChildren(...config.controls.touchGroups.map(group => {
     const row = make("div");
     for (const action of group) {
+      if (action === null) continue;
       const button = make("button", t(`action.${action}`));
       button.type = "button";
       button.onpointerdown = event => {
@@ -701,7 +702,30 @@ function renderSettings() {
     group.append(padLabel);
     return group;
   });
-  ui.bindings.replaceChildren(...entries);
+  const touch = make("fieldset");
+  touch.append(make("legend", t("settings.touch")));
+  const actions = [["", t("settings.none")], ...Object.keys(config.controls.actions)
+    .map(action => [action, t(`action.${action}`)])];
+  config.controls.touchGroups.forEach((group, rowIndex) => {
+    const row = make("div");
+    row.className = "touch-bindings";
+    group.forEach((action, slot) => {
+      const label = make("label", String(slot + 1) + " ");
+      const picker = make("select");
+      picker.setAttribute("aria-label", `${t("settings.touch")} ${rowIndex + 1} · ${slot + 1}`);
+      populate(picker, actions, action ?? "");
+      picker.onchange = () => {
+        if (updateSetting(candidate => {
+          candidate.controls.touchGroups[rowIndex][slot] = picker.value || null;
+        })) renderTouch();
+        else picker.value = config.controls.touchGroups[rowIndex][slot] ?? "";
+      };
+      label.append(picker);
+      row.append(label);
+    });
+    touch.append(row);
+  });
+  ui.bindings.replaceChildren(...entries, touch);
 }
 
 function addImportedPacks() {

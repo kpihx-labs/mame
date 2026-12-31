@@ -103,7 +103,7 @@ waiting for dumps or firmware show the preparation status when selected.
 
 The first-player defaults are **5** for Coin, **Enter** for Start, the arrow
 keys for movement and **Z X C V B N M H** for action buttons. Settings
-can remap physical keys, gamepad indexes, buttons and axes, and set volume.
+can remap physical keys, gamepad indexes, buttons and axes, and touch slots. The JSON settings bundle includes the touch layout.
 The touch deck appears on
 coarse-pointer devices. Display choices include integer native scaling,
 cabinet aspect, scanlines and smooth scaling. Pause, fullscreen and save/load
