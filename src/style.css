@@ -70,6 +70,7 @@ main { display: grid; grid-template-columns: minmax(0, 1fr) minmax(315px, 39%); 
   background: #070a0b;
   border-block: 1px solid var(--line);
 }
+.stage:has(.screen[hidden]):not(:fullscreen) { background: transparent; }
 .stage:fullscreen { width: 100vw; height: 100vh; max-height: none; border: 0; background: #000; }
 .screen, .screen iframe { width: 100%; height: 100%; border: 0; display: block; position: relative; }
 .screen[data-filter="crt"]::after {
@@ -145,12 +146,12 @@ main { display: grid; grid-template-columns: minmax(0, 1fr) minmax(315px, 39%); 
   gap: .28rem;
   padding: 5px;
   border-color: var(--line);
-  background: #11191c;
+  background: var(--k-bg-raised);
   text-align: left;
 }
 .games .tile-play { min-height: 36px; width: 100%; padding: .2rem .5rem; color: var(--accent); }
 .games button:hover { border-color: var(--muted); }
-.games button[aria-pressed="true"] { border-color: var(--accent); background: #1c2e2f; color: var(--accent); }
+.games button[aria-pressed="true"] { border-color: var(--accent); background: var(--k-bg-hover); }
 .games button span {
   display: -webkit-box;
   -webkit-line-clamp: 2;
@@ -237,7 +238,7 @@ dialog::backdrop { background: #0009; }
   grid-template-rows: minmax(0, 1fr) auto;
   margin: 0;
   padding: clamp(12px, 2.4vw, 36px) clamp(12px, 3vw, 48px) 12px;
-  background: radial-gradient(ellipse at 50% 20%, #263b39 0%, #131c1e 58%, #101619 100%);
+  background: var(--k-bg-surface);
 }
 .preview-media { position: relative; min-height: 0; }
 .preview-media .art-tile {
@@ -277,9 +278,8 @@ dialog::backdrop { background: #0009; }
   aspect-ratio: 1.45;
   inset: 50% auto auto 50%;
   transform: translate(-50%, -50%);
-  border: 1px solid #d4a15e45;
+  border: 1px solid var(--k-border-strong);
   border-radius: 4px;
-  box-shadow: 0 0 22px #d4a15e22, inset 0 0 10px #d4a15e22;
 }
 .art-tile img {
   display: block;
